@@ -78,3 +78,18 @@ Render-Konfiguration für eine Static Site:
 - 22 weitere Fächer wurden um je drei fachbezogene Lernmodule mit Erklärung, Beispiel, Merksatz und Wissens-Check erweitert.
 - Das sind zusätzliche Lernangebote, keine Behauptung, dass jeder einzelne Inhalt bereits einem amtlichen Landeslehrplan zugeordnet wurde.
 - Im Kompass sind die offiziellen Landesportale der 16 Länder weiterhin getrennt von redaktionellen LernWelt-Inhalten ausgewiesen.
+
+
+## Schulartspezifische Lehrplanprofile
+
+- Neu: separate, quellenbasierte Lehrplanprofile für **Bayern – Englisch – Klasse 5** in Mittelschule (Regelklasse), Realschule und Gymnasium.
+- Die offiziellen Einzelthemen sind nach Kompetenzbereichen gegliedert und im Lehrplan-Kompass nach Bundesland, Schulart, Klasse und Fach getrennt aufrufbar.
+- Die Auswahl einer anderen Schulart zeigt ausdrücklich „Originalprüfung offen“, statt Inhalte der Mittelschule oder des Gymnasiums zu vermischen.
+- Die allgemeine Lernmodul-Bibliothek mit 166 redaktionellen Lernmodulen bleibt ein zusätzliches Übungsangebot. Sie ist nicht gleichbedeutend mit einer vollständigen amtlichen Lehrplanabdeckung.
+- Für weitere Länder, Fächer und Jahrgänge müssen die jeweiligen Originaldokumente einzeln ausgewertet werden. Diese Zuordnung ist noch nicht fertig und wird nicht als abgeschlossen ausgegeben.
+
+## Antwortprüfung in Quizzen
+
+- Die Quiz-Auswertung vergleicht die ausgewählte Antwort mit dem hinterlegten Lösungsschlüssel und gibt die richtige Lösung mit Erklärung aus.
+- Die Antwortprüfung ist regelbasiert und nachvollziehbar. **Sie ist keine generative KI** und bewertet keine beliebig formulierten Freitexte semantisch.
+- Ein Länderkürzel oder Schulartprofil wird nicht automatisch als Ersatz für einen anderen Lehrplan verwendet.
