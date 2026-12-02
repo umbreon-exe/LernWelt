@@ -198,6 +198,13 @@
     "topicCount": 64,
     "catalogNature": "Editorial learning catalogue organised by broad learning stages and competence fields",
     "officialStateMappingStatus": "not_verified_at_school_type_and_grade_level",
-    "caution": "The catalogue is deliberately not labelled as a complete or exact match to all state curricula. The individual state portals remain the source of truth."
+    "caution": "The catalogue is deliberately not labelled as a complete or exact match to all state curricula. The individual state portals remain the source of truth.",
+    "otherSubjects": {
+      "subjectCount": 22,
+      "additionalTopicsPerSubject": 3,
+      "topicCount": 66,
+      "nature": "LernWelt editorial learning modules, not verified state curriculum matches"
+    },
+    "totalCatalogNature": "Expanded editorial lesson library with separate transparent official source references; not a claim of full verified mapping to every state curriculum."
   }
 }
