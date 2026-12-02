@@ -71,3 +71,10 @@ Render-Konfiguration für eine Static Site:
 - Alle 16 Landesportale und die bisherigen Schulart-Auswahllisten bleiben verfügbar.
 
 **Wichtig zur Genauigkeit:** Die KMK-Standards sind gemeinsame Kompetenzrahmen und ersetzen nicht den einzelnen Landeslehrplan. Die Deutsch-Themenstufen sind eine redaktionelle Lernorientierung. Eine vollständige Verknüpfung jedes Moduls mit Originaldokument, Schulart, Jahrgang, Kompetenzreferenz und Gültigkeitsstand für sämtliche 16 Länder ist noch nicht abgeschlossen. Nicht geprüfte Zuordnungen bleiben ausdrücklich als offen markiert.
+
+
+## Weitere Fächer
+
+- 22 weitere Fächer wurden um je drei fachbezogene Lernmodule mit Erklärung, Beispiel, Merksatz und Wissens-Check erweitert.
+- Das sind zusätzliche Lernangebote, keine Behauptung, dass jeder einzelne Inhalt bereits einem amtlichen Landeslehrplan zugeordnet wurde.
+- Im Kompass sind die offiziellen Landesportale der 16 Länder weiterhin getrennt von redaktionellen LernWelt-Inhalten ausgewiesen.
