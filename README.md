@@ -9,9 +9,9 @@ Die App benötigt weder Node.js noch einen Build-Schritt. Öffne `index.html` lo
 ## Enthaltene Funktionen
 
 - Lernprofil mit Bundesland, typischen Schularten/Bildungsgängen und Jahrgang 1–13
-- Fachkatalog mit 21 Fächern aus Sprachen, MINT, Gesellschaft, Kreativ- und Alltagsfächern
+- Fachkatalog mit 23 Fächern aus Sprachen, MINT, Gesellschaft, Kreativ- und Alltagsfächern
 - Such- und Gruppenfilter
-- Themenübersichten mit Lernziel, Erklärung, Beispiel, Merksatz und Selbstlernimpuls
+- Themenübersichten mit Lernziel, Erklärung, Beispiel, Merksatz, Suchfeld und Filtern nach Lernbereich sowie Lernstufe
 - Drei-Fragen-Wissens-Checks mit sofortigem Feedback
 - Wochen-Lernplan
 - Lokales Fehlerheft und Merkkarten
@@ -60,3 +60,14 @@ Render-Konfiguration für eine Static Site:
 ├── README.md
 └── curriculum-sources.json
 ```
+
+
+## Größeres Deutsch-Angebot und Lehrplan-Kompass
+
+- Der Deutsch-Katalog enthält jetzt mehr als 60 kleinschrittige Lernmodule in Grammatik, Rechtschreibung, Zeichensetzung, Schreiben, Lesen, Literatur, Sprechen und Medien.
+- Jedes Modul enthält eine Erklärung, ein Beispiel, einen Merksatz sowie einen passenden Wissens-Check.
+- Die Themen können innerhalb eines Faches durchsucht und nach Lernbereich sowie grober Lernstufen-Orientierung gefiltert werden.
+- Offizielle Referenzen sind ergänzt: KMK-Bildungsstandards für Primarbereich, ESA/MSA und Allgemeine Hochschulreife sowie ein konkreter LehrplanPLUS-Fachlehrplan-Einstieg für Bayern/Realschule/Deutsch.
+- Alle 16 Landesportale und die bisherigen Schulart-Auswahllisten bleiben verfügbar.
+
+**Wichtig zur Genauigkeit:** Die KMK-Standards sind gemeinsame Kompetenzrahmen und ersetzen nicht den einzelnen Landeslehrplan. Die Deutsch-Themenstufen sind eine redaktionelle Lernorientierung. Eine vollständige Verknüpfung jedes Moduls mit Originaldokument, Schulart, Jahrgang, Kompetenzreferenz und Gültigkeitsstand für sämtliche 16 Länder ist noch nicht abgeschlossen. Nicht geprüfte Zuordnungen bleiben ausdrücklich als offen markiert.
