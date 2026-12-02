@@ -26,6 +26,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -460,7 +481,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -907,6 +928,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -1341,7 +1383,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -1788,6 +1830,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -2222,7 +2285,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -2669,6 +2732,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -3103,7 +3187,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -3550,6 +3634,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -3984,7 +4089,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -4431,6 +4536,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -4865,7 +4991,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -5312,6 +5438,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -5746,7 +5893,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -6193,6 +6340,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -6627,7 +6795,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -7074,6 +7242,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -7508,7 +7697,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -7955,6 +8144,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -8389,7 +8599,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -8836,6 +9046,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -9270,7 +9501,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -9717,6 +9948,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -10151,7 +10403,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -10598,6 +10850,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -11032,7 +11305,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -11479,6 +11752,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -11913,7 +12207,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -12360,6 +12654,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -12794,7 +13109,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
@@ -13241,6 +13556,27 @@
           "lernweltGroup": "Sprachen",
           "topics": [
             {
+              "title": "Wortarten sicher erkennen",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Alle Lernstufen",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Konjunktionen und Satzbau",
+              "learningField": "Grammatik",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
+              "title": "Kommas bei Nebensätzen",
+              "learningField": "Zeichensetzung",
+              "suggestedLearningStage": "Sekundarstufe I (5–10)",
+              "topicSource": "LernWelt editorial module",
+              "stateCurriculumExactMatch": "not_verified"
+            },
+            {
               "title": "Silben erkennen und Wörter zerlegen",
               "learningField": "Sprache untersuchen",
               "suggestedLearningStage": "Primarstufe (1–4)",
@@ -13675,7 +14011,7 @@
           "validForSchoolYear": null,
           "lastChecked": "2026-12-02",
           "verificationStatus": "portal_link_confirmed_topic_mapping_pending",
-          "topicCount": 61
+          "topicCount": 64
         },
         {
           "subject": "Mathematik",
