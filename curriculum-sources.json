@@ -1,0 +1,164 @@
+{
+  "checkedOn": "2026-12-02",
+  "kmkOverviewStand": "Oktober 2026",
+  "kmkOverviewUrl": "https://www.kmk.org/downloads-dokumente/rechtsvorschriften-/-lehrplaene/uebersicht-lehrplaene.html",
+  "curriculumMappingStatus": "not_verified_at_subject_school_grade_level",
+  "statusMeaning": "The official state portal URL was confirmed from the KMK overview. This does not verify any individual lesson-to-curriculum mapping.",
+  "states": [
+    {
+      "state": "Baden-Württemberg",
+      "portalName": "Bildungspläne Baden-Württemberg",
+      "portalUrl": "https://www.bildungsplaene-bw.de/,Lde/Startseite",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "The portal reports that numerous subject plans V3.0 for general Gymnasium and Sekundarstufe I took effect on 2026-08-01. Check implementation tables for individual plans."
+    },
+    {
+      "state": "Bayern",
+      "portalName": "ISB Lehrpläne / LehrplanPLUS",
+      "portalUrl": "https://www.isb.bayern.de/lehrplan/lehrplan/",
+      "additionalPortalUrl": "https://www.lehrplanplus.bayern.de/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Use the school-type-specific curriculum database."
+    },
+    {
+      "state": "Berlin",
+      "portalName": "Rahmenlehrpläne Berlin",
+      "portalUrl": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Check grades 1–10 and upper-secondary materials separately."
+    },
+    {
+      "state": "Brandenburg",
+      "portalName": "Bildungsserver Berlin-Brandenburg",
+      "portalUrl": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Joint portal; check state-specific implementation where applicable."
+    },
+    {
+      "state": "Bremen",
+      "portalName": "Landesinstitut für Schule Bremen",
+      "portalUrl": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene-21942",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Select the appropriate school level and education pathway."
+    },
+    {
+      "state": "Hamburg",
+      "portalName": "Hamburger Bildungspläne",
+      "portalUrl": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Check the relevant school form and stage."
+    },
+    {
+      "state": "Hessen",
+      "portalName": "Kerncurricula und Lehrpläne Hessen",
+      "portalUrl": "https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Distinguish core curricula, educational standards and subject curricula."
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "portalName": "Rahmenpläne Mecklenburg-Vorpommern",
+      "portalUrl": "https://www.bildung-mv.de/unterricht/rahmenplaene/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Select the subject-specific framework plan and grade range."
+    },
+    {
+      "state": "Niedersachsen",
+      "portalName": "Niedersachsen: Vorgaben / CuVo",
+      "portalUrl": "https://bildungsportal-niedersachsen.de/allgemeinbildung/vorgaben",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Curricular requirements include Kerncurricula, framework guidelines and curricular specifications."
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "portalName": "Lehrplannavigator NRW",
+      "portalUrl": "https://lehrplannavigator.nrw.de/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Select school type, subject and stage and check validity information."
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "portalName": "Lehrpläne Rheinland-Pfalz",
+      "portalUrl": "https://bildung.rlp.de/lehrplaene",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "The portal provides a database filterable by keywords, school forms and subjects."
+    },
+    {
+      "state": "Saarland",
+      "portalName": "Lehrpläne Saarland",
+      "portalUrl": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Check the current education plan and its validity details."
+    },
+    {
+      "state": "Sachsen",
+      "portalName": "Sächsische Lehrplan-Datenbank",
+      "portalUrl": "https://www.schulportal.sachsen.de/lplandb/",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Search the database by school type and subject."
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "portalName": "LISA Lehrpläne und Rahmenrichtlinien",
+      "portalUrl": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Use the currently valid subject curricula and framework guidelines."
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "portalName": "Fachanforderungen Schleswig-Holstein",
+      "portalUrl": "https://fachportal.lernnetz.de/sh/fachanforderungen.html",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Check the relevant subject requirements and accompanying guides."
+    },
+    {
+      "state": "Thüringen",
+      "portalName": "Thüringer Lehrpläne",
+      "portalUrl": "https://www.schulportal-thueringen.de/lehrplaene",
+      "portalLinkStatus": "confirmed_from_kmk",
+      "subjectSchoolGradeMappingStatus": "not_verified",
+      "notes": "Includes materials for general and vocational schools; select the appropriate pathway."
+    }
+  ],
+  "requiredLessonMappingFields": [
+    "id",
+    "state",
+    "originalDocumentTitle",
+    "originalDocumentUrl",
+    "subject",
+    "schoolTypeOrPathway",
+    "gradeOrCourseLevel",
+    "competencyArea",
+    "specificContentReference",
+    "versionOrRevision",
+    "validFrom",
+    "validUntilOrStatus",
+    "transitionNotes",
+    "verifiedAt",
+    "verificationStatus"
+  ],
+  "allowedVerificationStates": [
+    "portal_link_confirmed",
+    "document_found",
+    "subject_level_checked",
+    "school_type_and_grade_checked",
+    "verified",
+    "needs_review",
+    "outdated"
+  ]
+}
