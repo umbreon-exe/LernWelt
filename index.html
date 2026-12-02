@@ -23,6 +23,13 @@
 @media(max-width:600px){.heroart{height:195px}.hero-mascot{height:195px;width:min(100%,250px)}}
 @media(prefers-reduced-motion:reduce){.hero-mascot{animation:none}}
 
+
+/* Echtes interaktives 3D-Maskottchen (prozedurales Low-Poly-Modell) */
+.heroart{height:270px;min-width:0;display:grid;place-items:center;position:relative;overflow:visible}
+.mascot3d{display:block;width:min(100%,390px);height:270px;touch-action:pan-y;outline:none}
+@media(max-width:850px){.heroart{height:235px}.mascot3d{height:235px;width:min(100%,340px)}}
+@media(max-width:600px){.heroart{height:205px}.mascot3d{height:205px;width:min(100%,300px)}}
+
 </style>
 </head>
 <body>
@@ -34,7 +41,7 @@
 <main>
 <section class="hero">
   <div><span class="eyebrow">✦ DEIN LERNABENTEUER</span><h1>Entdecken. Verstehen. <span style="color:#3186b5">Weiterkommen.</span></h1><p>Deine Lernwelt für die Schule: verständliche Erklärungen, kleine Wissens-Checks und ein Lernplan, der zu deinem Schulalltag passt.</p><div class="toolbar"><button class="btn primary" id="startExplore">Fächer entdecken ↓</button><button class="btn soft" id="profileHero">Lernprofil einrichten</button></div></div>
-  <div class="heroart" aria-hidden="true"><img class="hero-mascot" src="assets/lernwelt-drache.svg" alt="" width="600" height="520" fetchpriority="high"></div>
+  <div class="heroart" aria-label="Dreidimensionales LernWelt-Drachenmaskottchen"><canvas id="mascot3d" class="mascot3d" role="img" aria-label="Niedlicher blauer Low-Poly-Drache in 3D"></canvas></div>
 </section>
 <section class="section questboard" id="missionen">
   <div class="questhero">
@@ -205,6 +212,96 @@ function flipFlash(){app.flashBack=!app.flashBack;renderFlash()}
 function resetAll(){if(!confirm('Möchtest du dein lokales Lernprofil und den gespeicherten Fortschritt wirklich zurücksetzen?'))return;localStorage.removeItem(KEY);location.reload()}
 $('profileTop').addEventListener('click',showProfile);$('profileHero').addEventListener('click',showProfile);$('cancelProfile').addEventListener('click',()=>$('profil').classList.add('hide'));$('saveProfile').addEventListener('click',saveProfile);$('resetProfile').addEventListener('click',resetAll);$('stateSelect').addEventListener('change',()=>{fillSchools();$('schoolSelect').value=''});$('schoolSelect').addEventListener('change',fillGrades);$('startExplore').addEventListener('click',()=>$('faecher').scrollIntoView({behavior:'smooth'}));$('backSubjects').addEventListener('click',()=>{hideLearning();$('faecher').scrollIntoView({behavior:'smooth'})});$('subjectSearch').addEventListener('input',e=>{app.search=e.target.value;renderSubjects()});$('clearSearch').addEventListener('click',()=>{$('subjectSearch').value='';app.search='';renderSubjects()});$('addPlan').addEventListener('click',()=>{app.plans.push({id:Date.now().toString()+Math.random().toString(16).slice(2),subject:$('planSubject').value,day:$('planDay').value,duration:Number($('planDuration').value)});save();renderPlan()});$('clearPlan').addEventListener('click',()=>{app.plans=[];save();renderPlan()});$('flashcard').addEventListener('click',flipFlash);$('flashcard').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flipFlash()}});$('prevCard').addEventListener('click',()=>{app.flashIndex=(app.flashIndex+FLASHCARDS.length-1)%FLASHCARDS.length;app.flashBack=false;renderFlash()});$('nextCard').addEventListener('click',()=>{app.flashIndex=(app.flashIndex+1)%FLASHCARDS.length;app.flashBack=false;renderFlash()});
 load();initProfile();initFilters();renderSubjects();initPlan();renderSources();renderFlash();initCompass();updateStats();renderQuests();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.128.0/three.min.js" crossorigin="anonymous"></script>
+<script>
+(function(){
+  const canvas=document.getElementById('mascot3d');
+  if(!canvas||!window.THREE){if(canvas){canvas.setAttribute('aria-label','3D-Maskottchen konnte nicht geladen werden.');}return;}
+  const THREE=window.THREE;
+  const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.setClearColor(0x000000,0);
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.shadowMap.enabled=true;
+  renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(32,1,.1,100);
+  camera.position.set(0,1.05,8.4);
+  const hemi=new THREE.HemisphereLight(0xe9f8ff,0x8eabc0,1.45);scene.add(hemi);
+  const key=new THREE.DirectionalLight(0xffffff,2.1);key.position.set(-3,6,6);key.castShadow=true;scene.add(key);
+  const rim=new THREE.DirectionalLight(0x9bdcff,1.25);rim.position.set(4,2,-4);scene.add(rim);
+  const warm=new THREE.PointLight(0xffdfaa,.7,12);warm.position.set(3,-1,4);scene.add(warm);
+  const mat=(color,rough=.72,metal=0)=>new THREE.MeshStandardMaterial({color,roughness:rough,metalness:metal,flatShading:true});
+  const blue=mat(0x55b9ec),blueLight=mat(0x8cddf6),blueDark=mat(0x287ebc),belly=mat(0xffe7b5),gold=mat(0xffc85b),goldLight=mat(0xffe59a),coral=mat(0xf49b8e),white=mat(0xffffff),black=mat(0x183c58,.38),green=mat(0x64c99e);
+  const root=new THREE.Group();scene.add(root);
+  function mesh(geo,material,parent=root,pos=[0,0,0],scale=[1,1,1]){const m=new THREE.Mesh(geo,material);m.position.set(...pos);m.scale.set(...scale);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m;}
+  const ico=(r,d,material,parent,pos,scale)=>mesh(new THREE.IcosahedronGeometry(r,d),material,parent,pos,scale);
+  const sph=(r,material,parent,pos,scale)=>mesh(new THREE.SphereGeometry(r,9,7),material,parent,pos,scale);
+  const torso=ico(1,1,blue,root,[0,-.55,0],[.9,1.02,.68]);
+  sph(.69,belly,root,[0,-.68,.48],[.78,1,.24]);
+  // Kopf und Schnauze
+  ico(.91,1,blue,root,[0,.82,.08],[1.04,.93,.82]);
+  ico(.42,1,blueLight,root,[0,.43,.72],[1.08,.56,.72]);
+  // große freundliche Augen
+  [-.37,.37].forEach(x=>{sph(.205,white,root,[x,.94,.76],[.82,1.08,.42]);sph(.105,black,root,[x+.025,.91, .925],[.85,1.08,.42]);sph(.038,white,root,[x-.015,.97, .963]);});
+  // kleine Nasenlöcher und Lächeln
+  [-.13,.13].forEach(x=>sph(.035,blueDark,root,[x,.52,1.04],[1,.7,.5]));
+  const smile=new THREE.Mesh(new THREE.TorusGeometry(.19,.018,5,16,Math.PI),mat(0x9c5e65));smile.position.set(0,.35,1.015);smile.rotation.z=Math.PI;root.add(smile);
+  // Hörner
+  [-1,1].forEach(side=>{const h=mesh(new THREE.ConeGeometry(.19,.52,5),gold,root,[side*.49,1.58,-.02]);h.rotation.z=side*-.22;});
+  // Rückenstacheln
+  for(let i=0;i<4;i++){const sp=mesh(new THREE.ConeGeometry(.14,.34,5),blueDark,root,[-.42+i*.28,-.02,-.48]);sp.rotation.x=-.25;}
+  // Schwanz als weiche Folge von facettierten Segmenten
+  const tail=new THREE.Group();tail.position.set(-.65,-.88,-.08);root.add(tail);
+  const t1=ico(.34,1,blue,tail,[-.27,-.12,0],[1.45,.8,.75]);
+  const t2=ico(.23,1,blueLight,tail,[-.68,-.3,0],[1.35,.72,.72]);
+  const t3=mesh(new THREE.ConeGeometry(.2,.48,5),gold,tail,[-1.02,-.48,0]);t3.rotation.z=-1.05;
+  // Flügel mit klaren dreieckigen Low-Poly-Flächen
+  function makeWing(side){
+    const pivot=new THREE.Group();pivot.position.set(side*.58,.05,-.28);root.add(pivot);
+    const shape=new THREE.BufferGeometry();
+    const verts=new Float32Array([0,0,0,side*.95,.8,-.04,side*1.35,-.18,-.02,0,0,0,side*1.35,-.18,-.02,side*.55,-.58,.02]);
+    shape.setAttribute('position',new THREE.BufferAttribute(verts,3));shape.setIndex([0,1,2,3,4,5]);shape.computeVertexNormals();
+    const membrane=new THREE.Mesh(shape,new THREE.MeshStandardMaterial({color:0xffd77b,side:THREE.DoubleSide,flatShading:true,roughness:.8}));membrane.castShadow=true;pivot.add(membrane);
+    const ribmat=mat(0xd99843);
+    [[side*.95,.8,-.04,side*1.35,-.18,-.02],[side*1.35,-.18,-.02,side*.55,-.58,.02]].forEach(pair=>{
+      const a=new THREE.Vector3(0,0,0),b=new THREE.Vector3(pair[0],pair[1],pair[2]);
+      const line=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,a.distanceTo(b),5),ribmat);
+      line.position.copy(a).add(b).multiplyScalar(.5);line.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),b.sub(a).normalize());pivot.add(line);
+    });
+    return pivot;
+  }
+  const leftWing=makeWing(-1),rightWing=makeWing(1);
+  // Arme
+  [-1,1].forEach(side=>{const arm=ico(.29,1,blue,root,[side*.77,-.55,.42],[.55,1.2,.65]);arm.rotation.z=side*.45;sph(.17,blueLight,root,[side*.9,-.82,.52]);});
+  // Füße
+  [-1,1].forEach(side=>{ico(.31,1,blue,root,[side*.42,-1.47,.16],[1.1,.55,.95]);for(let j=0;j<3;j++)sph(.055,goldLight,root,[side*.42+(j-1)*.13,-1.56,.39]);});
+  // Kleiner Rucksack
+  const pack=ico(.43,1,green,root,[.82,-.48,-.43],[.78,1.05,.48]);
+  sph(.12,gold,root,[.82,-.48,.01],[1,1,.35]);
+  // Aufgeschlagenes Buch vor dem Bauch
+  const book=new THREE.Group();book.position.set(0,-1.08,.86);root.add(book);
+  const page=mat(0xfff3d0),cover=mat(0xd88a38);
+  const left=mesh(new THREE.BoxGeometry(.42,.055,.52),page,book,[-.22,0,0]);left.rotation.y=-.12;
+  const right=mesh(new THREE.BoxGeometry(.42,.055,.52),page,book,[.22,0,0]);right.rotation.y=.12;
+  mesh(new THREE.BoxGeometry(.47,.055,.57),cover,book,[-.23,-.055,0]);mesh(new THREE.BoxGeometry(.47,.055,.57),cover,book,[.23,-.055,0]);
+  for(let i=0;i<3;i++){mesh(new THREE.BoxGeometry(.23,.012,.018),mat(0xd8bd83),book,[-.22,.035,-.15+i*.13]);mesh(new THREE.BoxGeometry(.23,.012,.018),mat(0xd8bd83),book,[.22,.035,-.15+i*.13]);}
+  // Boden-Schatten und dezente schwebende Sterne
+  const shadow=mesh(new THREE.CircleGeometry(1.45,32),new THREE.MeshBasicMaterial({color:0x5d8295,transparent:true,opacity:.12}),root,[0,-1.9,-.2],[1.35,.28,1]);shadow.rotation.x=-Math.PI/2;shadow.castShadow=false;
+  const sparkles=[];
+  for(let i=0;i<5;i++){const st=mesh(new THREE.OctahedronGeometry(.075,0),i%2?goldLight:blueLight,root,[(i-2)*.7,Math.sin(i*2)*.9+.3,-.25]);sparkles.push(st);}
+  // Modell leicht von schräg vorne zeigen
+  root.rotation.y=-.18;root.rotation.x=-.035;
+  function resize(){const w=Math.max(1,canvas.clientWidth),h=Math.max(1,canvas.clientHeight);renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+  const ro=new ResizeObserver(resize);ro.observe(canvas);resize();
+  let pointerX=0,pointerY=0;
+  canvas.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect();pointerX=((e.clientX-r.left)/r.width-.5)*.24;pointerY=((e.clientY-r.top)/r.height-.5)*.12;});
+  canvas.addEventListener('pointerleave',()=>{pointerX=0;pointerY=0;});
+  const clock=new THREE.Clock();
+  function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();root.position.y=Math.sin(t*1.35)*.075;root.rotation.y+=((-.18+pointerX)-root.rotation.y)*.035;root.rotation.x+=((-.035+pointerY)-root.rotation.x)*.035;leftWing.rotation.z=-.12-Math.sin(t*4.2)*.19;rightWing.rotation.z=.12+Math.sin(t*4.2)*.19;tail.rotation.y=Math.sin(t*1.8)*.16;sparkles.forEach((s,i)=>{s.rotation.x=t*(.35+i*.08);s.rotation.y=t*(.5+i*.06);s.position.y=Math.sin(t*1.7+i)*.12+(.2+(i%3)*.35);});renderer.render(scene,camera);}
+  animate();
+})();
 </script>
 </body>
 </html>
