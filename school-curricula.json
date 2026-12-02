@@ -1,0 +1,342 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-02",
+  "title": "Schulartspezifische Lehrplan-Datensätze",
+  "description": "Zusammenfassende, strukturierte Themenübersichten aus konkret geprüften offiziellen LehrplanPLUS-Fachlehrplänen. Jede Übersicht gilt nur für die angegebene Schulart, Jahrgangsstufe und das angegebene Fach.",
+  "caution": "Diese Datensätze decken aktuell nur Bayern, Englisch, Jahrgangsstufe 5 für Mittelschule Regelklasse, Realschule und Gymnasium ab. Andere Bundesländer, Schularten, Fächer und Jahrgänge sind nicht automatisch gleichzusetzen und bleiben offen, bis ihre Originaldokumente individuell erfasst wurden.",
+  "profiles": [
+    {
+      "id": "BY-GYM-5-ENG",
+      "state": "Bayern",
+      "schoolType": "Gymnasium",
+      "grade": 5,
+      "subject": "Englisch",
+      "title": "Bayern · Gymnasium · Klasse 5 · Englisch",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 (1. Fremdsprache)",
+      "status": "official_page_reviewed_topic_outline",
+      "summary": "Der Gymnasiallehrplan führt unter anderem present simple und present progressive, ein breiteres Spektrum an Pronomen und Nebensätzen, Modalverben sowie eine vertiefte Arbeit mit Texten und Medien auf.",
+      "domains": [
+        {
+          "title": "1 · Kommunikative Kompetenzen",
+          "topics": [
+            "Hör- und Hörsehverstehen: kurze, einfache Gespräche in britischer und amerikanischer Standardsprache",
+            "Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen",
+            "Deutlich erkennbare Gefühle und Einstellungen von Sprechenden erkennen",
+            "Leseverstehen: kurze Texte, Postkarten, Tier- und Zoogeschichten verstehen",
+            "Gezielt Informationen aus Texten entnehmen und einfache bekannte Texte laut lesen",
+            "Sprechen: über Person, Familie, Wohnen, Haustiere, Freunde, Schule und Freizeit sprechen",
+            "Einfache Gespräche führen: Vorstellen, Einkaufen, Tischgespräche und classroom talk",
+            "Alltagserlebnisse, Tagesablauf und Feste in mehreren zusammenhängenden Sätzen erzählen",
+            "Schreiben: kurze Texte zu vertrauten Themen, Dialoge, E-Mails und Urlaubspostkarten",
+            "Sprachmittlung: einfache Informationen mündlich und schriftlich sinngemäß übertragen"
+          ]
+        },
+        {
+          "title": "2 · Wortschatz und sprachliche Mittel",
+          "topics": [
+            "Kardinal- und Ordinalzahlen sowie Uhrzeit",
+            "Orts-, Zeit- und Häufigkeitsangaben, Monate und Wochentage",
+            "Familie und Verwandtschaft, Mahlzeiten und Lebensmittel",
+            "Wohnräume und Möbel, Kleidung und Schulfächer",
+            "Freizeitaktivitäten, Haustiere, Ländernamen und Sehenswürdigkeiten",
+            "Einfache geografische Begriffe und erste unregelmäßige Verben",
+            "Idioms, collocations und erste phrasal verbs",
+            "Classroom phrases und Wortschatz zur Bildbeschreibung",
+            "Ausdrücke wie I want / I’d like (you) to und I like doing",
+            "me, too und not … either",
+            "False friends wie to become und to mean",
+            "Unzählbare Nomen wie information und homework"
+          ]
+        },
+        {
+          "title": "3 · Grammatik",
+          "topics": [
+            "Nomen: Singular und regelmäßiger bzw. unregelmäßiger Plural",
+            "Bestimmte und unbestimmte Artikel",
+            "’s-Genitiv und of-genitive",
+            "Personalpronomen",
+            "Mengenangaben: much, many, a lot of und lots of",
+            "Demonstrativpronomen und Demonstrativbegleiter",
+            "Possessivbegleiter",
+            "Indefinite Pronomen und Begleiter: some, any, somebody, anybody, nobody, something und nothing",
+            "Wortstellung: subject–verb–object und place–time",
+            "Einfache temporale und kausale Nebensätze sowie that-Objektsätze",
+            "Verneinung und Imperativ",
+            "Fragewörter who, what, whose und Entscheidungsfragen",
+            "Kurzantworten",
+            "Hilfsverben be, have (got) und do",
+            "Modalverben can, must, needn’t und mustn’t",
+            "Present simple und present progressive unterscheiden",
+            "Simple past"
+          ]
+        },
+        {
+          "title": "4 · Aussprache und Intonation",
+          "topics": [
+            "Verständliche Aussprache in britischer oder amerikanischer Variante",
+            "Intonation und Betonung auch in längeren bekannten Sätzen",
+            "Ausgewählte Symbole der internationalen Lautschrift zuordnen",
+            "Aussprache mit Hörbeispielen und minimal pairs überprüfen"
+          ]
+        },
+        {
+          "title": "5 · Interkulturelle Kompetenzen und Landeskunde",
+          "topics": [
+            "Geografische Grundlagen und Sehenswürdigkeiten des Vereinigten Königreichs und der USA",
+            "Grundzüge von Großbritannien, den Britischen Inseln, Kanada, Alaska und Hawaii",
+            "London, Washington D.C. und New York: wichtige Sehenswürdigkeiten",
+            "Alltagsleben von Gleichaltrigen und Familien im Vereinigten Königreich",
+            "Kulturelle Gemeinsamkeiten und Unterschiede wahrnehmen",
+            "Höflich und sozial angemessen in einfachen Alltagssituationen kommunizieren",
+            "Englisch als Weltsprache und aktuelle kulturelle oder politische Anlässe"
+          ]
+        },
+        {
+          "title": "6 · Text-, Medien- und Methodenkompetenz",
+          "topics": [
+            "Fahrpläne, Durchsagen, Karten, Plakate und persönliche Briefe verstehen",
+            "Foto-Stories, Videoclips, Dialoge, Erzählungen und Internetseiten auswerten",
+            "Inhalte zusammenfassen und einfache Handlungsabläufe nacherzählen",
+            "Texte zu Bildvorlagen, Sprachnachrichten, E-Mails und Postkarten verfassen",
+            "Kinderliteratur, nursery rhymes, Lieder und kurze poetische Texte kennenlernen",
+            "Wortfelder, Wortfamilien und chunks zum Lernen und Wiederholen nutzen",
+            "Unbekannte Wörter aus Kontext und Vorwissen erschließen",
+            "Wörterbuch, Vokabelanhang, Grammatikhilfen und digitale Werkzeuge verwenden"
+          ]
+        },
+        {
+          "title": "7 · Themengebiete",
+          "topics": [
+            "Leben im sozialen Umfeld im Schwerpunkt Vereinigtes Königreich: Familie, Freunde, Freizeit und Schulalltag",
+            "Wohnen, Essgewohnheiten, Tages- und Jahresablauf, Feste und Bräuche",
+            "Einkaufen und einfache Alltagssituationen",
+            "Geografische und politische Gliederung der Britischen Inseln und Nordamerikas",
+            "Sehenswürdigkeiten und wichtige Orte in Großbritannien und den USA",
+            "Aktuelle Anlässe, Sportereignisse, kulturelle Veranstaltungen und Wahlen",
+            "Englisch als Weltsprache",
+            "Sprachreflexion: false friends, Wort-für-Wort-Übersetzung, Aussprache, short forms und erste Einblicke in aspect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BY-MS-5-ENG",
+      "state": "Bayern",
+      "schoolType": "Mittelschule (Regelklasse)",
+      "grade": 5,
+      "subject": "Englisch",
+      "title": "Bayern · Mittelschule · Klasse 5 · Englisch",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch/regelklasse",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Mittelschule Regelklasse",
+      "status": "official_page_reviewed_topic_outline",
+      "summary": "Der Mittelschul-Lehrplan setzt die Schwerpunkte stärker auf vertraute Alltagssituationen, elementare Sprachmittel und angeleitete, kurze mündliche und schriftliche Aufgaben. Die Themengebiete nennen konkrete Alltagssituationen.",
+      "domains": [
+        {
+          "title": "1 · Kommunikative Kompetenzen",
+          "topics": [
+            "Hörverstehen: einfache Äußerungen zu vertrauten Themen wie Familie verstehen",
+            "Kurze, klar strukturierte Hörtexte und persönliche Nachrichten verstehen",
+            "Wesentliche Einzelheiten aus Hörtexten zum Schulalltag entnehmen",
+            "Leseverstehen: Arbeitsanweisungen, Fragen und kurze persönliche Mitteilungen lesen",
+            "Einfache bildgestützte Geschichten und Verkaufsanzeigen verstehen",
+            "Konkrete Einzelheiten in kurzen Alltagstexten, Schildern, Prospekten und Plakaten finden",
+            "Sprechen: kurze Aussagen und Fragen zu Schule, Hobbys und Einkaufen formulieren",
+            "Von Schulweg, Unterricht und Spielen mit einfachen Redemitteln erzählen",
+            "Kurze, listenartige Präsentation zu einem vertrauten Thema wie dem Tagesablauf halten",
+            "Schreiben: Steckbrief, Einkaufsliste, Einladung, Postkarte und einfacher Brief mit Vorlagen",
+            "Sprachmittlung: Preisangaben und konkrete Informationen beim Einkauf übertragen",
+            "Kurze einfache englische Texte, zum Beispiel Einladungen, sinngemäß auf Deutsch zusammenfassen"
+          ]
+        },
+        {
+          "title": "2 · Wortschatz",
+          "topics": [
+            "Wortschatzumfang als Orientierung: etwa 550 Wörter und Wendungen",
+            "Unregelmäßige Plurale: men, women und children",
+            "Grundzahlen bis 100",
+            "Mengenangaben: much, many, a lot of und lots of",
+            "Indefinite Begleiter: some, any und no",
+            "Demonstrativpronomen: this und that",
+            "Fragewörter: who, what, where, when, how und why",
+            "Zeit-, Orts- und Häufigkeitsadverbien: today, yesterday, here, there und sometimes",
+            "Einfache phrasal verbs wie get up und come from",
+            "Grundlegende collocations wie do your homework und have lunch",
+            "Gerund-ing-Form nach bestimmten Ausdrücken wie I like/dislike",
+            "Präpositionen: in, on, under, at, into, over, with, next to und behind",
+            "Konjunktionen: and, but und because",
+            "Wendungen: I’d like (to) und want (to)"
+          ]
+        },
+        {
+          "title": "3 · Grammatik",
+          "topics": [
+            "Regelmäßige und unregelmäßige Pluralbildung",
+            "Bestimmte und unbestimmte Artikel",
+            "Possessivbegleiter wie my und your",
+            "’s-Genitiv",
+            "Personalpronomen als Subjekt",
+            "Simple present für Routinen und wiederkehrende Handlungen",
+            "Simple past für Vergangenes",
+            "Ja-/Nein-Fragen und Fragen mit who, what, where, when, how und why",
+            "Verneinung",
+            "Befehlsform / Imperativ",
+            "Einfache Kurzantworten mit Yes und No",
+            "Hilfsverben be, do und have got",
+            "Grundwortstellung subject–verb–object"
+          ]
+        },
+        {
+          "title": "4 · Aussprache und Intonation",
+          "topics": [
+            "Bekannten themenbezogenen Wortschatz klar und verständlich aussprechen",
+            "Grundlegende Intonation in Aussage-, Aufforderungs- und Fragesätzen",
+            "Ausgewählte Symbole der Lautschrift zur Unterscheidung von Lautung und Schreibung nutzen"
+          ]
+        },
+        {
+          "title": "5 · Interkulturelle Kompetenzen und Landeskunde",
+          "topics": [
+            "Großbritannien: geografische und politische Gliederung, Lage, Länder und Hauptstadt",
+            "Erster Überblick über die weltweite Verbreitung des Englischen",
+            "Tagesablauf und Schultag von Gleichaltrigen in Großbritannien",
+            "Mahlzeiten und Alltagskultur mit der eigenen Lebenswelt vergleichen",
+            "Grußformeln und grundlegende höfliche Verhaltensmuster"
+          ]
+        },
+        {
+          "title": "6 · Text-, Medien- und Methodenkompetenz",
+          "topics": [
+            "Kurze einfache Texte mithilfe von Überschriften, Bildern und Kontext verstehen",
+            "Einladungen und Briefe nach Aufbau und Textabsicht untersuchen",
+            "Sehr einfache Rätsel und Reime mit Sprachbausteinen verändern",
+            "Einfache Dialoge mit Körpersprache und Realien vortragen",
+            "Wortfelder und wordwebs für den Wortschatz anlegen",
+            "Bildkarten, Karteikarten und wiederholtes Lesen zum Lernen nutzen",
+            "Selektives Zuhören und suchendes Lesen anwenden",
+            "Zweisprachige Wörterlisten und Vokabelanhänge verwenden"
+          ]
+        },
+        {
+          "title": "7 · Themengebiete",
+          "topics": [
+            "Großbritannien: Lage, Länder, Hauptstadt und grundlegende geografische Orientierung",
+            "Englisch als Weltsprache",
+            "Alltagsleben: Familie, Freunde, Nachbarn und Haustiere",
+            "Wohnen, Tagesablauf, Mahlzeiten, Essen und Trinken",
+            "Dienstleistungen: Geschäft, Markt, Supermarkt, Flohmarkt und Imbissstand",
+            "Schulleben: Schule, Schulweg, Stundenplan, Fächer, Unterricht und Schulkantine",
+            "Lehrkräfte und Mitschülerinnen bzw. Mitschüler",
+            "Freizeit: Hobbys, Sport, Spiele, Ausflüge und Unterhaltung",
+            "Feiertage, Feste, aktuelle Sport- und Kulturereignisse sowie eigene Interessen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BY-RS-5-ENG",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "grade": 5,
+      "subject": "Englisch",
+      "title": "Bayern · Realschule · Klasse 5 · Englisch",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Realschule",
+      "status": "official_page_reviewed_topic_outline",
+      "summary": "Der Realschul-Lehrplan enthält eigene Wortschatz- und Grammatikfestlegungen. Dazu gehören zum Beispiel could/couldn’t, should, present progressive und der Vergleich von simple present und present progressive.",
+      "domains": [
+        {
+          "title": "1 · Kommunikative Kompetenzen",
+          "topics": [
+            "Hörverstehen: kurze, deutlich gesprochene Alltagsgespräche und classroom phrases",
+            "Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen",
+            "Leseverstehen: kurze erzählende und dialogische Texte, Foto-Stories, Lieder, Gedichte und Gebrauchstexte",
+            "Einfache Ganzschrift, zum Beispiel eine Detektiv- oder Abenteuergeschichte, in den wesentlichen Inhalten erfassen",
+            "Sprechen: Begrüßung, Verabschiedung, Bitte, Dank und einfache Unterrichtssituationen",
+            "Über Hobbys, vertraute Themen und vergangene Aktivitäten berichten",
+            "Schreiben: Mitteilungen, Notizen, Einladungen, Postkarten und kommentierte Bildergeschichten",
+            "Sprachmittlung: Informationen aus Speisekarten, Fahrplänen, Stundenplänen und Hinweisschildern sinngemäß auf Deutsch wiedergeben"
+          ]
+        },
+        {
+          "title": "2 · Wortschatz und sprachliche Mittel",
+          "topics": [
+            "Wortschatzumfang als Orientierung: etwa 700 Wörter und Wendungen",
+            "Classroom phrases",
+            "Demonstrativpronomen und -begleiter: this, that, these und those",
+            "Kardinal- und Ordinalzahlen",
+            "How much / how many und häufige unzählbare Nomen",
+            "Could/couldn’t und should",
+            "Gerund als Subjekt, zum Beispiel swimming is fun",
+            "Präpositionen und Präpositionalgruppen wie in time",
+            "Verknüpfungswörter: and, but, because und or",
+            "Collocations und phrasal verbs",
+            "Verb + to-infinitive und Verb + -ing"
+          ]
+        },
+        {
+          "title": "3 · Grammatik",
+          "topics": [
+            "Nomen: Singular und regelmäßige bzw. unregelmäßige Pluralformen",
+            "Bestimmte und unbestimmte Artikel",
+            "’s- und of-genitive",
+            "Personalpronomen in Subjekt- und Objektform",
+            "Possessive adjectives",
+            "Interrogative pronouns",
+            "Simple present für Zustände und Routinen",
+            "Present progressive für gerade ablaufende Handlungen",
+            "Unterschied zwischen simple present und present progressive",
+            "Simple past",
+            "Zukünftige Bedeutung mit Zeitangaben rezeptiv verstehen",
+            "Hilfsverben be und do sowie have got",
+            "Modalverben can/can’t, may und must",
+            "Wortstellung, Satzverknüpfungen und Adverbien der Zeit, des Ortes und der Häufigkeit",
+            "Ja-/Nein-Fragen und W-Fragen mit who, what, which, whose, where, why, when und how",
+            "Kurzantworten, Verneinung und Imperativ"
+          ]
+        },
+        {
+          "title": "4 · Aussprache und Intonation",
+          "topics": [
+            "Aussprache in britischer oder amerikanischer Variante",
+            "Intonation bei Aussagen, Fragen und Aufforderungen",
+            "Lautschrift, stumme Laute sowie stimmhafte und stimmlose Laute",
+            "Unterschiede zwischen englischen Lauten und deutscher Aussprache erkennen"
+          ]
+        },
+        {
+          "title": "5 · Interkulturelle Kompetenzen und Landeskunde",
+          "topics": [
+            "Englisch als Weltsprache",
+            "Geografische und politische Aspekte Großbritanniens",
+            "Alltagsleben in Großbritannien mit der eigenen Lebenswelt vergleichen",
+            "Höflich und angemessen in interkulturellen Kontaktsituationen reagieren"
+          ]
+        },
+        {
+          "title": "6 · Text-, Medien- und Methodenkompetenz",
+          "topics": [
+            "Kurze Geschichten, Songs, Reime und Bildergeschichten verstehen",
+            "Schlüsselwörter und Informationen zu Personen, Handlung, Ort und Zeit finden",
+            "Minidialoge gestalten und vortragen",
+            "Kurze Postkarten und Einladungen mit sprachlichen Vorgaben verfassen",
+            "Lese-, Hör- und Hörsehverstehen mit Kontext und Bildmaterial unterstützen",
+            "Wortfelder bilden und Wortschatz regelmäßig in neuen Kontexten wiederholen"
+          ]
+        },
+        {
+          "title": "7 · Themengebiete",
+          "topics": [
+            "Englisch als Weltsprache und Verbreitung auf den Britischen Inseln",
+            "Alltagsleben in Großbritannien: Familie, häusliches Umfeld, Tiere, Feiertage, Essen, Kleidung, Einkaufen und Gesundheit",
+            "Verbraucherrolle und Alltagssituationen",
+            "Schule in Großbritannien: Klasse, Schulart, Mitschüler, Stundenplan und Schulweg",
+            "Freizeitgestaltung: Hobbys, soziales Engagement, Sport, Spiele und Medien",
+            "Ausflüge, Sehenswürdigkeiten, Reiseziele und Ferien",
+            "Weitere Interessensgebiete und erste Ganzschrift"
+          ]
+        }
+      ]
+    }
+  ]
+}
