@@ -546,6 +546,36 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   renderCompass=renderSchoolSpecificCurriculum;
   if($('compassState'))renderCompass();
 
+
+  const baseOpenSubject=openSubject;
+  openSubject=function(name){
+    baseOpenSubject(name);
+    if(name!=='Englisch'||!app.profile.state||!app.profile.school||!app.profile.grade)return;
+    const school=app.profile.school==='Mittelschule'?'Mittelschule (Regelklasse)':app.profile.school;
+    const match=SCHOOL_CURRICULA.find(x=>x.state===app.profile.state&&x.schoolType===school&&x.grade===Number(app.profile.grade)&&x.subject==='Englisch');
+    if(!match)return;
+    const banner=document.createElement('div');
+    banner.className='notice tiny';
+    banner.style.margin='0 0 14px';
+    banner.innerHTML='<b>Dein offizieller Lehrplan:</b> '+safeText(app.profile.state)+' · '+safeText(school)+' · Klasse '+safeText(app.profile.grade)+' · Englisch. Für diese Kombination sind '+match.domains.reduce((n,d)=>n+d.topics.length,0)+' Themenpunkte in '+match.domains.length+' Bereichen eingepflegt. <button class="btn soft" type="button" id="openMySchoolCurriculum" style="margin-left:8px">Meine Lehrplanthemen ansehen →</button><p style="margin:8px 0 0">Die Lernmodule darunter sind zusätzliche LernWelt-Übungen und nicht automatisch identisch mit jedem amtlichen Einzelthema.</p>';
+    $('topicControls').before(banner);
+    const jump=document.getElementById('openMySchoolCurriculum');
+    jump.addEventListener('click',()=>{
+      $('compassState').value=app.profile.state;
+      const st=STATE_DATA.find(x=>x.name===app.profile.state);
+      $('compassSchool').innerHTML='';
+      (st?.schools||[]).forEach(x=>$('compassSchool').add(new Option(x,x)));
+      $('compassSchool').value=app.profile.school;
+      if(![...$('compassSchool').options].some(o=>o.value===app.profile.school)&&school==='Mittelschule (Regelklasse)'){
+        $('compassSchool').value='Mittelschule';
+      }
+      $('compassGrade').value=app.profile.grade;
+      $('compassSubject').value='Englisch';
+      renderSchoolSpecificCurriculum();
+      $('lehrplan-kompass').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  };
+
   // Der Schnellzugriff zum Profil zeigt auf den tatsächlich vorhandenen Profilbereich.
   document.querySelectorAll('.side-nav a[href="#profil"]').forEach(a=>a.addEventListener('click',()=>{$('profil').classList.remove('hide');}));
   const topProfile=$('profileTop');
