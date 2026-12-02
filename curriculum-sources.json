@@ -206,5 +206,48 @@
       "nature": "LernWelt editorial learning modules, not verified state curriculum matches"
     },
     "totalCatalogNature": "Expanded editorial lesson library with separate transparent official source references; not a claim of full verified mapping to every state curriculum."
+  },
+  "bavariaEnglishGrade5Profiles": [
+    {
+      "id": "BY-GYM-5-ENG",
+      "title": "Bayern · Gymnasium · Klasse 5 · Englisch",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 (1. Fremdsprache)",
+      "status": "official_page_reviewed_topic_outline",
+      "schoolType": "Gymnasium",
+      "grade": 5,
+      "subject": "Englisch",
+      "topicCount": 66,
+      "note": "Topic outline reviewed from the official page; this is a concise summary, not a verbatim copy."
+    },
+    {
+      "id": "BY-MS-5-ENG",
+      "title": "Bayern · Mittelschule · Klasse 5 · Englisch",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch/regelklasse",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Mittelschule Regelklasse",
+      "status": "official_page_reviewed_topic_outline",
+      "schoolType": "Mittelschule (Regelklasse)",
+      "grade": 5,
+      "subject": "Englisch",
+      "topicCount": 64,
+      "note": "Topic outline reviewed from the official page; this is a concise summary, not a verbatim copy."
+    },
+    {
+      "id": "BY-RS-5-ENG",
+      "title": "Bayern · Realschule · Klasse 5 · Englisch",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch",
+      "sourceName": "LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Realschule",
+      "status": "official_page_reviewed_topic_outline",
+      "schoolType": "Realschule",
+      "grade": 5,
+      "subject": "Englisch",
+      "topicCount": 56,
+      "note": "Topic outline reviewed from the official page; this is a concise summary, not a verbatim copy."
+    }
+  ],
+  "verificationPolicy": {
+    "rule": "Only mark a curriculum profile as source-reviewed after checking the matching state's original page for the same school type, subject and grade.",
+    "noCrossSchoolFallback": true,
+    "remainingCoverage": "The other school types, states, subjects and grades are still unverified and must not inherit these profiles."
   }
 }
