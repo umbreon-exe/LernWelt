@@ -160,5 +160,44 @@
     "verified",
     "needs_review",
     "outdated"
-  ]
+  ],
+  "officialGermanReferences": [
+    {
+      "title": "KMK – Deutsch im Unterricht / Dokumente und Beschlüsse",
+      "url": "https://www.kmk.org/bildungsministerkonferenz/vertiefende-bildungsinhalte/allgemeinbildende-schulen/deutsch-im-unterricht.html",
+      "scope": "Official overview of common German-language standards and documents",
+      "status": "official_KMK_page_verified"
+    },
+    {
+      "title": "KMK – Bildungsstandards Deutsch Primarbereich (2022)",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf",
+      "scope": "At the end of grade 4",
+      "status": "official_KMK_document_verified"
+    },
+    {
+      "title": "KMK – Bildungsstandards Deutsch ESA/MSA (2022)",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Deutsch.pdf",
+      "scope": "First and intermediate school leaving qualifications",
+      "status": "official_KMK_document_verified"
+    },
+    {
+      "title": "KMK – Bildungsstandards Deutsch Allgemeine Hochschulreife",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Deutsch-Abi.pdf",
+      "scope": "Upper secondary / Abitur",
+      "status": "official_KMK_document_link_verified"
+    },
+    {
+      "title": "Bayern – LehrplanPLUS Deutsch Realschule Fachlehrpläne",
+      "url": "https://www.lehrplanplus.bayern.de/schulart/realschule/fach/deutsch/inhalt/fachlehrplaene",
+      "scope": "Official selector by year group 5–10 for Realschule",
+      "status": "official_state_curriculum_selector_verified"
+    }
+  ],
+  "expandedCatalog": {
+    "subject": "Deutsch",
+    "topicCount": 64,
+    "catalogNature": "Editorial learning catalogue organised by broad learning stages and competence fields",
+    "officialStateMappingStatus": "not_verified_at_school_type_and_grade_level",
+    "caution": "The catalogue is deliberately not labelled as a complete or exact match to all state curricula. The individual state portals remain the source of truth."
+  }
 }
