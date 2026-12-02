@@ -16,6 +16,9 @@ Die App benötigt weder Node.js noch einen Build-Schritt. Öffne `index.html` lo
 - Wochen-Lernplan
 - Lokales Fehlerheft und Merkkarten
 - XP, abgeschlossene Quizze, Lerntage und Meilensteine
+- Abenteuer-Missionen, XP-Ränge und tägliche Lernimpulse
+- Lehrplan-Kompass: Bundesland, Schulart, Jahrgang und Fach auswählen; alle vorhandenen Lernmodule mit Themenfeld und Landesportal anzeigen
+- Strukturierte Zuordnung aller 23 Fächer und 39 vorhandenen Themen zu den 16 Landesportalen (`curriculum-map.json`)
 - Quellenübersicht mit Links zu den offiziellen Lehrplanportalen der 16 Länder
 - Responsive Darstellung, Tastaturbedienung und Reduced-Motion-Unterstützung
 
@@ -27,7 +30,7 @@ Lernprofil, Lernplan und Fortschritt werden ausschließlich im `localStorage` de
 
 Die KMK-Übersicht der Länderportale wurde als Quelle verwendet (Stand der KMK-Seite: Oktober 2026). Die Links der 16 Landesportale sind in `curriculum-sources.json` dokumentiert und anhand der offiziellen KMK-Übersicht gegengeprüft.
 
-**Ein verlinktes Landesportal ist noch keine vollständige Lehrplan-Zuordnung.** Die Lernmodule sind selbst verfasste Grundlagen-Lernhilfen. Sie sind noch nicht systematisch für jede Kombination aus Bundesland, Schulart/Bildungsgang, Jahrgang, Fach und Kompetenzbereich anhand des jeweils gültigen Originaldokuments verifiziert. Die App kennzeichnet diesen Status sichtbar.
+**Ein verlinktes Landesportal ist noch keine vollständige Lehrplan-Zuordnung.** `curriculum-map.json` ordnet alle 23 Fächer und 39 vorhandenen Themen jedem offiziellen Länderportal zu und erfasst die internen Themenfelder. Das ist eine nachvollziehbare Recherche-Zuordnung, aber noch keine fachlich bestätigte Übereinstimmung mit den konkreten Kompetenzformulierungen. Die Lernmodule sind selbst verfasste Grundlagen-Lernhilfen. Sie sind noch nicht für jede Kombination aus Bundesland, Schulart/Bildungsgang, Jahrgang, Fach und Kompetenzbereich anhand des jeweils gültigen Originaldokuments verifiziert. Der Lehrplan-Kompass zeigt diese offenen Prüfungen ausdrücklich an. Die App kennzeichnet diesen Status sichtbar.
 
 Für eine verifizierte Zuordnung muss pro Lernmodul mindestens gespeichert werden:
 - Bundesland und zuständige Quelle
