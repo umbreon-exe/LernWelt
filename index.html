@@ -342,7 +342,14 @@ function expectedAnswerIndex(subjectName,questionIndex,topic){
  return 0;
 }
 function normaliseAnswer(value){
- return String(value??'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase('de').replace(/[’‘]/g,"'").replace(/[^a-z0-9+%.,'\\s-]/g,' ').replace(/[.,]+/g,' ').replace(/\\s+/g,' ').trim();
+ return String(value??'').normalize('NFD')
+  .replace(/\p{Diacritic}/gu,'')
+  .toLocaleLowerCase('de')
+  .replace(/[’‘]/g,"'")
+  .replace(/[^a-z0-9+%.,'\s-]/g,' ')
+  .replace(/[.,]+/g,' ')
+  .replace(/\s+/g,' ')
+  .trim();
 }
 function evaluateAnswer({subjectName,questionIndex,topic,selectedIndex,typedAnswer,acceptedAnswers=[]}){
  const options=questionIndex===0?topic[6]:questionIndex===1?followupOptions(subjectName):thirdOptions(subjectName);
@@ -505,7 +512,8 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   function renderSchoolSpecificCurriculum(){
     if(!$('compassResult'))return;
     const state=$('compassState').value;
-    const school=$('compassSchool').value;
+    const selectedSchool=$('compassSchool').value;
+    const school=selectedSchool==='Mittelschule'?'Mittelschule (Regelklasse)':selectedSchool;
     const grade=Number($('compassGrade').value);
     const subject=$('compassSubject').value;
     const item=SCHOOL_CURRICULA.find(x=>x.state===state&&x.schoolType===school&&x.grade===grade&&x.subject===subject);
@@ -555,7 +563,8 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     const match=SCHOOL_CURRICULA.find(x=>x.state===app.profile.state&&x.schoolType===school&&x.grade===Number(app.profile.grade)&&x.subject==='Englisch');
     if(!match)return;
     const banner=document.createElement('div');
-    banner.className='notice tiny';
+    document.querySelectorAll('.profile-curriculum-banner').forEach(x=>x.remove());
+    banner.className='notice tiny profile-curriculum-banner';
     banner.style.margin='0 0 14px';
     banner.innerHTML='<b>Dein offizieller Lehrplan:</b> '+safeText(app.profile.state)+' · '+safeText(school)+' · Klasse '+safeText(app.profile.grade)+' · Englisch. Für diese Kombination sind '+match.domains.reduce((n,d)=>n+d.topics.length,0)+' Themenpunkte in '+match.domains.length+' Bereichen eingepflegt. <button class="btn soft" type="button" id="openMySchoolCurriculum" style="margin-left:8px">Meine Lehrplanthemen ansehen →</button><p style="margin:8px 0 0">Die Lernmodule darunter sind zusätzliche LernWelt-Übungen und nicht automatisch identisch mit jedem amtlichen Einzelthema.</p>';
     $('topicControls').before(banner);
