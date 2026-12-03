@@ -25,9 +25,9 @@
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 15,
+    "documentsWithTopicOutline": 16,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 6,
+    "profilesWithInteractiveLernWeltLessons": 7,
     "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 43
+    "totalInteractiveLessons": 50
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -607,29 +607,50 @@
       "schoolType": "Realschule",
       "subject": "Mathematik",
       "gradeCoverage": [
-        "5-10"
+        "5-6",
+        "7-8",
+        "9-10"
       ],
       "documentTitle": "Kernlehrplan Mathematik – Realschule NRW (Heft 3302)",
       "documentType": "Kernlehrplan",
-      "version": "Festsetzung 02.06.2022",
+      "version": "Festsetzung 02.06.2022 · 1. Auflage 2022",
       "effectiveFrom": "2022-08-01",
-      "officialPdfUrl": null,
+      "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_2022_decree_and_effective_date_verified_curriculum_pdf_link_pending",
-      "organization": "Der Erlass setzt den Realschul-Kernlehrplan Mathematik (Heft 3302) fest, gültig ab 01.08.2022 aufsteigend beginnend mit Klasse 5. Die frühere 2004-Fassung trat zum 31.07.2022 auslaufend außer Kraft. Der direkte Original-PDF-Link des 2022er Mathematik-KLP ist in dieser Recherche noch nicht sicher verifiziert; daher keine Themenextraktion.",
+      "status": "official_2022_primary_plan_reviewed_topics_extracted",
+      "organization": "Kernlehrplan der Realschule NRW mit Kompetenzerwartungen bis zum Ende der Doppeljahrgangsstufen 5/6, 7/8 und 9/10. Die Fassung 2022 gilt aufsteigend beginnend mit Jahrgang 5 ab 01.08.2022; die 2004er Fassung trat zum 31.07.2022 außer Kraft.",
       "learningAreas": [
-        "Kernlehrplan Mathematik Realschule – 2022; Originalthemen noch nicht extrahiert"
+        "Arithmetik/Algebra",
+        "Funktionen",
+        "Geometrie",
+        "Stochastik"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizieller BASS-Erlass benennt Heft 3302 Mathematik, Datum der Festsetzung und den Beginn ab Klasse 5 zum 01.08.2022. Der frühere rs_mathematik_0.pdf-Link wurde als nicht mehr gültige 2004-Fassung entfernt.",
+      "extractedExamples": [
+        "Grundrechenarten mit natürlichen Zahlen und endlichen Dezimalzahlen; Addition/Subtraktion einfacher Brüche; schriftliche Division",
+        "Rechengesetze, Variablen, Terme, Teilbarkeit durch 2, 3, 5 und 10, Primzahlen, Brüche kürzen/erweitern und Bruchteil/Anteil/Ganzes",
+        "Positive rationale Zahlen, Darstellung ganzer Zahlen, Bruch-, Dezimal- und Prozentdarstellung",
+        "Größen und Einheiten: Länge, Fläche, Volumen, Zeit, Geld und Masse",
+        "Zusammenhänge zwischen Größen in Worten, Tabellen und Diagrammen; Zahlenfolgen und Maßstab",
+        "Besondere Dreiecke und Vierecke, Körper, Winkel, Koordinatensystem, Symmetrie und Abbildungen",
+        "Umfang, Flächeninhalt von Rechtecken und rechtwinkligen Dreiecken; Oberfläche und Volumen von Quadern",
+        "Datenerhebung, Ur- und Strichlisten, Säulen- und Kreisdiagramme, absolute/relative Häufigkeit, Mittelwert, Median, Minimum, Maximum und Spannweite"
+      ],
+      "sourceEvidence": "Offizielle 45-seitige PDF-Fassung Heft 3302, 1. Auflage 2022. Kapitel 2.3 nennt die Doppeljahrgangsstufe 5/6 ausdrücklich; die Kompetenzerwartungen und inhaltlichen Schwerpunkte finden sich auf den gedruckten Seiten 26–31. Der BASS-Erlass vom 02.06.2022 setzt das Dokument ab 01.08.2022 aufsteigend ab Klasse 5 in Kraft und beendet die 2004er Fassung zum 31.07.2022.",
       "sourceRefs": [
-        "turn185296view1",
-        "turn911980search27",
-        "turn452931search0",
-        "turn452931search14"
+        "turn734644view1",
+        "turn489974view1",
+        "turn881199view0",
+        "turn881199view1",
+        "turn881199view2",
+        "turn881199view3",
+        "turn881199view4",
+        "turn881199view5",
+        "turn881199view6",
+        "turn881199view7"
       ],
       "officialHtmlUrl": "https://bass.schule.nrw/19657.htm",
-      "officialDecreePdfUrl": "https://bass.schule.nrw/pdf/19657.pdf?20260320135720"
+      "officialDecreePdfUrl": "https://bass.schule.nrw/pdf/19657.pdf?20260320135720",
+      "pageCount": 45
     },
     {
       "id": "DE-NRW-RS-DE-2022",
