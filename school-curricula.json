@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-03",
   "title": "Schulartspezifische Lehrplan-Datensätze",
   "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile mit Doppeljahrgangsstufen bewahren das amtliche Jahrgangsband.",
-  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Nordrhein-Westfalen, Saarland, Sachsen-Anhalt und Schleswig-Holstein. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
+  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Nordrhein-Westfalen, Saarland, Sachsen, Sachsen-Anhalt und Schleswig-Holstein. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
   "profiles": [
     {
       "id": "BY-GYM-5-ENG",
@@ -6406,13 +6406,672 @@
           ]
         }
       ]
+    },
+    {
+      "id": "SN-GS-3-MA",
+      "state": "Sachsen",
+      "schoolType": "Grundschule",
+      "grade": 3,
+      "subject": "Mathematik",
+      "title": "Sachsen · Grundschule · Klasse 3 · Mathematik",
+      "officialUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR",
+      "sourceName": "Lehrplan Mathematik Grundschule Sachsen · gültig ab 01.08.2025",
+      "status": "official_current_primary_plan_class3_reviewed_with_lernwelt_units",
+      "summary": "Der sächsische Fachlehrplan Mathematik (2025) gliedert Klasse 3 in vier verbindliche Lernbereiche. Die Leitidee Muster, Strukturen und funktionaler Zusammenhang wird in alle Bereiche integriert. LernWelt setzt die Klassenstufe 3 in sechs Lernmodule um.",
+      "domains": [
+        {
+          "title": "1 · Raum und Form",
+          "topics": [
+            "Dreiecke und Vierecke erkennen, benennen, vergleichen und zeichnen",
+            "Parallelogramme anhand ihrer Eigenschaften kennenlernen",
+            "Flächeninhalt und Umfang durch Vergleichen, Zerlegen, Ergänzen und Messen untersuchen",
+            "Pyramide, Kegel und Zylinder erkennen und beschreiben",
+            "Würfel- und Quadernetze herstellen, zeichnen und prüfen",
+            "Achsensymmetrie, Verschiebungen und Drehungen in Mustern nutzen"
+          ]
+        },
+        {
+          "title": "2 · Zahl und Operation",
+          "topics": [
+            "Zahlen im Zahlenraum bis 1 000 lesen, schreiben, darstellen, ordnen und runden",
+            "Additions- und Subtraktionsstrategien bis 1 000 anwenden und schriftlich rechnen",
+            "Multiplikations- und Divisionsaufgaben sowie Division mit Rest lösen",
+            "Grundaufgaben der Multiplikation und Division beherrschen",
+            "Schriftliche Multiplikation mit dreistelligem und einstelligem Faktor kennenlernen",
+            "Teilbarkeit, Teilbarkeitsregeln und Quersumme untersuchen",
+            "Hälfte, Viertel und Dreiviertel als Bruchteile bilden"
+          ]
+        },
+        {
+          "title": "3 · Größen und Messen",
+          "topics": [
+            "Mit Geldbeträgen in Alltagssituationen rechnen",
+            "Längen einschließlich Kilometer erfassen, vergleichen, messen und umrechnen",
+            "Zeitpunkte und Zeitspannen in Stunden, Minuten und Sekunden bestimmen",
+            "Massen in Gramm und Kilogramm vergleichen, schätzen und umrechnen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Säulen- und Balkendiagramme anfertigen",
+            "Tabellen und Diagramme lesen und interpretieren",
+            "Daten aus Fahrplänen entnehmen",
+            "Kombinatorische Aufgaben mit Tabellen, Netzen und geordneten Listen lösen",
+            "Zufallsexperimente durchführen und Ereignisse als sicher, möglich oder unmöglich beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "SN-GS-3-MA-L1",
+          "title": "Zahlen bis 1 000: Stellenwert-Detektive",
+          "duration": 20,
+          "goals": [
+            "Du liest und ordnest Zahlen bis 1 000.",
+            "Du zerlegst Zahlen nach Tausendern, Hundertern, Zehnern und Einern.",
+            "Du rundest und stellst Zahlen unterschiedlich dar."
+          ],
+          "explanation": [
+            "Im Zahlenraum bis 1 000 hat jede Ziffer einen Stellenwert. In 348 stehen 3 Hunderter, 4 Zehner und 8 Einer. Du kannst die Zahl als 300 + 40 + 8 zerlegen.",
+            "Die Null kann einen leeren Stellenwert markieren, etwa in 507. Beim Runden schaust du auf die Stelle rechts neben der Zielstelle.",
+            "Zahlen kannst du mit Material, Bildern, Zahlwort, Ziffern und am Zahlenstrahl darstellen. Wenn du zwischen diesen Formen wechselst, vertiefst du dein Zahlverständnis."
+          ],
+          "example": {
+            "title": "Beispiel: 582 in Stellenwerte zerlegen",
+            "steps": [
+              "5 steht bei den Hundertern: 500.",
+              "8 steht bei den Zehnern: 80.",
+              "2 steht bei den Einern: 2.",
+              "582 = 500 + 80 + 2."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zerlegung passt zu 507?",
+              "options": [
+                {
+                  "text": "500 + 7",
+                  "correct": true,
+                  "feedback": "Richtig: 507 hat 5 Hunderter, 0 Zehner und 7 Einer."
+                },
+                {
+                  "text": "50 + 7",
+                  "correct": false,
+                  "feedback": "50 + 7 ergibt 57."
+                },
+                {
+                  "text": "500 + 70",
+                  "correct": false,
+                  "feedback": "500 + 70 ergibt 570."
+                },
+                {
+                  "text": "5 + 70",
+                  "correct": false,
+                  "feedback": "5 + 70 ergibt 75."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist die größte?",
+              "options": [
+                {
+                  "text": "609",
+                  "correct": false,
+                  "feedback": "609 ist kleiner als 960."
+                },
+                {
+                  "text": "690",
+                  "correct": false,
+                  "feedback": "690 ist kleiner als 960."
+                },
+                {
+                  "text": "906",
+                  "correct": false,
+                  "feedback": "906 ist kleiner als 960."
+                },
+                {
+                  "text": "960",
+                  "correct": true,
+                  "feedback": "Richtig: 960 hat 9 Hunderter und ist damit die größte Zahl."
+                }
+              ]
+            },
+            {
+              "question": "Wie wird 346 auf Hunderter gerundet?",
+              "options": [
+                {
+                  "text": "300",
+                  "correct": true,
+                  "feedback": "Richtig: Die Zehnerziffer ist 4, deshalb bleibt es bei 300."
+                },
+                {
+                  "text": "350",
+                  "correct": false,
+                  "feedback": "350 ist keine Rundung auf Hunderter."
+                },
+                {
+                  "text": "400",
+                  "correct": false,
+                  "feedback": "Die Zehnerziffer 4 führt nicht zum Aufrunden."
+                },
+                {
+                  "text": "500",
+                  "correct": false,
+                  "feedback": "500 liegt zu weit von 346 entfernt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SN-GS-3-MA-L2",
+          "title": "Rechenwerkstatt: Plus, Minus und schriftliche Wege",
+          "duration": 23,
+          "goals": [
+            "Du addierst und subtrahierst im Zahlenraum bis 1 000.",
+            "Du nutzt schriftliche Verfahren mit Übertrag oder Entbündeln.",
+            "Du kontrollierst Ergebnisse mit Umkehraufgaben."
+          ],
+          "explanation": [
+            "Beim Addieren bündelst du zehn Einer zu einem Zehner und zehn Zehner zu einem Hunderter. Beim Subtrahieren kannst du einen Zehner oder Hunderter entbündeln, wenn an einer Stelle nicht genug vorhanden ist.",
+            "Unterschiedliche Rechenwege können zum gleichen Ergebnis führen. Du kannst Rechenwege beschreiben und mit einer Umkehraufgabe prüfen, ob das Ergebnis stimmt."
+          ],
+          "example": {
+            "title": "Beispiel: 368 + 257",
+            "steps": [
+              "Einer: 8 + 7 = 15, schreibe 5 und bündele 1 Zehner.",
+              "Zehner: 6 + 5 + 1 = 12 Zehner, schreibe 2 und bündele 1 Hunderter.",
+              "Hunderter: 3 + 2 + 1 = 6.",
+              "Ergebnis: 625."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 468 + 257?",
+              "options": [
+                {
+                  "text": "615",
+                  "correct": false,
+                  "feedback": "468 + 257 ist größer als 700? Berechne die Hunderter und Zehner erneut."
+                },
+                {
+                  "text": "625",
+                  "correct": false,
+                  "feedback": "468 + 257 = 725; 625 ist um 100 zu klein."
+                },
+                {
+                  "text": "715",
+                  "correct": false,
+                  "feedback": "715 ist um 10 zu klein."
+                },
+                {
+                  "text": "725",
+                  "correct": true,
+                  "feedback": "Richtig: 468 + 200 = 668; +50 = 718; +7 = 725."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 732 − 185?",
+              "options": [
+                {
+                  "text": "547",
+                  "correct": true,
+                  "feedback": "Richtig: 732 − 100 = 632; −80 = 552; −5 = 547."
+                },
+                {
+                  "text": "557",
+                  "correct": false,
+                  "feedback": "557 ist um 10 zu groß."
+                },
+                {
+                  "text": "647",
+                  "correct": false,
+                  "feedback": "647 ist zu groß."
+                },
+                {
+                  "text": "657",
+                  "correct": false,
+                  "feedback": "657 ist zu groß."
+                }
+              ]
+            },
+            {
+              "question": "Wie kannst du 725 − 300 überprüfen?",
+              "options": [
+                {
+                  "text": "425 + 300 = 725",
+                  "correct": true,
+                  "feedback": "Richtig: Die Umkehraufgabe 425 + 300 ergibt wieder 725."
+                },
+                {
+                  "text": "425 − 300 = 725",
+                  "correct": false,
+                  "feedback": "425 − 300 ergibt nicht 725."
+                },
+                {
+                  "text": "725 + 300 = 425",
+                  "correct": false,
+                  "feedback": "725 + 300 ergibt 1 025."
+                },
+                {
+                  "text": "300 − 425 = 725",
+                  "correct": false,
+                  "feedback": "300 − 425 ist negativ und ergibt nicht 725."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SN-GS-3-MA-L3",
+          "title": "Malnehmen und Teilen: Tabellen, Reste und Muster",
+          "duration": 23,
+          "goals": [
+            "Du beherrschst wichtige Einmaleinsaufgaben.",
+            "Du teilst mit und ohne Rest.",
+            "Du nutzt schriftliche und halbschriftliche Rechenwege."
+          ],
+          "explanation": [
+            "Multiplikation bedeutet gleich große Gruppen zusammenzuzählen. 4 · 6 bedeutet vier Gruppen mit je sechs Dingen. Die Tauschaufgabe 6 · 4 hat denselben Wert.",
+            "Bei einer Division mit Rest verteilst du so viele vollständige Gruppen wie möglich. 14 : 3 = 4 Rest 2, denn 4 Gruppen zu 3 ergeben 12 und 2 bleiben übrig.",
+            "Beim schriftlichen Multiplizieren kannst du Stellenwerte einzeln berechnen und anschließend zusammenfassen. Überschlag und Umkehraufgabe helfen bei der Kontrolle."
+          ],
+          "example": {
+            "title": "Beispiel: 17 : 5",
+            "steps": [
+              "5 passt dreimal in 17, denn 3 · 5 = 15.",
+              "17 − 15 = 2.",
+              "Ergebnis: 17 : 5 = 3 Rest 2."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 7 · 8?",
+              "options": [
+                {
+                  "text": "54",
+                  "correct": false,
+                  "feedback": "7 · 8 ist nicht 54."
+                },
+                {
+                  "text": "56",
+                  "correct": true,
+                  "feedback": "Richtig: Sieben Gruppen mit je acht ergeben 56."
+                },
+                {
+                  "text": "58",
+                  "correct": false,
+                  "feedback": "58 ist um 2 zu groß."
+                },
+                {
+                  "text": "64",
+                  "correct": false,
+                  "feedback": "64 ist 8 · 8."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 17 : 5 mit Rest?",
+              "options": [
+                {
+                  "text": "2 Rest 7",
+                  "correct": false,
+                  "feedback": "2 · 5 + 7 = 17, aber der Rest muss kleiner als 5 sein."
+                },
+                {
+                  "text": "3 Rest 2",
+                  "correct": true,
+                  "feedback": "Richtig: 3 · 5 = 15 und 2 bleiben übrig."
+                },
+                {
+                  "text": "4 Rest 1",
+                  "correct": false,
+                  "feedback": "4 · 5 ist schon 20 und zu groß."
+                },
+                {
+                  "text": "5 Rest 2",
+                  "correct": false,
+                  "feedback": "5 · 5 = 25 und ist zu groß."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 124 · 3?",
+              "options": [
+                {
+                  "text": "342",
+                  "correct": false,
+                  "feedback": "124 · 3 ist 372, nicht 342."
+                },
+                {
+                  "text": "362",
+                  "correct": false,
+                  "feedback": "124 · 3 ist 372, nicht 362."
+                },
+                {
+                  "text": "372",
+                  "correct": true,
+                  "feedback": "Richtig: 100 · 3 + 20 · 3 + 4 · 3 = 300 + 60 + 12 = 372."
+                },
+                {
+                  "text": "382",
+                  "correct": false,
+                  "feedback": "382 ist um 10 zu groß."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SN-GS-3-MA-L4",
+          "title": "Geometrie-Labor: Figuren, Körper und Flächen",
+          "duration": 23,
+          "goals": [
+            "Du erkennst Dreiecke und Vierecke.",
+            "Du beschreibst Körper und Netze.",
+            "Du untersuchst Umfang, Flächen und Symmetrie."
+          ],
+          "explanation": [
+            "Dreiecke und Vierecke kannst du nach ihren Eigenschaften beschreiben. Beim Parallelogramm sind jeweils gegenüberliegende Seiten parallel.",
+            "Umfang ist die Länge des Randes einer Figur. Flächeninhalt beschreibt, wie viel Fläche innen liegt. Du kannst Flächen durch Zerlegen, Ergänzen, Auszählen und Schätzen vergleichen.",
+            "Pyramide, Kegel und Zylinder sind Körper. Würfel- und Quadernetze zeigen, wie die Flächen eines Körpers aufgeklappt zusammenhängen. Ornamente können durch Achsen-, Schiebe- oder Drehsymmetrie entstehen."
+          ],
+          "example": {
+            "title": "Beispiel: Umfang eines Rechtecks",
+            "steps": [
+              "Länge 5 cm, Breite 3 cm.",
+              "Addiere alle Seiten: 5 + 3 + 5 + 3.",
+              "Der Umfang beträgt 16 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Beschreibung passt zu einem Parallelogramm?",
+              "options": [
+                {
+                  "text": "Alle vier Seiten müssen gleich lang sein.",
+                  "correct": false,
+                  "feedback": "Ein Parallelogramm muss nicht vier gleich lange Seiten haben."
+                },
+                {
+                  "text": "Gegenüberliegende Seiten sind parallel.",
+                  "correct": true,
+                  "feedback": "Richtig: Die gegenüberliegenden Seiten sind parallel."
+                },
+                {
+                  "text": "Es hat immer vier rechte Winkel.",
+                  "correct": false,
+                  "feedback": "Vier rechte Winkel sind ein Rechteck-Merkmal."
+                },
+                {
+                  "text": "Es hat drei Ecken.",
+                  "correct": false,
+                  "feedback": "Ein Viereck hat vier Ecken."
+                }
+              ]
+            },
+            {
+              "question": "Ein Rechteck ist 5 cm lang und 3 cm breit. Wie groß ist der Umfang?",
+              "options": [
+                {
+                  "text": "8 cm",
+                  "correct": false,
+                  "feedback": "8 cm ist nur Länge plus Breite."
+                },
+                {
+                  "text": "15 cm",
+                  "correct": false,
+                  "feedback": "15 cm ist nicht die Summe aller Seiten."
+                },
+                {
+                  "text": "16 cm",
+                  "correct": true,
+                  "feedback": "Richtig: 5 + 3 + 5 + 3 = 16 cm."
+                },
+                {
+                  "text": "30 cm",
+                  "correct": false,
+                  "feedback": "30 cm ist nicht der Umfang."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Körper hat eine Spitze und eine kreisförmige Grundfläche?",
+              "options": [
+                {
+                  "text": "Würfel",
+                  "correct": false,
+                  "feedback": "Ein Würfel hat sechs quadratische Flächen und keine Spitze."
+                },
+                {
+                  "text": "Quader",
+                  "correct": false,
+                  "feedback": "Ein Quader hat sechs Rechteckflächen und keine Spitze."
+                },
+                {
+                  "text": "Kegel",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Kegel hat eine kreisförmige Grundfläche und eine Spitze."
+                },
+                {
+                  "text": "Zylinder",
+                  "correct": false,
+                  "feedback": "Ein Zylinder hat zwei kreisförmige Grundflächen und keine Spitze."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SN-GS-3-MA-L5",
+          "title": "Größen-Check: Geld, Länge, Zeit und Masse",
+          "duration": 21,
+          "goals": [
+            "Du rechnest mit Geldbeträgen.",
+            "Du misst und wandelst Längen, Zeit und Massen um.",
+            "Du schätzt Größen und prüfst Ergebnisse."
+          ],
+          "explanation": [
+            "Geldbeträge kannst du in Euro und Cent darstellen. Achte beim Rechnen darauf, dass 100 Cent einen Euro ergeben.",
+            "Bei Längen helfen Zentimeter, Meter und Kilometer. Bei Zeit rechnest du mit Stunden, Minuten und Sekunden. Eine Stunde hat 60 Minuten, eine Minute 60 Sekunden.",
+            "Massen werden zum Beispiel in Gramm und Kilogramm angegeben. 1 kg sind 1 000 g. Beim Schätzen vergleichst du mit bekannten Gegenständen oder Strecken."
+          ],
+          "example": {
+            "title": "Beispiel: 2 km in Meter",
+            "steps": [
+              "1 km entspricht 1 000 m.",
+              "2 · 1 000 = 2 000.",
+              "2 km = 2 000 m."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Meter sind 3 km?",
+              "options": [
+                {
+                  "text": "30 m",
+                  "correct": false,
+                  "feedback": "30 m ist viel zu kurz."
+                },
+                {
+                  "text": "300 m",
+                  "correct": false,
+                  "feedback": "300 m sind nur 0,3 km."
+                },
+                {
+                  "text": "3 000 m",
+                  "correct": true,
+                  "feedback": "Richtig: 3 · 1 000 m = 3 000 m."
+                },
+                {
+                  "text": "30 000 m",
+                  "correct": false,
+                  "feedback": "30 000 m sind 30 km."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Minuten sind 1 Stunde und 25 Minuten?",
+              "options": [
+                {
+                  "text": "75",
+                  "correct": false,
+                  "feedback": "60 + 25 ergibt nicht 75."
+                },
+                {
+                  "text": "80",
+                  "correct": false,
+                  "feedback": "60 + 25 ergibt nicht 80."
+                },
+                {
+                  "text": "85",
+                  "correct": true,
+                  "feedback": "Richtig: 60 + 25 = 85 Minuten."
+                },
+                {
+                  "text": "95",
+                  "correct": false,
+                  "feedback": "95 Minuten wären 1 Stunde und 35 Minuten."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Gramm sind 2 kg?",
+              "options": [
+                {
+                  "text": "20 g",
+                  "correct": false,
+                  "feedback": "20 g ist deutlich weniger als 2 kg."
+                },
+                {
+                  "text": "200 g",
+                  "correct": false,
+                  "feedback": "200 g sind 0,2 kg."
+                },
+                {
+                  "text": "2 000 g",
+                  "correct": true,
+                  "feedback": "Richtig: 2 · 1 000 = 2 000 g."
+                },
+                {
+                  "text": "20 000 g",
+                  "correct": false,
+                  "feedback": "20 000 g sind 20 kg."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SN-GS-3-MA-L6",
+          "title": "Daten-Detektive: Diagramme, Kombinationen und Zufall",
+          "duration": 20,
+          "goals": [
+            "Du erstellst Säulen- und Balkendiagramme.",
+            "Du löst einfache kombinatorische Aufgaben.",
+            "Du unterscheidest sichere, mögliche und unmögliche Ereignisse."
+          ],
+          "explanation": [
+            "Eine Strichliste hilft, Daten beim Sammeln festzuhalten. Anschließend kannst du Häufigkeiten in einem Säulen- oder Balkendiagramm darstellen und Fragen dazu beantworten.",
+            "Bei kombinatorischen Aufgaben suchst du alle Möglichkeiten. Eine Tabelle oder geordnete Liste hilft dir, nichts zu vergessen oder doppelt zu zählen.",
+            "Bei einem Zufallsexperiment kannst du vorhersagen und anschließend ausprobieren, was passieren kann. Sicher bedeutet: Es tritt immer ein. Unmöglich bedeutet: Es kann nicht eintreten."
+          ],
+          "example": {
+            "title": "Beispiel: Zwei T-Shirts und drei Hosen kombinieren",
+            "steps": [
+              "Zu T-Shirt 1 passen Hose 1, 2 und 3.",
+              "Zu T-Shirt 2 passen ebenfalls Hose 1, 2 und 3.",
+              "Es gibt 3 + 3 = 6 Kombinationen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "In einer Umfrage nennen 7 Kinder Apfel, 4 Banane und 3 Birne. Wie viele Kinder wurden befragt?",
+              "options": [
+                {
+                  "text": "11",
+                  "correct": false,
+                  "feedback": "7 + 4 ergibt erst 11; Birne fehlt."
+                },
+                {
+                  "text": "12",
+                  "correct": false,
+                  "feedback": "7 + 3 ergibt 10; Banane fehlt."
+                },
+                {
+                  "text": "14",
+                  "correct": true,
+                  "feedback": "Richtig: 7 + 4 + 3 = 14."
+                },
+                {
+                  "text": "15",
+                  "correct": false,
+                  "feedback": "7 + 4 + 3 ergibt nicht 15."
+                }
+              ]
+            },
+            {
+              "question": "Ein normaler Würfel hat die Zahlen 1 bis 6. Eine 8 zu würfeln ist …",
+              "options": [
+                {
+                  "text": "sicher",
+                  "correct": false,
+                  "feedback": "Eine 8 steht auf keiner Würfelseite."
+                },
+                {
+                  "text": "möglich",
+                  "correct": false,
+                  "feedback": "Das Ereignis kann nicht eintreten."
+                },
+                {
+                  "text": "unmöglich",
+                  "correct": true,
+                  "feedback": "Richtig: Nur 1 bis 6 sind mögliche Ergebnisse."
+                },
+                {
+                  "text": "wahrscheinlicher als eine 6",
+                  "correct": false,
+                  "feedback": "Eine 8 ist bei diesem Würfel unmöglich."
+                }
+              ]
+            },
+            {
+              "question": "Du hast 2 T-Shirts und 3 Hosen. Wie viele Outfits aus einem T-Shirt und einer Hose sind möglich?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "2 + 3 zählt Kleidungsstücke, nicht Kombinationen."
+                },
+                {
+                  "text": "6",
+                  "correct": true,
+                  "feedback": "Richtig: 2 · 3 = 6 mögliche Kombinationen."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "8 ergibt sich nicht aus 2 mal 3."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "9 wären zum Beispiel 3 T-Shirts und 3 Hosen."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 11,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik",
-    "profilesWithInteractiveLernWeltLessons": 8,
-    "totalInteractiveLessons": 55,
+    "officialSchoolSpecificProfiles": 12,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik; Sachsen · Grundschule · Klasse 3 · Mathematik",
+    "profilesWithInteractiveLernWeltLessons": 9,
+    "totalInteractiveLessons": 61,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
     "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
   }
