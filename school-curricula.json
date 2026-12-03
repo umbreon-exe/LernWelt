@@ -7831,14 +7831,2446 @@
           ]
         }
       ]
+    },
+    {
+      "id": "BW-GS-1-2-MA",
+      "state": "Baden-Württemberg",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 1,
+      "gradeTo": 2,
+      "gradeLabel": "Klassen 1/2",
+      "title": "Baden-Württemberg · Grundschule · Klassen 1/2 · Mathematik",
+      "officialUrl": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GS_M",
+      "sourceName": "Bildungsplan Baden-Württemberg – Grundschule Mathematik, Fachplan V2 vom 29.02.2024",
+      "status": "official_current_primary_plan_grade_band_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-02-29",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der Fachplan ist für die Grundschule in den gemeinsamen Jahrgangsbändern 1/2 und 3/4 gegliedert. Dieses Profil bildet ausschließlich das Band 1/2 ab.",
+      "organizationNote": "Die amtliche Gliederung nennt Klassen 1/2 gemeinsam. Die Inhalte werden daher nicht als getrennte amtliche Stofflisten ausgegeben.",
+      "domains": [
+        {
+          "title": "1 · Zahlen und Operationen",
+          "topics": [
+            "Zahldarstellungen und Zahlbeziehungen verstehen",
+            "Rechenoperationen verstehen und beherrschen",
+            "In Sachsituationen rechnen"
+          ]
+        },
+        {
+          "title": "2 · Raum und Form",
+          "topics": [
+            "Sich im Raum orientieren",
+            "Einfache geometrische Figuren erkennen und benennen",
+            "Einfache geometrische Abbildungen erkennen und benennen",
+            "Flächen legen und auslegen"
+          ]
+        },
+        {
+          "title": "3 · Größen und Messen",
+          "topics": [
+            "Größenvorstellungen anbahnen und entwickeln",
+            "Mit Größen in Sachsituationen umgehen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Aus einfachen Situationen Daten erfassen und darstellen",
+            "Einfache Zufallsexperimente durchführen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BW-GS-1-2-MA-L1",
+          "title": "Zahlen zerlegen und vergleichen",
+          "duration": 15,
+          "goals": [
+            "Du zerlegst zweistellige Zahlen in Zehner und Einer.",
+            "Du vergleichst Zahlen und ordnest sie."
+          ],
+          "explanation": [
+            "Im Zehnersystem bündelst du zehn Einer zu einem Zehner. So besteht 47 aus vier Zehnern und sieben Einern.",
+            "Beim Vergleichen zweistelliger Zahlen schaust du zuerst auf die Zehner. Nur bei gleichen Zehnern vergleichst du die Einer."
+          ],
+          "example": {
+            "title": "Beispiel: 36 und 63 vergleichen",
+            "steps": [
+              "36 hat 3 Zehner und 6 Einer.",
+              "63 hat 6 Zehner und 3 Einer.",
+              "6 Zehner sind mehr als 3 Zehner. Deshalb gilt 63 > 36."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die 4 in 47?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false,
+                  "feedback": "Die 4 steht nicht an der Einerstelle."
+                },
+                {
+                  "text": "40",
+                  "correct": true,
+                  "feedback": "Die 4 steht an der Zehnerstelle und bedeutet 40."
+                },
+                {
+                  "text": "400",
+                  "correct": false,
+                  "feedback": "Für 400 bräuchte die Zahl eine Hunderterstelle."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist größer?",
+              "options": [
+                {
+                  "text": "58",
+                  "correct": false,
+                  "feedback": "58 hat nur 5 Zehner."
+                },
+                {
+                  "text": "85",
+                  "correct": true,
+                  "feedback": "85 hat 8 Zehner und ist deshalb größer als 58."
+                },
+                {
+                  "text": "Beide gleich",
+                  "correct": false,
+                  "feedback": "Die Zehnerstellen sind verschieden."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BW-GS-1-2-MA-L2",
+          "title": "Plus und Minus im Alltag",
+          "duration": 17,
+          "goals": [
+            "Du erkennst Addition und Subtraktion in Textaufgaben.",
+            "Du rechnest mit Zehnern und Einern."
+          ],
+          "explanation": [
+            "Bei einer Addition werden Mengen zusammengezählt. Bei einer Subtraktion wird etwas weggenommen oder ein Unterschied bestimmt.",
+            "Du kannst Zahlen in Zehner und Einer zerlegen und Teilschritte nacheinander berechnen."
+          ],
+          "example": {
+            "title": "Beispiel: 27 + 15",
+            "steps": [
+              "Zerlege 15 in 10 und 5.",
+              "27 + 10 = 37.",
+              "37 + 5 = 42."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Im Regal stehen 28 Bücher. Es kommen 14 dazu. Wie viele sind es jetzt?",
+              "options": [
+                {
+                  "text": "32",
+                  "correct": false,
+                  "feedback": "Du hast nur 4 addiert."
+                },
+                {
+                  "text": "42",
+                  "correct": true,
+                  "feedback": "28 + 14 = 42 Bücher."
+                },
+                {
+                  "text": "44",
+                  "correct": false,
+                  "feedback": "Rechne erst +10 und danach +4."
+                }
+              ]
+            },
+            {
+              "question": "Du hast 53 Murmeln und gibst 21 ab. Wie viele bleiben?",
+              "options": [
+                {
+                  "text": "32",
+                  "correct": true,
+                  "feedback": "53 − 21 = 32 Murmeln."
+                },
+                {
+                  "text": "34",
+                  "correct": false,
+                  "feedback": "Ziehe zuerst 20 und dann 1 ab."
+                },
+                {
+                  "text": "42",
+                  "correct": false,
+                  "feedback": "Prüfe Einer und Zehner getrennt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BW-GS-1-2-MA-L3",
+          "title": "Formen, Längen und Daten",
+          "duration": 18,
+          "goals": [
+            "Du erkennst einfache ebene Figuren.",
+            "Du misst und vergleichst Längen.",
+            "Du liest einfache Tabellen."
+          ],
+          "explanation": [
+            "Ein Dreieck hat drei Ecken und drei Seiten. Ein Viereck hat vier Ecken und vier Seiten.",
+            "Zum Messen nutzt du zum Beispiel Zentimeter und ein Lineal. Daten kannst du in einer Strichliste oder Tabelle sammeln."
+          ],
+          "example": {
+            "title": "Beispiel: Eine Strecke messen",
+            "steps": [
+              "Lege den Nullpunkt des Lineals an den Anfang.",
+              "Lies am Endpunkt die Zentimeter ab.",
+              "Vergleiche Längen nur mit derselben Einheit."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Ecken hat ein Dreieck?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": true,
+                  "feedback": "Ein Dreieck hat genau drei Ecken."
+                },
+                {
+                  "text": "4",
+                  "correct": false,
+                  "feedback": "Vier Ecken hat ein Viereck."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "Ein Fünfeck hat fünf Ecken."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Zentimeter sind ein Meter?",
+              "options": [
+                {
+                  "text": "10 cm",
+                  "correct": false,
+                  "feedback": "10 cm sind ein Zehntel Meter."
+                },
+                {
+                  "text": "100 cm",
+                  "correct": true,
+                  "feedback": "1 m = 100 cm."
+                },
+                {
+                  "text": "1 000 cm",
+                  "correct": false,
+                  "feedback": "1 000 cm sind 10 Meter."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BW-GS-3-4-MA",
+      "state": "Baden-Württemberg",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 3,
+      "gradeTo": 4,
+      "gradeLabel": "Klassen 3/4",
+      "title": "Baden-Württemberg · Grundschule · Klassen 3/4 · Mathematik",
+      "officialUrl": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GS_M",
+      "sourceName": "Bildungsplan Baden-Württemberg – Grundschule Mathematik, Fachplan V2, Jahrgangsband 3/4",
+      "status": "official_current_primary_plan_grade_band_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-02-29",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der Fachplan 3/4 baut die vier mathematischen Kompetenzbereiche Zahl und Operation, Raum und Form, Größen und Messen sowie Daten und Zufall aus.",
+      "organizationNote": "Die amtliche Fachplanseite führt Klasse 3/4 als gemeinsames Band. LernWelt trennt die Inhalte nicht in vermeintlich verbindliche Einzelklassen.",
+      "domains": [
+        {
+          "title": "1 · Zahlen und Operationen",
+          "topics": [
+            "Zahldarstellungen und Zahlbeziehungen verstehen",
+            "Rechenoperationen verstehen und beherrschen",
+            "Rechenoperationen in Kontexten anwenden"
+          ]
+        },
+        {
+          "title": "2 · Raum und Form",
+          "topics": [
+            "Über räumliches Vorstellungsvermögen verfügen",
+            "Geometrische Figuren untersuchen und darstellen",
+            "Geometrische Abbildungen erkennen und darstellen",
+            "Flächen- und Rauminhalte messen und vergleichen"
+          ]
+        },
+        {
+          "title": "3 · Größen und Messen",
+          "topics": [
+            "Über Größenvorstellungen verfügen",
+            "Mit Größen in Kontexten umgehen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Daten erfassen, darstellen und interpretieren",
+            "Wahrscheinlichkeiten von Ereignissen in Zufallsexperimenten vergleichen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BW-GS-3-4-MA-L1",
+          "title": "Zahlen verstehen und geschickt rechnen",
+          "duration": 18,
+          "goals": [
+            "Du zerlegst größere Zahlen nach Stellenwerten.",
+            "Du wählst Rechenwege und überprüfst Ergebnisse."
+          ],
+          "explanation": [
+            "Der Stellenwert einer Ziffer hängt von ihrer Position ab. In 5 284 steht die 5 für 5 000.",
+            "Bei größeren Rechnungen helfen Zerlegen, Überschlagen und Rechengesetze."
+          ],
+          "example": {
+            "title": "Beispiel: 2 450 + 1 300",
+            "steps": [
+              "2 000 + 1 000 = 3 000.",
+              "450 + 300 = 750.",
+              "Zusammen ergibt das 3 750."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die 7 in 4 721?",
+              "options": [
+                {
+                  "text": "7",
+                  "correct": false,
+                  "feedback": "Das wäre die Einerstelle."
+                },
+                {
+                  "text": "70",
+                  "correct": true,
+                  "feedback": "Die 7 steht an der Zehnerstelle und hat den Wert 70."
+                },
+                {
+                  "text": "700",
+                  "correct": false,
+                  "feedback": "Die Hunderterstelle ist nicht die 7."
+                }
+              ]
+            },
+            {
+              "question": "Was ist ein sinnvoller Überschlag für 398 + 204?",
+              "options": [
+                {
+                  "text": "Etwa 100",
+                  "correct": false,
+                  "feedback": "Die Summe ist deutlich größer als 100."
+                },
+                {
+                  "text": "Etwa 600",
+                  "correct": true,
+                  "feedback": "398 ist etwa 400 und 204 etwa 200. Zusammen etwa 600."
+                },
+                {
+                  "text": "Etwa 1 000",
+                  "correct": false,
+                  "feedback": "Die Summe liegt ungefähr bei 600."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BW-GS-3-4-MA-L2",
+          "title": "Malnehmen, Teilen und Sachaufgaben",
+          "duration": 17,
+          "goals": [
+            "Du nutzt Multiplikation als gleich große Gruppen.",
+            "Du erkennst Division als Umkehroperation."
+          ],
+          "explanation": [
+            "Multiplikation fasst gleiche Mengen zusammen. 4 · 6 bedeutet vier Gruppen mit je sechs Dingen.",
+            "Division verteilt eine Menge oder bestimmt, wie oft eine Zahl in eine andere passt."
+          ],
+          "example": {
+            "title": "Beispiel: 6 · 8",
+            "steps": [
+              "Es gibt 6 Gruppen mit je 8 Gegenständen.",
+              "6 · 8 = 48.",
+              "Zur Kontrolle: 48 : 6 = 8."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 7 · 8?",
+              "options": [
+                {
+                  "text": "54",
+                  "correct": false,
+                  "feedback": "Prüfe die Einmaleinsreihe der 7."
+                },
+                {
+                  "text": "56",
+                  "correct": true,
+                  "feedback": "7 · 8 = 56."
+                },
+                {
+                  "text": "64",
+                  "correct": false,
+                  "feedback": "8 · 8 wäre 64."
+                }
+              ]
+            },
+            {
+              "question": "48 Kekse werden auf 6 Teller verteilt. Wie viele liegen auf jedem Teller?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist die Anzahl der Teller."
+                },
+                {
+                  "text": "7",
+                  "correct": false,
+                  "feedback": "6 · 7 = 42."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "48 : 6 = 8 Kekse pro Teller."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BW-GS-3-4-MA-L3",
+          "title": "Geometrie, Größen und Daten untersuchen",
+          "duration": 19,
+          "goals": [
+            "Du beschreibst Eigenschaften von Figuren und Körpern.",
+            "Du misst Größen und deutest Datendarstellungen."
+          ],
+          "explanation": [
+            "Geometrische Figuren werden anhand ihrer Eigenschaften beschrieben, zum Beispiel Seiten, Ecken und rechte Winkel.",
+            "Messwerte brauchen eine passende Einheit. In Tabellen und Diagrammen kannst du Daten vergleichen."
+          ],
+          "example": {
+            "title": "Beispiel: Umfang eines Rechtecks",
+            "steps": [
+              "Ein Rechteck ist 5 cm lang und 3 cm breit.",
+              "Der Umfang ist 5 + 3 + 5 + 3.",
+              "Der Umfang beträgt 16 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Ein Rechteck ist 4 cm lang und 2 cm breit. Wie groß ist sein Umfang?",
+              "options": [
+                {
+                  "text": "8 cm",
+                  "correct": false,
+                  "feedback": "Du hast nicht alle vier Seiten addiert."
+                },
+                {
+                  "text": "12 cm",
+                  "correct": true,
+                  "feedback": "4 + 2 + 4 + 2 = 12 cm."
+                },
+                {
+                  "text": "16 cm",
+                  "correct": false,
+                  "feedback": "Du hast die Seiten zu oft gezählt."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung eignet sich gut, um Häufigkeiten zu vergleichen?",
+              "options": [
+                {
+                  "text": "Säulendiagramm",
+                  "correct": true,
+                  "feedback": "Ein Säulendiagramm macht Häufigkeiten gut vergleichbar."
+                },
+                {
+                  "text": "Wetterkarte",
+                  "correct": false,
+                  "feedback": "Eine Wetterkarte zeigt Wetterdaten."
+                },
+                {
+                  "text": "Zeitleiste",
+                  "correct": false,
+                  "feedback": "Eine Zeitleiste ordnet Ereignisse zeitlich."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MV-GS-1-2-MA",
+      "state": "Mecklenburg-Vorpommern",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 1,
+      "gradeTo": 2,
+      "gradeLabel": "Schuleingangsphase · Jahrgänge 1/2",
+      "title": "Mecklenburg-Vorpommern · Grundschule · Schuleingangsphase · Mathematik",
+      "officialUrl": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_AB_Ma_1-4_2024.pdf",
+      "sourceName": "Rahmenplan Mathematik Mecklenburg-Vorpommern · Primarbereich 2024",
+      "status": "official_current_primary_plan_phase_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der Rahmenplan unterscheidet die Schuleingangsphase sowie Jahrgangsstufe 3 und 4. Dieses Profil bildet die flexible Schuleingangsphase ab.",
+      "organizationNote": "Die Schuleingangsphase ist im Original eine gemeinsame, flexibel gestaltete Stufe; sie wird nicht als getrennte Jahrgangsliste ausgegeben.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlen darstellen, lesen und schreiben",
+            "Zahlbeziehungen und Zahlzerlegungen erkennen",
+            "Addieren und Subtrahieren in passenden Zahlenräumen",
+            "Rechenwege erklären und kontrollieren"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Geld, Länge und Zeit in Alltagssituationen nutzen",
+            "Größen vergleichen, schätzen und messen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Lagebeziehungen und Orientierung beschreiben",
+            "Einfache Figuren und Muster erkennen",
+            "Symmetrische Figuren handelnd untersuchen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Daten sammeln und in einfachen Tabellen darstellen",
+            "Einfache kombinatorische Fragen durch Probieren lösen",
+            "Einfache Zufallssituationen erkunden"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "MV-GS-1-2-MA-L1",
+          "title": "Zahlen darstellen und zerlegen",
+          "duration": 15,
+          "goals": [
+            "Du stellst Zahlen mit Zehnern und Einern dar.",
+            "Du erkennst Zahlbeziehungen."
+          ],
+          "explanation": [
+            "Zahlen lassen sich mit Plättchen, Zahlenstrahl und Stellenwertmaterial darstellen.",
+            "Beim Zerlegen findest du Teile, aus denen eine Zahl besteht."
+          ],
+          "example": {
+            "title": "Beispiel: 14 zerlegen",
+            "steps": [
+              "14 besteht aus 10 und 4.",
+              "14 kann auch als 7 und 7 dargestellt werden.",
+              "Beide Zerlegungen ergeben 14."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zerlegung ergibt 13?",
+              "options": [
+                {
+                  "text": "10 + 3",
+                  "correct": true,
+                  "feedback": "10 + 3 = 13."
+                },
+                {
+                  "text": "10 + 2",
+                  "correct": false,
+                  "feedback": "10 + 2 ergibt 12."
+                },
+                {
+                  "text": "8 + 4",
+                  "correct": false,
+                  "feedback": "8 + 4 ergibt 12."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl kommt nach 19?",
+              "options": [
+                {
+                  "text": "18",
+                  "correct": false,
+                  "feedback": "18 steht vor 19."
+                },
+                {
+                  "text": "20",
+                  "correct": true,
+                  "feedback": "Nach 19 kommt 20."
+                },
+                {
+                  "text": "21",
+                  "correct": false,
+                  "feedback": "21 kommt nach 20."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-1-2-MA-L2",
+          "title": "Rechnen mit Geld und Zeit",
+          "duration": 16,
+          "goals": [
+            "Du vergleichst Geldbeträge.",
+            "Du nutzt einfache Zeitangaben."
+          ],
+          "explanation": [
+            "Geldbeträge werden mit Euro und Cent angegeben. 1 Euro besteht aus 100 Cent.",
+            "Eine Stunde hat 60 Minuten, ein Tag 24 Stunden."
+          ],
+          "example": {
+            "title": "Beispiel: 1 Euro und 50 Cent",
+            "steps": [
+              "1 Euro sind 100 Cent.",
+              "Dazu kommen 50 Cent.",
+              "Insgesamt sind es 150 Cent."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Cent sind 2 Euro?",
+              "options": [
+                {
+                  "text": "20 Cent",
+                  "correct": false,
+                  "feedback": "20 Cent sind 0,20 Euro."
+                },
+                {
+                  "text": "100 Cent",
+                  "correct": false,
+                  "feedback": "100 Cent sind genau 1 Euro."
+                },
+                {
+                  "text": "200 Cent",
+                  "correct": true,
+                  "feedback": "2 Euro entsprechen 200 Cent."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Minuten hat eine Stunde?",
+              "options": [
+                {
+                  "text": "30",
+                  "correct": false,
+                  "feedback": "30 Minuten sind eine halbe Stunde."
+                },
+                {
+                  "text": "60",
+                  "correct": true,
+                  "feedback": "Eine Stunde hat 60 Minuten."
+                },
+                {
+                  "text": "100",
+                  "correct": false,
+                  "feedback": "Eine Stunde hat nicht 100 Minuten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-1-2-MA-L3",
+          "title": "Formen, Muster und Tabellen",
+          "duration": 17,
+          "goals": [
+            "Du erkennst einfache Figuren und Symmetrien.",
+            "Du liest Informationen aus Tabellen."
+          ],
+          "explanation": [
+            "Ein Muster entsteht, wenn sich Formen oder Zahlen nach einer Regel wiederholen.",
+            "Eine Tabelle ordnet Informationen in Zeilen und Spalten."
+          ],
+          "example": {
+            "title": "Beispiel: Zahlenmuster",
+            "steps": [
+              "Starte mit 2.",
+              "Addiere jedes Mal 3: 2, 5, 8, 11.",
+              "Die Regel lautet: immer +3."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl setzt 2, 5, 8, … fort?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "Die Regel ist nicht +1."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "Die Regel ist nicht +2."
+                },
+                {
+                  "text": "11",
+                  "correct": true,
+                  "feedback": "Es wird jedes Mal 3 addiert: 8 + 3 = 11."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Ecken hat ein Quadrat?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "Drei Ecken hat ein Dreieck."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Ein Quadrat hat vier Ecken."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "Fünf Ecken hat ein Fünfeck."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MV-GS-3-MA",
+      "state": "Mecklenburg-Vorpommern",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 3,
+      "gradeTo": 3,
+      "gradeLabel": "Jahrgangsstufe 3",
+      "title": "Mecklenburg-Vorpommern · Grundschule · Jahrgangsstufe 3 · Mathematik",
+      "officialUrl": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_AB_Ma_1-4_2024.pdf",
+      "sourceName": "Rahmenplan Mathematik Mecklenburg-Vorpommern · Primarbereich 2024 · Jahrgangsstufe 3",
+      "status": "official_current_primary_plan_grade3_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Das Original weist Jahrgangsstufe 3 separat aus. Zentrale Inhalte sind Zahlen bis 1 000, Rechenoperationen, Größen, Geometrie, Daten und Zufall.",
+      "organizationNote": "Jahrgangsstufe 3 ist im Rahmenplan ein eigener Abschnitt mit verbindlichen Inhalten.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlen bis 1 000 darstellen und vergleichen",
+            "Dezimales Stellenwertsystem nutzen",
+            "Addieren und Subtrahieren im Zahlenraum bis 1 000",
+            "Multiplikation, Division und Rechenstrategien anwenden"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Geld, Längen und Zeitspannen umrechnen und vergleichen",
+            "Sachaufgaben mit Größen lösen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Geometrische Figuren und Körper untersuchen",
+            "Symmetrien erkennen und darstellen",
+            "Räumliche Orientierung und einfache Konstruktionen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Daten in Tabellen und Diagrammen darstellen",
+            "Kombinatorische Aufgaben systematisch bearbeiten",
+            "Einfache Zufallssituationen beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "MV-GS-3-MA-L1",
+          "title": "Der Zahlenraum bis 1 000",
+          "duration": 17,
+          "goals": [
+            "Du liest und zerlegst dreistellige Zahlen.",
+            "Du vergleichst Zahlen mithilfe der Stellenwerte."
+          ],
+          "explanation": [
+            "Dreistellige Zahlen bestehen aus Hundertern, Zehnern und Einern.",
+            "Beim Vergleichen entscheidest du von links nach rechts."
+          ],
+          "example": {
+            "title": "Beispiel: 583 zerlegen",
+            "steps": [
+              "583 = 500 + 80 + 3.",
+              "Die 5 bedeutet fünf Hunderter.",
+              "Die 8 bedeutet acht Zehner und die 3 drei Einer."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die 6 in 364?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "Das wäre der Einerwert."
+                },
+                {
+                  "text": "60",
+                  "correct": true,
+                  "feedback": "Die 6 steht an der Zehnerstelle und bedeutet 60."
+                },
+                {
+                  "text": "600",
+                  "correct": false,
+                  "feedback": "Das wäre der Hunderterwert."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist größer?",
+              "options": [
+                {
+                  "text": "708",
+                  "correct": false,
+                  "feedback": "708 ist kleiner als 780."
+                },
+                {
+                  "text": "780",
+                  "correct": true,
+                  "feedback": "780 hat 8 Zehner, 708 nur 0 Zehner."
+                },
+                {
+                  "text": "Beide gleich",
+                  "correct": false,
+                  "feedback": "Die Zahlen unterscheiden sich bei den Zehnern."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-3-MA-L2",
+          "title": "Schriftlich und halbschriftlich rechnen",
+          "duration": 18,
+          "goals": [
+            "Du wählst passende Rechenstrategien.",
+            "Du kontrollierst Ergebnisse durch Überschlagen."
+          ],
+          "explanation": [
+            "Bei schriftlichen Verfahren rechnest du stellenweise und achtest auf Überträge.",
+            "Ein Überschlag rundet Zahlen auf passende Werte."
+          ],
+          "example": {
+            "title": "Beispiel: 248 + 136",
+            "steps": [
+              "Einer: 8 + 6 = 14. Schreibe 4, übertrage 1.",
+              "Zehner: 4 + 3 + 1 = 8.",
+              "Hunderter: 2 + 1 = 3. Ergebnis: 384."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 356 + 127?",
+              "options": [
+                {
+                  "text": "473",
+                  "correct": false,
+                  "feedback": "Prüfe den Übertrag bei den Zehnern."
+                },
+                {
+                  "text": "483",
+                  "correct": true,
+                  "feedback": "356 + 127 = 483."
+                },
+                {
+                  "text": "493",
+                  "correct": false,
+                  "feedback": "Das Ergebnis ist 10 zu hoch."
+                }
+              ]
+            },
+            {
+              "question": "Was ist ein sinnvoller Überschlag für 198 + 304?",
+              "options": [
+                {
+                  "text": "Etwa 200",
+                  "correct": false,
+                  "feedback": "200 ist nur einer der Summanden."
+                },
+                {
+                  "text": "Etwa 500",
+                  "correct": true,
+                  "feedback": "200 + 300 ergibt ungefähr 500."
+                },
+                {
+                  "text": "Etwa 900",
+                  "correct": false,
+                  "feedback": "Die Summe liegt weit unter 900."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-3-MA-L3",
+          "title": "Daten und Geometrie entdecken",
+          "duration": 18,
+          "goals": [
+            "Du liest Tabellen und Säulendiagramme.",
+            "Du beschreibst Figuren mit Fachbegriffen."
+          ],
+          "explanation": [
+            "Eine Häufigkeitstabelle zeigt, wie oft etwas vorkommt. Ein Diagramm macht Unterschiede sichtbar.",
+            "In der Geometrie untersuchst du Seiten, Ecken, Winkel und Symmetrien."
+          ],
+          "example": {
+            "title": "Beispiel: Umfang eines Quadrats",
+            "steps": [
+              "Eine Seite ist 4 cm lang.",
+              "Ein Quadrat hat vier gleich lange Seiten.",
+              "Der Umfang ist 4 · 4 cm = 16 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "7 Stimmen für Fußball und 4 für Schwimmen: Was wurde häufiger gewählt?",
+              "options": [
+                {
+                  "text": "Fußball",
+                  "correct": true,
+                  "feedback": "7 Stimmen sind mehr als 4."
+                },
+                {
+                  "text": "Schwimmen",
+                  "correct": false,
+                  "feedback": "Schwimmen hat weniger Stimmen."
+                },
+                {
+                  "text": "Gleich oft",
+                  "correct": false,
+                  "feedback": "Die Häufigkeiten sind verschieden."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele gleich lange Seiten hat ein Quadrat?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "Zwei Seiten reichen nicht."
+                },
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "Drei Seiten bilden kein Quadrat."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Ein Quadrat hat vier gleich lange Seiten."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MV-GS-4-MA",
+      "state": "Mecklenburg-Vorpommern",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 4,
+      "gradeTo": 4,
+      "gradeLabel": "Jahrgangsstufe 4",
+      "title": "Mecklenburg-Vorpommern · Grundschule · Jahrgangsstufe 4 · Mathematik",
+      "officialUrl": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_AB_Ma_1-4_2024.pdf",
+      "sourceName": "Rahmenplan Mathematik Mecklenburg-Vorpommern · Primarbereich 2024 · Jahrgangsstufe 4",
+      "status": "official_current_primary_plan_grade4_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Das Original weist Jahrgangsstufe 4 separat aus. Dazu gehören Zahlen bis 1 000 000, vertiefte Rechenverfahren, Größen, Geometrie und Daten.",
+      "organizationNote": "Jahrgangsstufe 4 ist im Rahmenplan ein eigener Abschnitt.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlen bis 1 000 000 darstellen und vergleichen",
+            "Stellenwertsystem und Zahlbeziehungen nutzen",
+            "Schriftliche Rechenverfahren und Rechenstrategien verbinden",
+            "Sachaufgaben durch Überschlag und Rechnung lösen"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Größen in verschiedenen Einheiten angeben",
+            "Maße schätzen, messen und in Sachkontexten verwenden"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Geometrische Figuren und Körper beschreiben",
+            "Symmetrien und räumliche Beziehungen untersuchen",
+            "Flächen- und Rauminhalte vergleichen"
+          ]
+        },
+        {
+          "title": "4 · Daten und Zufall",
+          "topics": [
+            "Daten strukturiert erfassen und darstellen",
+            "Diagramme interpretieren und kritisch prüfen",
+            "Wahrscheinlichkeiten qualitativ vergleichen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "MV-GS-4-MA-L1",
+          "title": "Große Zahlen bis eine Million",
+          "duration": 18,
+          "goals": [
+            "Du liest und zerlegst große Zahlen.",
+            "Du vergleichst Zahlen mithilfe ihrer Stellenwerte."
+          ],
+          "explanation": [
+            "Große Zahlen werden in Einer, Zehner, Hunderter, Tausender, Zehntausender und Hunderttausender gegliedert.",
+            "Die Stellenwerte helfen dir, Zahlen sicher zu vergleichen."
+          ],
+          "example": {
+            "title": "Beispiel: 305 214",
+            "steps": [
+              "305 214 = 300 000 + 5 000 + 200 + 10 + 4.",
+              "Die Null zeigt, dass an dieser Stelle keine Zehntausender liegen.",
+              "Vergleiche große Zahlen von der höchsten Stelle aus."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die 4 in 824 615?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false,
+                  "feedback": "Das wäre eine Einerstelle."
+                },
+                {
+                  "text": "4 000",
+                  "correct": true,
+                  "feedback": "Die 4 steht an der Tausenderstelle und bedeutet 4 000."
+                },
+                {
+                  "text": "40 000",
+                  "correct": false,
+                  "feedback": "Die Zehntausenderstelle ist die 2."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist größer?",
+              "options": [
+                {
+                  "text": "605 900",
+                  "correct": false,
+                  "feedback": "605 900 ist kleiner."
+                },
+                {
+                  "text": "650 090",
+                  "correct": true,
+                  "feedback": "650 090 ist größer, weil die Zehntausenderstelle 5 statt 0 beträgt."
+                },
+                {
+                  "text": "Beide gleich",
+                  "correct": false,
+                  "feedback": "Die Zahlen unterscheiden sich."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-4-MA-L2",
+          "title": "Rechenverfahren prüfen und anwenden",
+          "duration": 18,
+          "goals": [
+            "Du wählst ein geeignetes Rechenverfahren.",
+            "Du kontrollierst Ergebnisse mit Umkehroperation oder Überschlag."
+          ],
+          "explanation": [
+            "Bei großen Rechnungen helfen schriftliche Verfahren, wenn du Stellenwerte sauber untereinander schreibst.",
+            "Durch Überschlag oder Umkehroperation prüfst du, ob das Ergebnis sinnvoll ist."
+          ],
+          "example": {
+            "title": "Beispiel: 2 400 : 6",
+            "steps": [
+              "24 Hunderter werden auf 6 Gruppen verteilt.",
+              "24 : 6 = 4.",
+              "Jede Gruppe erhält 400."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 3 600 : 9?",
+              "options": [
+                {
+                  "text": "300",
+                  "correct": false,
+                  "feedback": "9 · 300 = 2 700."
+                },
+                {
+                  "text": "400",
+                  "correct": true,
+                  "feedback": "3 600 : 9 = 400."
+                },
+                {
+                  "text": "600",
+                  "correct": false,
+                  "feedback": "9 · 600 = 5 400."
+                }
+              ]
+            },
+            {
+              "question": "Welche Rechnung kontrolliert 125 · 8?",
+              "options": [
+                {
+                  "text": "1 000 : 8 = 125",
+                  "correct": true,
+                  "feedback": "Die Division ist die Umkehroperation der Multiplikation."
+                },
+                {
+                  "text": "125 + 8 = 133",
+                  "correct": false,
+                  "feedback": "Addition ist keine Umkehroperation."
+                },
+                {
+                  "text": "125 − 8 = 117",
+                  "correct": false,
+                  "feedback": "Subtraktion prüft die Multiplikation nicht."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MV-GS-4-MA-L3",
+          "title": "Daten auswerten und Größen vergleichen",
+          "duration": 18,
+          "goals": [
+            "Du liest Daten aus Tabellen und Diagrammen ab.",
+            "Du rechnest mit Größen und vergleichst Ergebnisse."
+          ],
+          "explanation": [
+            "Eine Häufigkeitstabelle zeigt, wie oft eine Antwort vorkommt.",
+            "Achte auf Achsenbeschriftung und Einheiten, damit du Werte richtig interpretierst."
+          ],
+          "example": {
+            "title": "Beispiel: Längen umrechnen",
+            "steps": [
+              "1 Kilometer entspricht 1 000 Metern.",
+              "2 km sind 2 000 m.",
+              "Bei jeder Umrechnung schreibst du die Einheit mit."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Meter sind 3 km?",
+              "options": [
+                {
+                  "text": "30 m",
+                  "correct": false,
+                  "feedback": "30 m sind nur eine sehr kurze Strecke."
+                },
+                {
+                  "text": "300 m",
+                  "correct": false,
+                  "feedback": "300 m sind 0,3 km."
+                },
+                {
+                  "text": "3 000 m",
+                  "correct": true,
+                  "feedback": "3 · 1 000 m = 3 000 m."
+                }
+              ]
+            },
+            {
+              "question": "12 Stimmen für A und 18 für B: Wie viele Stimmen sind es zusammen?",
+              "options": [
+                {
+                  "text": "20",
+                  "correct": false,
+                  "feedback": "Du hast 10 Stimmen nicht mitgezählt."
+                },
+                {
+                  "text": "30",
+                  "correct": true,
+                  "feedback": "12 + 18 = 30 Stimmen."
+                },
+                {
+                  "text": "36",
+                  "correct": false,
+                  "feedback": "Die Summe ist zu groß."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-GS-1-2-MA",
+      "state": "Schleswig-Holstein",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 1,
+      "gradeTo": 2,
+      "gradeLabel": "Eingangsphase · Klassen 1/2",
+      "title": "Schleswig-Holstein · Grundschule · Eingangsphase · Mathematik",
+      "officialUrl": "https://fachportal.lernnetz.de/sh/fachanforderungen/mathematik.html",
+      "sourceName": "Fachanforderungen Mathematik Schleswig-Holstein · Primarstufe · 2. überarbeitete Auflage 2024",
+      "status": "official_current_primary_plan_phase_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Die 2024 überarbeiteten Fachanforderungen gelten aufwachsend. Die Eingangsphase umfasst Zahlenraum bis 20, erste Größen, Orientierung, Daten und einfache Zufallsexperimente.",
+      "organizationNote": "Die Fachanforderungen nutzen eine Eingangsphase sowie den gemeinsamen Jahrgangsbereich 3/4; die schulinterne Umsetzung konkretisiert die Reihenfolge.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlenraum bis 20 und Zahlzerlegungen",
+            "Grundvorstellungen von Zahlen und Operationen aufbauen",
+            "Addition und Subtraktion bis 20"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Geld, Zeit und Länge im Alltag verwenden",
+            "Messgeräte und Standardrepräsentanten kennenlernen",
+            "Größen schätzen, vergleichen und nutzen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Relationsbegriffe und einfache Pläne nutzen",
+            "Achsensymmetrie handelnd untersuchen",
+            "Mit dem Lineal umgehen"
+          ]
+        },
+        {
+          "title": "4 · Daten, Zufall und Kombinatorik",
+          "topics": [
+            "Daten im Zahlenraum erfassen",
+            "Einfache Tabellen und Schaubilder lesen",
+            "Einfache Zufallsexperimente und kombinatorische Fragen erkunden"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "SH-GS-1-2-MA-L1",
+          "title": "Zahlenraum bis 20",
+          "duration": 15,
+          "goals": [
+            "Du zerlegst Zahlen bis 20.",
+            "Du rechnest einfache Plus- und Minusaufgaben."
+          ],
+          "explanation": [
+            "Zahlzerlegungen zeigen, aus welchen Teilen eine Zahl besteht. 8 kann zum Beispiel aus 5 und 3 bestehen.",
+            "Beim Rechnen helfen Plättchen, Zahlenstrahl und bekannte Aufgaben."
+          ],
+          "example": {
+            "title": "Beispiel: 9 + 6",
+            "steps": [
+              "Zerlege die 6 in 1 und 5.",
+              "9 + 1 = 10.",
+              "10 + 5 = 15."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zerlegung ergibt 12?",
+              "options": [
+                {
+                  "text": "10 + 2",
+                  "correct": true,
+                  "feedback": "10 + 2 ergibt 12."
+                },
+                {
+                  "text": "10 + 1",
+                  "correct": false,
+                  "feedback": "10 + 1 ergibt 11."
+                },
+                {
+                  "text": "8 + 5",
+                  "correct": false,
+                  "feedback": "8 + 5 ergibt 13."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 17 − 8?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "17 − 9 wäre 8."
+                },
+                {
+                  "text": "9",
+                  "correct": true,
+                  "feedback": "17 − 8 = 9."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "17 − 7 wäre 10."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GS-1-2-MA-L2",
+          "title": "Messen, schätzen und vergleichen",
+          "duration": 16,
+          "goals": [
+            "Du vergleichst Längen und Zeitangaben.",
+            "Du wählst passende Messgeräte."
+          ],
+          "explanation": [
+            "Zum Messen musst du wissen, welche Größe du bestimmen möchtest. Ein Lineal eignet sich für kurze Längen, eine Uhr für Zeit.",
+            "Schätzen bedeutet, einen ungefähren Wert zu nennen."
+          ],
+          "example": {
+            "title": "Beispiel: 1 Meter",
+            "steps": [
+              "1 Meter entspricht 100 Zentimetern.",
+              "Ein Meterstab zeigt diese Länge direkt.",
+              "Vergleiche Längen nur mit derselben Einheit."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Einheit passt zur Länge eines Bleistifts?",
+              "options": [
+                {
+                  "text": "Kilometer",
+                  "correct": false,
+                  "feedback": "Kilometer sind für sehr lange Strecken."
+                },
+                {
+                  "text": "Zentimeter",
+                  "correct": true,
+                  "feedback": "Die Länge eines Bleistifts misst du in Zentimetern."
+                },
+                {
+                  "text": "Stunden",
+                  "correct": false,
+                  "feedback": "Stunden sind eine Zeiteinheit."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Cent sind 1 Euro?",
+              "options": [
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 Cent sind 0,10 Euro."
+                },
+                {
+                  "text": "100",
+                  "correct": true,
+                  "feedback": "1 Euro entspricht 100 Cent."
+                },
+                {
+                  "text": "1 000",
+                  "correct": false,
+                  "feedback": "1 000 Cent sind 10 Euro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GS-1-2-MA-L3",
+          "title": "Symmetrie und einfache Daten",
+          "duration": 17,
+          "goals": [
+            "Du findest einfache Spiegelachsen.",
+            "Du liest Informationen aus Tabellen."
+          ],
+          "explanation": [
+            "Eine Figur ist achsensymmetrisch, wenn zwei Hälften an einer Spiegelachse aufeinanderpassen.",
+            "In einer Tabelle werden Daten geordnet."
+          ],
+          "example": {
+            "title": "Beispiel: Stimmen zählen",
+            "steps": [
+              "Zähle für jede Antwort die Striche.",
+              "Trage die Anzahl in eine Tabelle ein.",
+              "Vergleiche, welche Anzahl größer ist."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Figur kann an einer mittigen Linie auf sich selbst gespiegelt werden?",
+              "options": [
+                {
+                  "text": "Ein symmetrisches Herz",
+                  "correct": true,
+                  "feedback": "Ein symmetrisches Herz kann an seiner Mittelachse gespiegelt werden."
+                },
+                {
+                  "text": "Eine beliebige krumme Linie",
+                  "correct": false,
+                  "feedback": "Eine beliebige Linie muss nicht symmetrisch sein."
+                },
+                {
+                  "text": "Jede Figur",
+                  "correct": false,
+                  "feedback": "Nicht jede Figur ist achsensymmetrisch."
+                }
+              ]
+            },
+            {
+              "question": "6 Stimmen für Rot und 4 für Blau: Was hat mehr Stimmen?",
+              "options": [
+                {
+                  "text": "Rot",
+                  "correct": true,
+                  "feedback": "6 ist größer als 4, also hat Rot mehr Stimmen."
+                },
+                {
+                  "text": "Blau",
+                  "correct": false,
+                  "feedback": "Blau hat weniger Stimmen."
+                },
+                {
+                  "text": "Gleich viele",
+                  "correct": false,
+                  "feedback": "Die Zahlen unterscheiden sich."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-GS-3-4-MA",
+      "state": "Schleswig-Holstein",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 3,
+      "gradeTo": 4,
+      "gradeLabel": "Jahrgangsstufen 3/4",
+      "title": "Schleswig-Holstein · Grundschule · Jahrgangsstufen 3/4 · Mathematik",
+      "officialUrl": "https://fachportal.lernnetz.de/sh/fachanforderungen/mathematik.html",
+      "sourceName": "Fachanforderungen Mathematik Schleswig-Holstein · Primarstufe · 2. überarbeitete Auflage 2024",
+      "status": "official_current_primary_plan_gradeband_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2024-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der gemeinsame Bereich 3/4 umfasst Zahlenraum bis 1 000, vertiefte Multiplikation und Division, Rechenverfahren, Maßeinheiten, Körper, Symmetrie, Daten und Wahrscheinlichkeit.",
+      "organizationNote": "Die Jahrgangsstufen 3/4 sind im Themenüberblick als gemeinsamer Bereich aufgeführt. Die konkrete Verteilung wird schulintern ausgestaltet.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlenraum bis 1 000",
+            "Multiplikation und Division vertiefen",
+            "Halbschriftlich und schriftlich addieren und subtrahieren",
+            "Überschlag, Runden und Rechnen in Kontexten"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Geld, Zeit und Länge in Sachsituationen nutzen",
+            "Größen vergleichen und in passenden Einheiten angeben"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Körper und Kantenmodelle untersuchen",
+            "Netze von Würfel und Quader erkennen",
+            "Symmetrie, Zirkel und Geodreieck nutzen"
+          ]
+        },
+        {
+          "title": "4 · Daten, Zufall und Kombinatorik",
+          "topics": [
+            "Daten und Häufigkeiten erfassen",
+            "Tabellen und Diagramme lesen und erstellen",
+            "Zufallsexperimente und qualitative Wahrscheinlichkeiten vergleichen",
+            "Kombinatorische Fragen systematisch lösen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "SH-GS-3-4-MA-L1",
+          "title": "Rechnen im Zahlenraum bis 1 000",
+          "duration": 17,
+          "goals": [
+            "Du zerlegst dreistellige Zahlen.",
+            "Du rechnest mit Addition und Subtraktion und rundest."
+          ],
+          "explanation": [
+            "Im Dezimalsystem steht jede Ziffer für Hunderter, Zehner oder Einer.",
+            "Beim Überschlagen rundest du auf passende Zehner oder Hunderter."
+          ],
+          "example": {
+            "title": "Beispiel: 426 + 258",
+            "steps": [
+              "Überschlag: 400 + 300 = 700.",
+              "Genau: 426 + 258 = 684.",
+              "684 liegt nahe bei 700 und ist plausibel."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was ist 375 + 248?",
+              "options": [
+                {
+                  "text": "613",
+                  "correct": false,
+                  "feedback": "Du hast einen Übertrag nicht berücksichtigt."
+                },
+                {
+                  "text": "623",
+                  "correct": true,
+                  "feedback": "375 + 248 = 623."
+                },
+                {
+                  "text": "633",
+                  "correct": false,
+                  "feedback": "Das Ergebnis ist 10 zu hoch."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Überschlag passt zu 492 + 311?",
+              "options": [
+                {
+                  "text": "Etwa 300",
+                  "correct": false,
+                  "feedback": "Die Summe ist größer als 300."
+                },
+                {
+                  "text": "Etwa 800",
+                  "correct": true,
+                  "feedback": "492 ≈ 500 und 311 ≈ 300, also ungefähr 800."
+                },
+                {
+                  "text": "Etwa 1 200",
+                  "correct": false,
+                  "feedback": "Die Summe ist deutlich kleiner als 1 200."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GS-3-4-MA-L2",
+          "title": "Multiplikation und Division vertiefen",
+          "duration": 17,
+          "goals": [
+            "Du nutzt Einmaleinswissen für größere Aufgaben.",
+            "Du erkennst Multiplikation und Division als Umkehroperationen."
+          ],
+          "explanation": [
+            "Eine Multiplikation kann als gleich große Gruppen verstanden werden. Bei der Division wird eine Gesamtmenge aufgeteilt.",
+            "Du kannst Aufgaben in kleinere Schritte zerlegen."
+          ],
+          "example": {
+            "title": "Beispiel: 24 · 3",
+            "steps": [
+              "Zerlege 24 in 20 und 4.",
+              "20 · 3 = 60 und 4 · 3 = 12.",
+              "60 + 12 = 72."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 36 : 4?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "8 · 4 = 32."
+                },
+                {
+                  "text": "9",
+                  "correct": true,
+                  "feedback": "36 : 4 = 9, denn 9 · 4 = 36."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 · 4 = 40."
+                }
+              ]
+            },
+            {
+              "question": "Was ist 15 · 6?",
+              "options": [
+                {
+                  "text": "80",
+                  "correct": false,
+                  "feedback": "15 · 5 wäre 75."
+                },
+                {
+                  "text": "90",
+                  "correct": true,
+                  "feedback": "15 · 6 = 90."
+                },
+                {
+                  "text": "96",
+                  "correct": false,
+                  "feedback": "16 · 6 wäre 96."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GS-3-4-MA-L3",
+          "title": "Körper, Diagramme und Zufall",
+          "duration": 18,
+          "goals": [
+            "Du erkennst Würfel- und Quadernetze.",
+            "Du deutest Diagramme und beschreibst Zufall."
+          ],
+          "explanation": [
+            "Ein Würfel hat sechs gleich große quadratische Flächen. Ein Netz ist eine aufgeklappte Darstellung seiner Flächen.",
+            "Bei Zufallsexperimenten kannst du vergleichen, welches Ergebnis wahrscheinlicher ist."
+          ],
+          "example": {
+            "title": "Beispiel: Wahrscheinlichkeit vergleichen",
+            "steps": [
+              "Ein Beutel enthält 5 rote und 1 blaue Kugel.",
+              "Es gibt mehr rote Kugeln als blaue.",
+              "Rot zu ziehen ist wahrscheinlicher, aber nicht sicher."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Flächen hat ein Würfel?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false,
+                  "feedback": "Ein Würfel hat sechs Flächen."
+                },
+                {
+                  "text": "6",
+                  "correct": true,
+                  "feedback": "Ein Würfel hat sechs quadratische Flächen."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "Ein Würfel hat acht Ecken, aber sechs Flächen."
+                }
+              ]
+            },
+            {
+              "question": "Ein Beutel enthält 5 rote und 1 blaue Kugel. Welche Farbe ist wahrscheinlicher?",
+              "options": [
+                {
+                  "text": "Rot",
+                  "correct": true,
+                  "feedback": "Es gibt mehr rote Kugeln, daher ist Rot wahrscheinlicher."
+                },
+                {
+                  "text": "Blau",
+                  "correct": false,
+                  "feedback": "Es gibt nur eine blaue Kugel."
+                },
+                {
+                  "text": "Beide gleich",
+                  "correct": false,
+                  "feedback": "Die Anzahlen sind verschieden."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-GS-1-2-MA",
+      "state": "Rheinland-Pfalz",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 1,
+      "gradeTo": 2,
+      "gradeLabel": "Kompetenzerwartungen am Ende des 2. Schuljahres",
+      "title": "Rheinland-Pfalz · Grundschule · bis Ende Schuljahr 2 · Mathematik",
+      "officialUrl": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Rechtsgrundlagen/Rahmenplaene/Rahmenplan_Grundschule_TRP_Mathe_01_08_2015.pdf",
+      "sourceName": "Teilrahmenplan Mathematik Rheinland-Pfalz · Grundschule · in Kraft seit 01.08.2015",
+      "status": "official_current_primary_plan_end_grade2_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2015-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der Teilrahmenplan weist Kompetenzerwartungen jeweils am Ende des 2. und des 4. Schuljahres aus. Dieses Profil nutzt den ersten verbindlichen Erwartungshorizont.",
+      "organizationNote": "Die Quelle formuliert Kompetenzerwartungen am Ende des 2. Schuljahres. Es werden keine getrennten amtlichen Klassenlisten erfunden.",
+      "domains": [
+        {
+          "title": "1 · Raum und Form",
+          "topics": [
+            "Lagebeziehungen in Ebene und Raum beschreiben",
+            "Elementare geometrische Figuren kennen und herstellen",
+            "Einfache geometrische Abbildungen verwenden"
+          ]
+        },
+        {
+          "title": "2 · Zahlen und Operationen",
+          "topics": [
+            "Zahlvorstellungen sowie Zahldarstellungen und Zahlbeziehungen entwickeln",
+            "Rechenoperationen verstehen und beherrschen",
+            "In Kontexten rechnen, nähern und schätzen"
+          ]
+        },
+        {
+          "title": "3 · Größen und Messen",
+          "topics": [
+            "Geldwerte, Längen und Zeitspannen vergleichen",
+            "Größeneinheiten und ihre Beziehungen kennen",
+            "Mit Größen in Sachsituationen umgehen"
+          ]
+        },
+        {
+          "title": "4 · Daten, Häufigkeit und Wahrscheinlichkeit",
+          "topics": [
+            "Einfache Listen, Tabellen und Diagramme lesen",
+            "Daten erfassen und darstellen",
+            "Häufigkeiten in einfachen Mustern vergleichen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "RP-GS-1-2-MA-L1",
+          "title": "Zahlen lesen, schreiben und zerlegen",
+          "duration": 15,
+          "goals": [
+            "Du liest und schreibst Zahlen sicher.",
+            "Du erkennst einfache Zahlzerlegungen."
+          ],
+          "explanation": [
+            "Zahlen stellen Mengen dar. Du kannst sie mit Gegenständen, Bildern oder Ziffern zeigen.",
+            "Beim Zerlegen findest du Teile, die zusammen die ganze Zahl ergeben."
+          ],
+          "example": {
+            "title": "Beispiel: 15 zerlegen",
+            "steps": [
+              "15 kann als 10 + 5 dargestellt werden.",
+              "Auch 7 + 8 ergibt 15.",
+              "Mit verschiedenen Zerlegungen kannst du Plus- und Minusaufgaben lösen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zerlegung ergibt 16?",
+              "options": [
+                {
+                  "text": "10 + 6",
+                  "correct": true,
+                  "feedback": "10 + 6 = 16."
+                },
+                {
+                  "text": "10 + 5",
+                  "correct": false,
+                  "feedback": "10 + 5 ergibt 15."
+                },
+                {
+                  "text": "8 + 7",
+                  "correct": false,
+                  "feedback": "8 + 7 ergibt 15."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 13 − 5?",
+              "options": [
+                {
+                  "text": "7",
+                  "correct": false,
+                  "feedback": "13 − 6 wäre 7."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "13 − 5 = 8."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "13 − 4 wäre 9."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RP-GS-1-2-MA-L2",
+          "title": "Orientieren und Formen erkennen",
+          "duration": 16,
+          "goals": [
+            "Du beschreibst Lagebeziehungen.",
+            "Du erkennst einfache ebene Figuren."
+          ],
+          "explanation": [
+            "Wörter wie links, rechts, vor, hinter, über und unter beschreiben die Lage von Gegenständen.",
+            "Geometrische Figuren erkennst du an ihren Seiten und Ecken."
+          ],
+          "example": {
+            "title": "Beispiel: Ein Rechteck",
+            "steps": [
+              "Ein Rechteck hat vier Seiten und vier Ecken.",
+              "Gegenüberliegende Seiten sind gleich lang.",
+              "Alle vier Innenwinkel sind rechte Winkel."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was bedeutet rechts von einem Gegenstand?",
+              "options": [
+                {
+                  "text": "Links von dir",
+                  "correct": false,
+                  "feedback": "Das beschreibt die linke Seite."
+                },
+                {
+                  "text": "Rechts von dir",
+                  "correct": true,
+                  "feedback": "Rechts bedeutet auf deiner rechten Seite."
+                },
+                {
+                  "text": "Immer hinter dir",
+                  "correct": false,
+                  "feedback": "Hinter dir ist eine andere Lagebeziehung."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Seiten hat ein Viereck?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "Ein Dreieck hat drei Seiten."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Ein Viereck hat vier Seiten."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "Ein Fünfeck hat fünf Seiten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RP-GS-1-2-MA-L3",
+          "title": "Größen und Daten im Alltag",
+          "duration": 17,
+          "goals": [
+            "Du vergleichst Längen, Geldwerte und Zeitspannen.",
+            "Du liest einfache Tabellen."
+          ],
+          "explanation": [
+            "Größen werden mit Einheiten angegeben, zum Beispiel Zentimeter, Meter, Euro und Minuten.",
+            "In Listen und Tabellen kannst du Informationen ordnen und Häufigkeiten vergleichen."
+          ],
+          "example": {
+            "title": "Beispiel: Daten aus einer Tabelle",
+            "steps": [
+              "Eine Tabelle zeigt 5 Stimmen für Katze und 3 für Hund.",
+              "5 ist größer als 3.",
+              "Katze wurde häufiger genannt."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Cent sind 1 Euro?",
+              "options": [
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 Cent sind ein Zehntel Euro."
+                },
+                {
+                  "text": "100",
+                  "correct": true,
+                  "feedback": "1 Euro sind 100 Cent."
+                },
+                {
+                  "text": "1 000",
+                  "correct": false,
+                  "feedback": "1 000 Cent sind 10 Euro."
+                }
+              ]
+            },
+            {
+              "question": "Welche Anzahl ist größer: 8 oder 6?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "8 ist größer als 6."
+                },
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist kleiner als 8."
+                },
+                {
+                  "text": "Beide gleich",
+                  "correct": false,
+                  "feedback": "Die Zahlen sind verschieden."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-GS-3-4-MA",
+      "state": "Rheinland-Pfalz",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 3,
+      "gradeTo": 4,
+      "gradeLabel": "Kompetenzerwartungen am Ende des 4. Schuljahres",
+      "title": "Rheinland-Pfalz · Grundschule · bis Ende Schuljahr 4 · Mathematik",
+      "officialUrl": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Rechtsgrundlagen/Rahmenplaene/Rahmenplan_Grundschule_TRP_Mathe_01_08_2015.pdf",
+      "sourceName": "Teilrahmenplan Mathematik Rheinland-Pfalz · Grundschule · in Kraft seit 01.08.2015",
+      "status": "official_current_primary_plan_end_grade4_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2015-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Der Teilrahmenplan beschreibt Kompetenzerwartungen bis zum Ende des 4. Schuljahres in Zahlen und Operationen, Raum und Form, Größen sowie Daten und Wahrscheinlichkeit.",
+      "organizationNote": "Die Quelle legt einen gemeinsamen Erwartungshorizont am Ende des 4. Schuljahres fest. LernWelt stellt ihn als Zielbereich der Klassen 3/4 dar.",
+      "domains": [
+        {
+          "title": "1 · Raum und Form",
+          "topics": [
+            "Sich in Ebene und Raum orientieren",
+            "Geometrische Figuren und Abbildungen herstellen und untersuchen",
+            "Flächen- und Rauminhalte bestimmen und vergleichen"
+          ]
+        },
+        {
+          "title": "2 · Zahlen und Operationen",
+          "topics": [
+            "Zahlen darstellen und Zahlbeziehungen verstehen",
+            "Rechenoperationen sicher anwenden",
+            "Überschlagen, schätzen und in Sachkontexten rechnen",
+            "Funktionale Beziehungen erkennen und beschreiben"
+          ]
+        },
+        {
+          "title": "3 · Größen und Messen",
+          "topics": [
+            "Geldwerte, Längen, Zeitspannen und weitere Größen nutzen",
+            "Größen umrechnen und in Sachaufgaben verwenden",
+            "Messen, Schätzen und Vergleichen"
+          ]
+        },
+        {
+          "title": "4 · Daten, Häufigkeit und Wahrscheinlichkeit",
+          "topics": [
+            "Daten aus Listen, Tabellen und Diagrammen entnehmen",
+            "Daten erfassen und darstellen",
+            "Häufigkeiten und einfache Zufallssituationen vergleichen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "RP-GS-3-4-MA-L1",
+          "title": "Zahlen und Rechenwege sicher nutzen",
+          "duration": 18,
+          "goals": [
+            "Du zerlegst größere Zahlen.",
+            "Du nutzt Rechenstrategien und überprüfst Ergebnisse."
+          ],
+          "explanation": [
+            "Zahlen lassen sich nach Stellenwerten zerlegen.",
+            "Beim Überschlagen rundest du passend. Bei Sachaufgaben entscheidest du, ob ein genaues Ergebnis oder eine Näherung sinnvoll ist."
+          ],
+          "example": {
+            "title": "Beispiel: 1 250 + 375",
+            "steps": [
+              "1 250 + 300 = 1 550.",
+              "1 550 + 75 = 1 625.",
+              "Überschlag: 1 200 + 400 ≈ 1 600."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 1 250 + 375?",
+              "options": [
+                {
+                  "text": "1 525",
+                  "correct": false,
+                  "feedback": "Du hast 100 zu wenig addiert."
+                },
+                {
+                  "text": "1 625",
+                  "correct": true,
+                  "feedback": "1 250 + 375 = 1 625."
+                },
+                {
+                  "text": "1 725",
+                  "correct": false,
+                  "feedback": "Du hast 100 zu viel addiert."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Überschlag passt zu 497 + 202?",
+              "options": [
+                {
+                  "text": "Etwa 300",
+                  "correct": false,
+                  "feedback": "Die Summe liegt deutlich über 300."
+                },
+                {
+                  "text": "Etwa 700",
+                  "correct": true,
+                  "feedback": "500 + 200 ≈ 700."
+                },
+                {
+                  "text": "Etwa 1 000",
+                  "correct": false,
+                  "feedback": "Die Summe liegt weit unter 1 000."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RP-GS-3-4-MA-L2",
+          "title": "Größen messen und umrechnen",
+          "duration": 17,
+          "goals": [
+            "Du nutzt passende Einheiten für Längen und Zeit.",
+            "Du löst Sachaufgaben mit Größen."
+          ],
+          "explanation": [
+            "Eine Größe muss mit einer passenden Einheit angegeben werden.",
+            "Bei Umrechnungen hilft dir, wie viele kleinere Einheiten in einer größeren Einheit stecken."
+          ],
+          "example": {
+            "title": "Beispiel: 2 m 35 cm",
+            "steps": [
+              "2 m sind 200 cm.",
+              "Addiere die weiteren 35 cm.",
+              "2 m 35 cm sind zusammen 235 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Zentimeter sind 3 m?",
+              "options": [
+                {
+                  "text": "30 cm",
+                  "correct": false,
+                  "feedback": "30 cm sind 0,3 m."
+                },
+                {
+                  "text": "300 cm",
+                  "correct": true,
+                  "feedback": "3 · 100 cm = 300 cm."
+                },
+                {
+                  "text": "3 000 cm",
+                  "correct": false,
+                  "feedback": "3 000 cm sind 30 m."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Minuten sind 2 Stunden?",
+              "options": [
+                {
+                  "text": "60",
+                  "correct": false,
+                  "feedback": "60 Minuten sind nur eine Stunde."
+                },
+                {
+                  "text": "100",
+                  "correct": false,
+                  "feedback": "Eine Stunde hat nicht 100 Minuten."
+                },
+                {
+                  "text": "120",
+                  "correct": true,
+                  "feedback": "2 · 60 Minuten = 120 Minuten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RP-GS-3-4-MA-L3",
+          "title": "Geometrie und Daten auswerten",
+          "duration": 18,
+          "goals": [
+            "Du untersuchst Figuren und Körper.",
+            "Du liest Diagramme und beschreibst Häufigkeiten."
+          ],
+          "explanation": [
+            "Geometrische Figuren kannst du nach Seiten, Ecken und Symmetrie untersuchen.",
+            "Daten werden gesammelt, geordnet und in Tabellen oder Diagrammen dargestellt."
+          ],
+          "example": {
+            "title": "Beispiel: Umfang eines Rechtecks",
+            "steps": [
+              "Die Seiten sind 6 cm und 3 cm lang.",
+              "Addiere: 6 + 3 + 6 + 3.",
+              "Der Umfang beträgt 18 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist der Umfang eines Rechtecks mit Seitenlängen 6 cm und 3 cm?",
+              "options": [
+                {
+                  "text": "9 cm",
+                  "correct": false,
+                  "feedback": "Du hast nur Länge und Breite addiert."
+                },
+                {
+                  "text": "18 cm",
+                  "correct": true,
+                  "feedback": "6 + 3 + 6 + 3 = 18 cm."
+                },
+                {
+                  "text": "24 cm",
+                  "correct": false,
+                  "feedback": "Die Seiten wurden zu oft gezählt."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung zeigt Häufigkeiten übersichtlich?",
+              "options": [
+                {
+                  "text": "Tabelle oder Säulendiagramm",
+                  "correct": true,
+                  "feedback": "Tabellen und Säulendiagramme eignen sich für Häufigkeiten."
+                },
+                {
+                  "text": "Landkarte",
+                  "correct": false,
+                  "feedback": "Eine Landkarte zeigt Orte und Räume."
+                },
+                {
+                  "text": "Alphabetische Wortliste",
+                  "correct": false,
+                  "feedback": "Eine Wortliste sortiert Wörter."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NI-GS-1-4-MA",
+      "state": "Niedersachsen",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeFrom": 1,
+      "gradeTo": 4,
+      "gradeLabel": "Grundschule · Klassen 1–4",
+      "title": "Niedersachsen · Grundschule · Klassen 1–4 · Mathematik",
+      "officialUrl": "https://bildungsportal-niedersachsen.de/allgemeinbildung/unterrichtsfaecher/mathematische-und-technische-faecher/mathematik-primarbereich",
+      "sourceName": "Niedersachsen – Kerncurriculum Mathematik für die Grundschule, gültig ab 01.08.2025",
+      "status": "official_current_primary_plan_topic_outline_reviewed_with_lernwelt_lessons",
+      "effectiveFrom": "2025-08-01",
+      "sourceChecked": "2026-12-03",
+      "summary": "Das neue niedersächsische Kerncurriculum gilt seit 01.08.2025. Die offizielle Fachseite beschreibt fünf inhaltsbezogene Leitideen für den Primarbereich.",
+      "organizationNote": "Die öffentliche Fachseite erläutert Leitideen, keine vollständige verbindliche Jahresverteilung für jede Klasse. LernWelt zeigt das Grundschulband 1–4 und behauptet keine Einzelklassen-Zuordnung.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahl- und Operationsvorstellungen aufbauen",
+            "Zahlbeziehungen und Rechenstrategien nutzen",
+            "Addieren, Subtrahieren, Multiplizieren und Dividieren",
+            "Schriftliche und halbschriftliche Verfahren verstehen und anwenden",
+            "In mathematischen Sachkontexten rechnen"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Geldwerte, Längen, Zeitspannen und Massen nutzen",
+            "Flächeninhalte und Volumina untersuchen",
+            "Größen messen, vergleichen und in Kontexten anwenden"
+          ]
+        },
+        {
+          "title": "3 · Muster, Strukturen und funktionaler Zusammenhang",
+          "topics": [
+            "Muster und Gesetzmäßigkeiten erkennen und beschreiben",
+            "Beziehungen zwischen Zahlen, Formen und Größen untersuchen",
+            "Tabellen, Sortierungen und Ordnungen nutzen"
+          ]
+        },
+        {
+          "title": "4 · Raum und Form",
+          "topics": [
+            "Räumliche Vorstellungen entwickeln",
+            "Figuren und Körper untersuchen und darstellen",
+            "Geometrische Abbildungen und Symmetrie nutzen",
+            "Mit analogen und digitalen Werkzeugen zeichnen und messen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Daten erfassen, ordnen und interpretieren",
+            "Häufigkeiten bestimmen und Darstellungen kritisch prüfen",
+            "Kombinatorische Fragen und Zufallsexperimente untersuchen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NI-GS-1-4-MA-L1",
+          "title": "Zahlen und Rechenstrategien",
+          "duration": 17,
+          "goals": [
+            "Du verstehst Zahlbeziehungen und Rechenoperationen.",
+            "Du wählst eine passende Strategie und kontrollierst dein Ergebnis."
+          ],
+          "explanation": [
+            "Zahlen kannst du bündeln und zerlegen. Dadurch erkennst du, warum Rechenverfahren funktionieren.",
+            "Bei einer Rechnung kannst du Hilfsaufgaben verwenden und danach das Ergebnis auf Plausibilität prüfen."
+          ],
+          "example": {
+            "title": "Beispiel: 49 + 26",
+            "steps": [
+              "Rechne zuerst 50 + 26 = 76.",
+              "Ziehe 1 wieder ab, weil du 49 zu 50 ergänzt hast.",
+              "Ergebnis: 75."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 38 + 27?",
+              "options": [
+                {
+                  "text": "55",
+                  "correct": false,
+                  "feedback": "Du hast 10 zu wenig addiert."
+                },
+                {
+                  "text": "65",
+                  "correct": true,
+                  "feedback": "38 + 27 = 65."
+                },
+                {
+                  "text": "75",
+                  "correct": false,
+                  "feedback": "Du hast 10 zu viel addiert."
+                }
+              ]
+            },
+            {
+              "question": "Welche Strategie passt gut zu 199 + 35?",
+              "options": [
+                {
+                  "text": "200 + 35 − 1",
+                  "correct": true,
+                  "feedback": "199 lässt sich zu 200 ergänzen; danach ziehst du 1 ab."
+                },
+                {
+                  "text": "100 + 35",
+                  "correct": false,
+                  "feedback": "Du hast den Hunderter nicht vollständig berücksichtigt."
+                },
+                {
+                  "text": "199 − 35",
+                  "correct": false,
+                  "feedback": "Die Aufgabe verlangt eine Addition."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NI-GS-1-4-MA-L2",
+          "title": "Größen messen und in Situationen rechnen",
+          "duration": 18,
+          "goals": [
+            "Du wählst eine passende Maßeinheit.",
+            "Du nutzt Größen in Alltagssituationen."
+          ],
+          "explanation": [
+            "Längen, Massen, Zeit und Geld werden mit unterschiedlichen Einheiten beschrieben.",
+            "Beim Messen verwendest du ein geeignetes Messgerät. Beim Umrechnen achtest du auf die Größe der Einheiten."
+          ],
+          "example": {
+            "title": "Beispiel: 1,5 m",
+            "steps": [
+              "1 m sind 100 cm.",
+              "0,5 m sind 50 cm.",
+              "1,5 m sind 150 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Einheit passt zur Masse eines Apfels?",
+              "options": [
+                {
+                  "text": "Kilogramm oder Gramm",
+                  "correct": true,
+                  "feedback": "Masse wird zum Beispiel in Gramm oder Kilogramm angegeben."
+                },
+                {
+                  "text": "Kilometer",
+                  "correct": false,
+                  "feedback": "Kilometer messen Strecken."
+                },
+                {
+                  "text": "Minuten",
+                  "correct": false,
+                  "feedback": "Minuten messen Zeit."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel sind 2 Stunden und 30 Minuten in Minuten?",
+              "options": [
+                {
+                  "text": "120",
+                  "correct": false,
+                  "feedback": "Du hast die 30 Minuten vergessen."
+                },
+                {
+                  "text": "150",
+                  "correct": true,
+                  "feedback": "2 Stunden sind 120 Minuten; dazu kommen 30. Insgesamt 150 Minuten."
+                },
+                {
+                  "text": "230",
+                  "correct": false,
+                  "feedback": "Du hast die Einheiten nicht korrekt umgerechnet."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NI-GS-1-4-MA-L3",
+          "title": "Geometrie, Muster und Daten",
+          "duration": 18,
+          "goals": [
+            "Du untersuchst Figuren, Körper und Muster.",
+            "Du sammelst Daten und deutest Diagramme."
+          ],
+          "explanation": [
+            "Geometrische Figuren werden durch Eigenschaften beschrieben. Du kannst Formen zeichnen, vergleichen und spiegeln.",
+            "Bei Daten ist wichtig, wie sie erhoben und dargestellt werden."
+          ],
+          "example": {
+            "title": "Beispiel: Ein Muster fortsetzen",
+            "steps": [
+              "Beginne mit einem roten und zwei blauen Feldern.",
+              "Wiederhole dieselbe Folge.",
+              "Die nächste Gruppe beginnt wieder mit Rot."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Ecken hat ein Würfel?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist die Anzahl der Flächen."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "Ein Würfel hat 8 Ecken, 12 Kanten und 6 Flächen."
+                },
+                {
+                  "text": "12",
+                  "correct": false,
+                  "feedback": "12 ist die Anzahl der Kanten."
+                }
+              ]
+            },
+            {
+              "question": "Warum braucht ein Diagramm eine beschriftete Achse?",
+              "options": [
+                {
+                  "text": "Damit die Werte verständlich sind",
+                  "correct": true,
+                  "feedback": "Die Achsenbeschriftung zeigt, was die Werte bedeuten."
+                },
+                {
+                  "text": "Damit das Diagramm bunter wird",
+                  "correct": false,
+                  "feedback": "Farben ersetzen keine Beschriftung."
+                },
+                {
+                  "text": "Damit keine Zahlen vorkommen",
+                  "correct": false,
+                  "feedback": "Diagramme benötigen Zahlen oder Kategorien."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 13,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik; Sachsen · Grundschule · Klasse 3 · Mathematik; Bremen · Oberschule · Mathematik · verbindliche Standards am Ende der Jahrgangsstufe 6",
-    "profilesWithInteractiveLernWeltLessons": 10,
-    "totalInteractiveLessons": 68,
+    "officialSchoolSpecificProfiles": 23,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik; Sachsen · Grundschule · Klasse 3 · Mathematik; Bremen · Oberschule · Mathematik · verbindliche Standards am Ende der Jahrgangsstufe 6; zusätzlich: Baden-Württemberg · Grundschule · Mathematik · Klassen 1/2 und 3/4; Mecklenburg-Vorpommern · Grundschule · Mathematik · Schuleingangsphase und Jahrgangsstufen 3 und 4; Schleswig-Holstein · Grundschule · Mathematik · Eingangsphase und Jahrgangsstufen 3/4; Rheinland-Pfalz · Grundschule · Mathematik · Erwartungshorizonte Ende Schuljahr 2 und 4; Niedersachsen · Grundschule · Mathematik · Klassen 1–4.",
+    "profilesWithInteractiveLernWeltLessons": 20,
+    "totalInteractiveLessons": 98,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
-    "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
+    "rule": "Nur die exakt dokumentierte Schulform, Stufe und das ausgewiesene Jahrgangsband anzeigen. Gemeinsame Bänder, Stufen und Erwartungshorizonte nicht künstlich auf Einzelklassen aufteilen. Keine Inhalte anderer Schulformen als Ersatz verwenden."
   }
 }
