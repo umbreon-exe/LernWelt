@@ -107,3 +107,13 @@ Render-Konfiguration für eine Static Site:
 ## Geprüfte Original-Lehrplandokumente
 
 Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Dokumentenbestand mit Original-PDFs/HTML-Seiten, Gültigkeitsständen, Schulformen, Jahrgangsbändern und extrahierten Inhaltsbereichen. Der aktuelle Stand umfasst 11 Dokumenteinträge aus Bremen, Sachsen und Hamburg. Die Einträge sind absichtlich unterschiedlich detailliert: Inhalte werden nur dann als extrahiert markiert, wenn die Originalquelle tatsächlich geprüft wurde. Die Sammlung ist noch nicht vollständig für alle 16 Länder.
+
+
+## Schulartspezifische Lernmodule – Stand 03.12.2026
+
+- Das exakte Profil **Bayern · Realschule · Klasse 5 · Mathematik** ist ergänzt. Es folgt den sechs offiziellen Lernbereichen des LehrplanPLUS-Fachlehrplans und enthält sieben interaktive Lernmodule mit Lernzielen, Erklärungen, Schritt-für-Schritt-Beispielen und je drei Aufgaben mit direktem Feedback.
+- Die Aufgabenfortschritte werden lokal gespeichert. Das Profil erscheint nur bei exakt passender Auswahl von Bayern, Realschule, Klasse 5 und Mathematik.
+- Das Quellenregister wurde um konkrete Fachlehrplan-Fundstellen aus Baden-Württemberg, Bayern, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Saarland und Schleswig-Holstein erweitert. Die bisherigen Einträge aus Bremen, Hamburg und Sachsen bleiben erhalten.
+- **Abdeckung:** Das Dokumentenregister enthält jetzt 22 geprüfte Originaldokument-/Fachplan-Einträge aus 11 Bundesländern. Bei mehreren Einträgen wurde bislang nur die offizielle Dokumentseite und ihre Gültigkeits-/Stufeninformation geprüft; sie sind noch keine vollständig extrahierten Lernmodule.
+- Die vollständige Zuordnung aller Klassen, Schulformen und Fächer aller 16 Länder ist weiterhin nicht abgeschlossen. Ungeprüfte Inhalte werden nicht als amtlich passgenau ausgegeben. Die restlichen Länder und Profile werden erst nach Prüfung ihrer eigenen Originalpläne ergänzt.
+- Die strukturierten Profile liegen in `school-curricula.json`; `school-curricula.js` stellt sie der statischen Website bereit.
