@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-03",
   "title": "Schulartspezifische Lehrplan-Datensätze",
   "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile mit Doppeljahrgangsstufen bewahren das amtliche Jahrgangsband.",
-  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Saarland und Sachsen-Anhalt. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
+  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Nordrhein-Westfalen, Saarland und Sachsen-Anhalt. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
   "profiles": [
     {
       "id": "BY-GYM-5-ENG",
@@ -5085,13 +5085,777 @@
       ],
       "gradeFrom": 5,
       "gradeTo": 6
+    },
+    {
+      "id": "NW-RS-5-6-MA",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "gradeFrom": 5,
+      "gradeTo": 6,
+      "gradeLabel": "Doppeljahrgangsstufe 5–6",
+      "subject": "Mathematik",
+      "title": "Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik",
+      "officialUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
+      "sourceName": "Kernlehrplan Mathematik Realschule NRW · Heft 3302 · 2022",
+      "status": "official_primary_plan_reviewed_topics_extracted_with_lernwelt_units",
+      "summary": "Der gültige Kernlehrplan legt Kompetenzerwartungen zum Ende der Doppeljahrgangsstufe 5/6 in vier Inhaltsfeldern fest: Arithmetik/Algebra, Funktionen, Geometrie und Stochastik. LernWelt bildet diese in sieben interaktiven Lernmodulen ab.",
+      "domains": [
+        {
+          "title": "1 · Arithmetik und Algebra",
+          "topics": [
+            "Grundrechenarten mit natürlichen Zahlen und endlichen Dezimalzahlen im Kopf und schriftlich durchführen",
+            "Zahlen sinnvoll runden, Überschlag und Probe als Kontrolle nutzen",
+            "Kommutativ-, Assoziativ- und Distributivgesetz zum vorteilhaften Rechnen anwenden",
+            "Rechenterme formulieren und Sachsituationen in Terme übersetzen",
+            "Variablen in einfachen Zusammenhängen nutzen und Terme mit Zahlen auswerten",
+            "Teilbarkeit durch 2, 3, 5 und 10 prüfen und Eigenschaften von Primzahlen erläutern",
+            "Brüche als Anteile, Operatoren, Quotienten, Zahlen und Verhältnisse deuten",
+            "Einfache Brüche addieren und subtrahieren; Brüche kürzen und erweitern",
+            "Positive rationale Zahlen, ganze Zahlen, Dezimal- und Prozentdarstellungen vergleichen",
+            "Größen und Einheiten für Länge, Fläche, Volumen, Zeit, Geld und Masse auswählen und umwandeln"
+          ]
+        },
+        {
+          "title": "2 · Funktionen",
+          "topics": [
+            "Zusammenhänge zwischen zwei Größen in Worten, Diagrammen und Tabellen beschreiben",
+            "Zusammenhänge in konkreten Situationen und Sachproblemen erkennen und rechnerisch lösen",
+            "Muster in Zahlenfolgen erkennen und mit Worten oder Termen beschreiben",
+            "Maßstabsverhältnisse erfassen und Zeichnungen in geeigneten Maßstäben anfertigen"
+          ]
+        },
+        {
+          "title": "3 · Geometrie",
+          "topics": [
+            "Grundbegriffe ebener Figuren und Körper sowie ihre Lagebeziehungen beschreiben",
+            "Besondere Dreiecke und Vierecke charakterisieren und klassifizieren",
+            "Körper in Bildern und in der Umwelt erkennen und beschreiben",
+            "Figuren mit Zirkel, Lineal und Geodreieck konstruieren",
+            "Symmetrische Figuren und Muster erzeugen und Symmetrieachsen oder Symmetriepunkte bestimmen",
+            "Figuren im kartesischen Koordinatensystem darstellen",
+            "Kreise, Winkel, Strecken und Geraden untersuchen; Umfang und Flächeninhalt berechnen",
+            "Quader und Würfel als Netz, Schrägbild und Modell darstellen; Oberfläche und Volumen bestimmen",
+            "Figuren durch Verschieben und Spiegeln abbilden; Winkel schätzen und messen"
+          ]
+        },
+        {
+          "title": "4 · Stochastik",
+          "topics": [
+            "Daten erheben und in Ur- und Strichlisten ordnen",
+            "Häufigkeiten in Tabellen und Diagrammen darstellen",
+            "Absolute und relative Häufigkeiten unterscheiden",
+            "Arithmetisches Mittel, Median, Minimum, Maximum und Spannweite bestimmen",
+            "Grafische Darstellungen lesen, interpretieren und hinsichtlich ihrer Vor- und Nachteile beurteilen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NW-RS-5-6-MA-L1",
+          "title": "Zahlenwerkstatt: Rechnen, Runden und Rechengesetze",
+          "duration": 22,
+          "goals": [
+            "Du rechnest mit natürlichen Zahlen und endlichen Dezimalzahlen.",
+            "Du rundest sinnvoll und kontrollierst Ergebnisse.",
+            "Du nutzt Rechengesetze für geschickte Rechenwege."
+          ],
+          "explanation": [
+            "Grundrechenarten kannst du im Kopf oder schriftlich ausführen. Schreibe Zwischenschritte so auf, dass andere deinen Rechenweg nachvollziehen können.",
+            "Beim Runden kommt es auf die Stelle an, auf die gerundet werden soll. Die Ziffer rechts davon entscheidet: 0 bis 4 bleibt, 5 bis 9 erhöht die Rundungsstelle. Überschlag und Probe helfen, das Ergebnis zu prüfen.",
+            "Das Kommutativgesetz erlaubt das Vertauschen von Summanden oder Faktoren. Das Assoziativgesetz erlaubt ein anderes Klammern. Mit dem Distributivgesetz kannst du eine Multiplikation auf eine Summe verteilen."
+          ],
+          "example": {
+            "title": "Beispiel: 25 · 16 geschickt berechnen",
+            "steps": [
+              "Zerlege 16 in 4 · 4 oder 10 + 6.",
+              "Mit dem Distributivgesetz: 25 · (10 + 6) = 250 + 150.",
+              "Ergebnis: 400."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 48 + 6 · 5?",
+              "options": [
+                {
+                  "text": "270",
+                  "correct": false,
+                  "feedback": "Multiplikation kommt vor Addition."
+                },
+                {
+                  "text": "78",
+                  "correct": true,
+                  "feedback": "Richtig: 6 · 5 = 30 und 48 + 30 = 78."
+                },
+                {
+                  "text": "54",
+                  "correct": false,
+                  "feedback": "54 entsteht nicht aus dem vollständigen Term."
+                },
+                {
+                  "text": "240",
+                  "correct": false,
+                  "feedback": "240 ist nicht das Ergebnis dieses Terms."
+                }
+              ]
+            },
+            {
+              "question": "Wie wird 7 849 auf Hunderter gerundet?",
+              "options": [
+                {
+                  "text": "7 800",
+                  "correct": true,
+                  "feedback": "Richtig: Die Zehnerziffer ist 4, daher bleibt die Hunderterstelle unverändert."
+                },
+                {
+                  "text": "7 900",
+                  "correct": false,
+                  "feedback": "Die Zehnerziffer ist kleiner als 5, deshalb wird nicht aufgerundet."
+                },
+                {
+                  "text": "7 840",
+                  "correct": false,
+                  "feedback": "Das ist kein Runden auf Hunderter."
+                },
+                {
+                  "text": "8 000",
+                  "correct": false,
+                  "feedback": "8 000 wäre Runden auf Tausender."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Ausdruck entspricht 8 · (20 + 3)?",
+              "options": [
+                {
+                  "text": "8 · 20 + 3",
+                  "correct": false,
+                  "feedback": "Die 8 muss auf beide Summanden verteilt werden."
+                },
+                {
+                  "text": "8 · 20 + 8 · 3",
+                  "correct": true,
+                  "feedback": "Richtig: 8 · 20 + 8 · 3 = 8 · (20 + 3)."
+                },
+                {
+                  "text": "8 + 20 · 3",
+                  "correct": false,
+                  "feedback": "Hier wird zuerst 20 · 3 gerechnet und dann 8 addiert."
+                },
+                {
+                  "text": "8 · 20 · 3",
+                  "correct": false,
+                  "feedback": "Die Summe 20 + 3 wird nicht durch ein Produkt ersetzt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L2",
+          "title": "Teilbarkeit und Primzahlen: Zahlen untersuchen",
+          "duration": 18,
+          "goals": [
+            "Du findest Teiler und Vielfache natürlicher Zahlen.",
+            "Du nutzt die Teilbarkeitsregeln für 2, 3, 5 und 10.",
+            "Du erklärst, was Primzahlen auszeichnet."
+          ],
+          "explanation": [
+            "Eine Zahl ist durch eine andere Zahl teilbar, wenn die Division ohne Rest aufgeht. Für 2 muss die letzte Ziffer gerade sein; für 5 endet die Zahl auf 0 oder 5; für 10 auf 0. Für 3 prüfst du die Quersumme.",
+            "Eine Primzahl besitzt genau zwei positive Teiler: 1 und sich selbst. Die Zahl 1 ist keine Primzahl, weil sie nur einen positiven Teiler hat."
+          ],
+          "example": {
+            "title": "Beispiel: 246 auf Teilbarkeit durch 3 prüfen",
+            "steps": [
+              "Addiere die Ziffern: 2 + 4 + 6 = 12.",
+              "12 ist durch 3 teilbar.",
+              "Also ist auch 246 durch 3 teilbar."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl ist durch 3 teilbar?",
+              "options": [
+                {
+                  "text": "124",
+                  "correct": false,
+                  "feedback": "Die Quersumme 7 ist nicht durch 3 teilbar."
+                },
+                {
+                  "text": "135",
+                  "correct": true,
+                  "feedback": "Richtig: 1 + 3 + 5 = 9; 9 ist durch 3 teilbar."
+                },
+                {
+                  "text": "142",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 7."
+                },
+                {
+                  "text": "155",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 11."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist eine Primzahl?",
+              "options": [
+                {
+                  "text": "21",
+                  "correct": false,
+                  "feedback": "21 ist durch 3 und 7 teilbar."
+                },
+                {
+                  "text": "27",
+                  "correct": false,
+                  "feedback": "27 ist durch 3 teilbar."
+                },
+                {
+                  "text": "31",
+                  "correct": true,
+                  "feedback": "Richtig: 31 hat nur die positiven Teiler 1 und 31."
+                },
+                {
+                  "text": "33",
+                  "correct": false,
+                  "feedback": "33 ist durch 3 und 11 teilbar."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist durch 10 teilbar?",
+              "options": [
+                {
+                  "text": "125",
+                  "correct": false,
+                  "feedback": "125 endet auf 5, nicht auf 0."
+                },
+                {
+                  "text": "240",
+                  "correct": true,
+                  "feedback": "Richtig: Eine durch 10 teilbare Zahl endet auf 0."
+                },
+                {
+                  "text": "243",
+                  "correct": false,
+                  "feedback": "243 endet nicht auf 0."
+                },
+                {
+                  "text": "254",
+                  "correct": false,
+                  "feedback": "254 endet nicht auf 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L3",
+          "title": "Bruchlabor: Anteile, Kürzen und Rechnen",
+          "duration": 23,
+          "goals": [
+            "Du deutest Brüche in verschiedenen Zusammenhängen.",
+            "Du kürzt und erweiterst Brüche.",
+            "Du addierst und subtrahierst einfache Brüche."
+          ],
+          "explanation": [
+            "Der Nenner gibt an, in wie viele gleich große Teile ein Ganzes geteilt wird. Der Zähler sagt, wie viele dieser Teile gemeint sind. Ein Bruch kann auch einen Anteil einer Menge, einen Quotienten oder ein Verhältnis darstellen.",
+            "Beim Erweitern multiplizierst du Zähler und Nenner mit derselben Zahl. Beim Kürzen teilst du beide durch denselben gemeinsamen Teiler. Der Wert des Bruchs bleibt unverändert.",
+            "Gleichnamige Brüche addierst oder subtrahierst du, indem du die Zähler rechnest und den Nenner beibehältst. Bei ungleichnamigen Brüchen bringst du sie zuerst auf einen gemeinsamen Nenner."
+          ],
+          "example": {
+            "title": "Beispiel: 1/2 + 1/4",
+            "steps": [
+              "Der gemeinsame Nenner ist 4.",
+              "1/2 wird zu 2/4.",
+              "2/4 + 1/4 = 3/4."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Bruch ist gleich 1/2?",
+              "options": [
+                {
+                  "text": "1/3",
+                  "correct": false,
+                  "feedback": "1/3 ist kleiner als 1/2."
+                },
+                {
+                  "text": "2/4",
+                  "correct": true,
+                  "feedback": "Richtig: 2/4 lässt sich durch 2 zu 1/2 kürzen."
+                },
+                {
+                  "text": "3/4",
+                  "correct": false,
+                  "feedback": "3/4 ist größer als 1/2."
+                },
+                {
+                  "text": "2/5",
+                  "correct": false,
+                  "feedback": "2/5 entspricht 0,4."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 2/7 + 3/7?",
+              "options": [
+                {
+                  "text": "5/14",
+                  "correct": false,
+                  "feedback": "Bei gleichnamigen Brüchen bleibt der Nenner 7."
+                },
+                {
+                  "text": "5/7",
+                  "correct": true,
+                  "feedback": "Richtig: 2 + 3 = 5, der Nenner bleibt 7."
+                },
+                {
+                  "text": "6/7",
+                  "correct": false,
+                  "feedback": "Die Zähler ergeben zusammen 5."
+                },
+                {
+                  "text": "5/49",
+                  "correct": false,
+                  "feedback": "Die Nenner werden bei einer Addition nicht multipliziert."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 1/2 + 1/4?",
+              "options": [
+                {
+                  "text": "2/6",
+                  "correct": false,
+                  "feedback": "Zähler und Nenner werden nicht einfach addiert."
+                },
+                {
+                  "text": "2/4",
+                  "correct": false,
+                  "feedback": "1/2 entspricht 2/4; zusammen ergibt das 3/4."
+                },
+                {
+                  "text": "3/4",
+                  "correct": true,
+                  "feedback": "Richtig: 2/4 + 1/4 = 3/4."
+                },
+                {
+                  "text": "1/8",
+                  "correct": false,
+                  "feedback": "1/8 wäre das Produkt der Brüche, nicht die Summe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L4",
+          "title": "Variablen und Terme: Rechenregeln beschreiben",
+          "duration": 20,
+          "goals": [
+            "Du übersetzt einfache Sachverhalte in Terme.",
+            "Du setzt Zahlen in Terme mit Variablen ein.",
+            "Du kehrst einfache Rechenanweisungen um."
+          ],
+          "explanation": [
+            "Ein Term beschreibt eine Rechenvorschrift. Ein Buchstabe wie x oder n kann eine Zahl vertreten. Setzt du einen konkreten Wert ein, berechnest du den Wert des Terms.",
+            "Eine Rechenanweisung kannst du umkehren: Zur Addition passt die Subtraktion, zur Multiplikation die Division. Prüfe eine gefundene Lösung durch Einsetzen."
+          ],
+          "example": {
+            "title": "Beispiel: 3 · x + 2 für x = 4",
+            "steps": [
+              "Setze x = 4 ein: 3 · 4 + 2.",
+              "Zuerst multiplizieren: 12 + 2.",
+              "Der Termwert ist 14."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat 2x + 5 für x = 3?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "2 · 3 + 5 ist nicht 8."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "2 · 3 + 5 ist nicht 10."
+                },
+                {
+                  "text": "11",
+                  "correct": true,
+                  "feedback": "Richtig: 2 · 3 + 5 = 11."
+                },
+                {
+                  "text": "13",
+                  "correct": false,
+                  "feedback": "2 · 3 + 5 ist nicht 13."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl erfüllt x + 7 = 19?",
+              "options": [
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 + 7 = 17."
+                },
+                {
+                  "text": "11",
+                  "correct": false,
+                  "feedback": "11 + 7 = 18."
+                },
+                {
+                  "text": "12",
+                  "correct": true,
+                  "feedback": "Richtig: 12 + 7 = 19."
+                },
+                {
+                  "text": "13",
+                  "correct": false,
+                  "feedback": "13 + 7 = 20."
+                }
+              ]
+            },
+            {
+              "question": "Welche Schreibweise beschreibt: „Das Dreifache einer Zahl n, vermindert um 4“?",
+              "options": [
+                {
+                  "text": "3 + n − 4",
+                  "correct": false,
+                  "feedback": "Das Dreifache ist eine Multiplikation, nicht Addition."
+                },
+                {
+                  "text": "3n − 4",
+                  "correct": true,
+                  "feedback": "Richtig: 3n bedeutet das Dreifache von n; anschließend wird 4 abgezogen."
+                },
+                {
+                  "text": "n − 3 · 4",
+                  "correct": false,
+                  "feedback": "Das beschreibt eine andere Rechnung."
+                },
+                {
+                  "text": "4 − 3n",
+                  "correct": false,
+                  "feedback": "Die Reihenfolge und Vorzeichen stimmen nicht mit der Aussage überein."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L5",
+          "title": "Zusammenhänge, Tabellen und Maßstab",
+          "duration": 19,
+          "goals": [
+            "Du beschreibst Zusammenhänge zwischen zwei Größen.",
+            "Du stellst Zuordnungen in Tabellen und Diagrammen dar.",
+            "Du erkennst Muster und nutzt Maßstäbe."
+          ],
+          "explanation": [
+            "Zwei Größen können voneinander abhängen. Du kannst einen Zusammenhang in Worten, als Tabelle oder Diagramm beschreiben und zwischen diesen Formen wechseln.",
+            "Zahlenfolgen folgen oft einer Regel. Beschreibe, wie ein Glied aus dem vorherigen entsteht, und prüfe die Regel an mehreren Stellen.",
+            "Ein Maßstab 1 : 100 bedeutet: 1 cm in der Zeichnung entspricht 100 cm in Wirklichkeit. Für eine maßstabsgetreue Zeichnung musst du in passenden Einheiten rechnen."
+          ],
+          "example": {
+            "title": "Beispiel: Ein Plan im Maßstab 1 : 100",
+            "steps": [
+              "Auf dem Plan ist eine Wand 4 cm lang.",
+              "4 · 100 = 400 cm in Wirklichkeit.",
+              "400 cm entsprechen 4 m."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Eine Strecke ist auf dem Plan 3 cm lang. Maßstab 1 : 100. Wie lang ist sie in Wirklichkeit?",
+              "options": [
+                {
+                  "text": "30 cm",
+                  "correct": false,
+                  "feedback": "30 cm wären Maßstab 1 : 10."
+                },
+                {
+                  "text": "3 m",
+                  "correct": true,
+                  "feedback": "Richtig: 3 · 100 = 300 cm = 3 m."
+                },
+                {
+                  "text": "30 m",
+                  "correct": false,
+                  "feedback": "300 cm sind 3 m, nicht 30 m."
+                },
+                {
+                  "text": "300 m",
+                  "correct": false,
+                  "feedback": "300 m wären 30 000 cm."
+                }
+              ]
+            },
+            {
+              "question": "Wie geht die Folge 4, 7, 10, 13 weiter?",
+              "options": [
+                {
+                  "text": "14",
+                  "correct": false,
+                  "feedback": "Die Folge wächst jeweils um 3."
+                },
+                {
+                  "text": "15",
+                  "correct": false,
+                  "feedback": "15 wäre nur um 2 größer als 13."
+                },
+                {
+                  "text": "16",
+                  "correct": true,
+                  "feedback": "Richtig: 13 + 3 = 16."
+                },
+                {
+                  "text": "17",
+                  "correct": false,
+                  "feedback": "17 würde die Regel +4 verwenden."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung kann einen Zusammenhang zwischen Zeit und Strecke zeigen?",
+              "options": [
+                {
+                  "text": "Eine Wertetabelle oder ein Diagramm",
+                  "correct": true,
+                  "feedback": "Richtig: Tabelle und Diagramm können die beiden Größen und ihre Beziehung zeigen."
+                },
+                {
+                  "text": "Ein Körpernetz ohne Werte",
+                  "correct": false,
+                  "feedback": "Ein Körpernetz gehört zur Geometrie."
+                },
+                {
+                  "text": "Eine einzelne Zahl ohne Einheit",
+                  "correct": false,
+                  "feedback": "Eine Einzelzahl zeigt keinen Zusammenhang."
+                },
+                {
+                  "text": "Eine Liste von Farben",
+                  "correct": false,
+                  "feedback": "Farben allein stellen keine messbaren Größen dar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L6",
+          "title": "Geometrie: Figuren, Winkel und Symmetrie",
+          "duration": 23,
+          "goals": [
+            "Du unterscheidest Dreiecke und Vierecke nach Eigenschaften.",
+            "Du misst Winkel und verwendest Koordinaten.",
+            "Du erkennst Symmetrien und Abbildungen."
+          ],
+          "explanation": [
+            "Besondere Dreiecke und Vierecke kannst du anhand ihrer Seiten und Winkel beschreiben. Parallele Geraden schneiden sich nicht; orthogonale Geraden stehen senkrecht aufeinander.",
+            "Ein rechter Winkel misst 90°. Spitze Winkel sind kleiner, stumpfe Winkel größer als 90° und kleiner als 180°. Im kartesischen Koordinatensystem kommt zuerst die x-Koordinate, danach die y-Koordinate.",
+            "Bei einer Spiegelung entsteht ein Bildpunkt auf der anderen Seite der Spiegelachse im gleichen Abstand. Verschiebungen bewegen alle Punkte um dieselbe Richtung und Entfernung."
+          ],
+          "example": {
+            "title": "Beispiel: Punkt P(3|2)",
+            "steps": [
+              "Gehe vom Ursprung 3 Einheiten nach rechts.",
+              "Gehe dann 2 Einheiten nach oben.",
+              "Dort liegt der Punkt P(3|2)."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist ein rechter Winkel?",
+              "options": [
+                {
+                  "text": "45°",
+                  "correct": false,
+                  "feedback": "45° ist spitz."
+                },
+                {
+                  "text": "90°",
+                  "correct": true,
+                  "feedback": "Richtig: Ein rechter Winkel misst 90°."
+                },
+                {
+                  "text": "135°",
+                  "correct": false,
+                  "feedback": "135° ist stumpf."
+                },
+                {
+                  "text": "180°",
+                  "correct": false,
+                  "feedback": "180° ist gestreckt."
+                }
+              ]
+            },
+            {
+              "question": "Welche Koordinaten hat ein Punkt 4 nach rechts und 2 nach oben?",
+              "options": [
+                {
+                  "text": "(2|4)",
+                  "correct": false,
+                  "feedback": "Die x-Koordinate steht zuerst."
+                },
+                {
+                  "text": "(4|2)",
+                  "correct": true,
+                  "feedback": "Richtig: 4 nach rechts und 2 nach oben ergibt (4|2)."
+                },
+                {
+                  "text": "(−4|2)",
+                  "correct": false,
+                  "feedback": "Eine negative x-Koordinate zeigt nach links."
+                },
+                {
+                  "text": "(4|−2)",
+                  "correct": false,
+                  "feedback": "Eine negative y-Koordinate zeigt nach unten."
+                }
+              ]
+            },
+            {
+              "question": "Welche Aussage über ein Quadrat stimmt?",
+              "options": [
+                {
+                  "text": "Es hat genau eine Symmetrieachse.",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat mehr als eine Symmetrieachse."
+                },
+                {
+                  "text": "Es hat vier Symmetrieachsen.",
+                  "correct": true,
+                  "feedback": "Richtig: Zwei Mittellinien und zwei Diagonalen sind Symmetrieachsen."
+                },
+                {
+                  "text": "Es hat keine rechten Winkel.",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat vier rechte Winkel."
+                },
+                {
+                  "text": "Es hat fünf gleich lange Seiten.",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat vier gleich lange Seiten, nicht fünf."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-5-6-MA-L7",
+          "title": "Flächen, Körper und Daten auswerten",
+          "duration": 24,
+          "goals": [
+            "Du berechnest Umfänge, Flächen und Volumen einfacher Körper.",
+            "Du liest Daten aus Tabellen und Diagrammen ab.",
+            "Du bestimmst Mittelwert, Median und Spannweite."
+          ],
+          "explanation": [
+            "Umfang ist die Länge des Randes einer Figur. Für ein Rechteck gilt U = 2 · Länge + 2 · Breite. Der Flächeninhalt berechnet sich mit Länge · Breite. Ein rechtwinkliges Dreieck ist die Hälfte eines passenden Rechtecks.",
+            "Ein Quader hat sechs Rechteckflächen. Sein Volumen ist Länge · Breite · Höhe. Ein Netz zeigt seine aufgeklappten Flächen; ein Schrägbild stellt ihn räumlich dar.",
+            "Daten kannst du als Urliste oder Strichliste erfassen und in Tabellen oder Säulendiagrammen darstellen. Der Mittelwert ist die Summe aller Werte geteilt durch ihre Anzahl. Der Median ist der mittlere Wert einer geordneten Liste. Die Spannweite ist Maximum minus Minimum."
+          ],
+          "example": {
+            "title": "Beispiel: Werte 2, 4, 4, 6, 9",
+            "steps": [
+              "Median: Der mittlere Wert ist 4.",
+              "Mittelwert: (2 + 4 + 4 + 6 + 9) : 5 = 5.",
+              "Spannweite: 9 − 2 = 7."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist die Fläche eines Rechtecks mit 8 cm Länge und 5 cm Breite?",
+              "options": [
+                {
+                  "text": "13 cm²",
+                  "correct": false,
+                  "feedback": "13 cm ist nur Länge plus Breite."
+                },
+                {
+                  "text": "26 cm²",
+                  "correct": false,
+                  "feedback": "26 cm ist der Umfang, nicht die Fläche."
+                },
+                {
+                  "text": "40 cm²",
+                  "correct": true,
+                  "feedback": "Richtig: 8 · 5 = 40 cm²."
+                },
+                {
+                  "text": "80 cm²",
+                  "correct": false,
+                  "feedback": "80 cm² ist doppelt so groß."
+                }
+              ]
+            },
+            {
+              "question": "Was ist der Median der geordneten Werte 2, 4, 4, 6, 9?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "2 ist das Minimum."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Richtig: Der mittlere der fünf Werte ist 4."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "Der Mittelwert wäre 5, aber gefragt ist der Median."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "9 ist das Maximum."
+                }
+              ]
+            },
+            {
+              "question": "Wie groß ist die Spannweite der Werte 3, 5, 8, 11?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "3 ist das Minimum."
+                },
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist nicht die Differenz von 11 und 3."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "Richtig: 11 − 3 = 8."
+                },
+                {
+                  "text": "11",
+                  "correct": false,
+                  "feedback": "11 ist das Maximum, nicht die Spannweite."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 9,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik",
-    "profilesWithInteractiveLernWeltLessons": 6,
-    "totalInteractiveLessons": 43,
+    "officialSchoolSpecificProfiles": 10,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik",
+    "profilesWithInteractiveLernWeltLessons": 7,
+    "totalInteractiveLessons": 50,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
     "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
   }
