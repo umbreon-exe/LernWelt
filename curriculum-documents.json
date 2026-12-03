@@ -1,0 +1,410 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-03",
+  "academicYear": "2026/27",
+  "title": "Verifizierte amtliche Lehrplandokumente – Recherchebestand LernWelt",
+  "purpose": "Dokumentenregister mit Originalquellen, Schulformen, Fächern, Jahrgangs-/Stufenbändern, Gültigkeit und extrahierten Inhaltsbereichen. Ein Eintrag bedeutet nicht automatisch, dass jeder Themenpunkt bereits in ein LernWelt-Lernmodul umgewandelt wurde.",
+  "coverageSummary": {
+    "officialDocumentsFound": 11,
+    "statesCovered": [
+      "Sachsen",
+      "Bremen",
+      "Hamburg"
+    ],
+    "statesCoveredCount": 3,
+    "documentsWithTopicOutline": 7,
+    "documentsWithFullLessonModuleMapping": 0
+  },
+  "rules": [
+    "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
+    "Jahrgangsübergreifende Vorgaben und Doppeljahrgangsstufen nicht künstlich auf einzelne Klassen aufteilen.",
+    "Schulform, Bildungsgang, Kursniveau und Anforderungsniveau sind getrennte Zuordnungsschlüssel.",
+    "Eine PDF-Fundstelle allein bedeutet nicht, dass die Inhalte vollständig extrahiert sind.",
+    "Nur Lernmodule, deren Thema und Niveau mit dem Originaldokument abgeglichen wurden, dürfen als curricular verifiziert angezeigt werden."
+  ],
+  "documents": [
+    {
+      "id": "DE-SN-GS-DE-2026",
+      "state": "Sachsen",
+      "schoolType": "Grundschule",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "1/2",
+        "3",
+        "4"
+      ],
+      "documentTitle": "Lehrplan Grundschule Deutsch – Überarbeitung 2026",
+      "documentType": "Fachlehrplan",
+      "version": "2004 / Überarbeitung 2026",
+      "effectiveFrom": "2025-08-01",
+      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/908",
+      "officialPdfUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO",
+      "pageCount": 46,
+      "sourceChecked": "2026-12-03",
+      "status": "document_reviewed_outline_extracted",
+      "organization": "Separate grade bands 1/2, 3 and 4; do not split the combined grade band 1/2 into separate official year-specific content.",
+      "learningAreas": [
+        "Sprechen und Zuhören",
+        "Schreiben",
+        "Lesen",
+        "Sich mit Texten und anderen Medien auseinandersetzen",
+        "Sprache und Sprachgebrauch untersuchen"
+      ],
+      "extractedExamples": [
+        "Gesprächsregeln und adressatengerechtes Sprechen",
+        "Schriftspracherwerb und Rechtschreibstrategien",
+        "Leseflüssigkeit und sinnerfassendes Lesen",
+        "Literarische Texte sowie Sach- und Gebrauchstexte",
+        "Wortarten und sprachliche Strukturen"
+      ],
+      "sourceEvidence": "Official PDF table of contents and grade-band structure; topic examples taken from the official learning-area descriptions.",
+      "citations": [
+        "turn398069view3",
+        "turn811977view4"
+      ]
+    },
+    {
+      "id": "DE-SN-GS-MA-2026",
+      "state": "Sachsen",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1/2",
+        "3",
+        "4"
+      ],
+      "documentTitle": "Lehrplan Grundschule Mathematik – Überarbeitung 2026",
+      "documentType": "Fachlehrplan",
+      "version": "2004 / Überarbeitung 2026",
+      "effectiveFrom": "2025-08-01",
+      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+      "officialPdfUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR",
+      "pageCount": 45,
+      "sourceChecked": "2026-12-03",
+      "status": "document_reviewed_outline_extracted",
+      "organization": "Separate grade bands 1/2, 3 and 4; the official curriculum includes learning areas and competence targets.",
+      "learningAreas": [
+        "Raum und Form",
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Daten und Zufall",
+        "Muster, Strukturen und funktionaler Zusammenhang"
+      ],
+      "extractedExamples": [
+        "Lagebeziehungen und ebene Figuren",
+        "Zahlverständnis, Zahlbeziehungen und Rechenoperationen",
+        "Messen und Größen im Alltag",
+        "Daten darstellen und Zufallsexperimente",
+        "Muster erkennen und fortsetzen"
+      ],
+      "sourceEvidence": "Official PDF table of contents and grade-band descriptions.",
+      "citations": [
+        "turn398069view4",
+        "turn811977view5"
+      ]
+    },
+    {
+      "id": "DE-SN-OS-DE-2019",
+      "state": "Sachsen",
+      "schoolType": "Oberschule",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "5",
+        "6",
+        "7 HS",
+        "8 HS",
+        "9 HS",
+        "7 RS",
+        "8 RS",
+        "9 RS",
+        "10 RS"
+      ],
+      "documentTitle": "Lehrplan Oberschule Deutsch – Überarbeitung 2019",
+      "documentType": "Fachlehrplan",
+      "version": "2004 / Überarbeitung 2019",
+      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/106",
+      "officialPdfUrl": null,
+      "sourceChecked": "2026-12-03",
+      "status": "official_html_outline_reviewed",
+      "organization": "Separate class 5 and 6; from class 7 split into Hauptschulbildungsgang and Realschulbildungsgang. Do not mix the pathways.",
+      "learningAreas": [
+        "Fachlehrplan Deutsch mit Lernbereichen und Zeitrichtwerten"
+      ],
+      "extractedExamples": [
+        "Jahrgangs- und bildungsganggetrennte Lernbereiche"
+      ],
+      "sourceEvidence": "Official portal table of contents enumerates the distinct class levels and pathways.",
+      "citations": [
+        "turn169323view2"
+      ]
+    },
+    {
+      "id": "DE-SN-GY-DE-2022",
+      "state": "Sachsen",
+      "schoolType": "Gymnasium",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11 GK",
+        "12 GK",
+        "11 LK",
+        "12 LK"
+      ],
+      "documentTitle": "Lehrplan Gymnasium Deutsch – Überarbeitung 2022",
+      "documentType": "Fachlehrplan",
+      "version": "2004 / Überarbeitung 2022",
+      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/135",
+      "officialPdfUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/135/f3QLnBqlLcQXq3XngWT5",
+      "pageCount": 74,
+      "sourceChecked": "2026-12-03",
+      "status": "document_reviewed_outline_extracted",
+      "organization": "Separate classes 5–10 and upper-secondary Grundkurs/Leistungskurs for grades 11/12.",
+      "learningAreas": [
+        "Sprechen und Zuhören",
+        "Schreiben",
+        "Lesen",
+        "Sich mit Texten und Medien auseinandersetzen",
+        "Sprache und Sprachgebrauch untersuchen"
+      ],
+      "extractedExamples": [
+        "Erzählen, Nacherzählen und Berichten",
+        "Literarische und pragmatische Texte unterscheiden",
+        "Textinformationen mit Alltagswissen verbinden",
+        "Grammatische Verfahren und Tempusformen"
+      ],
+      "sourceEvidence": "Official PDF table of contents and class 5 contents; the 11/12 course levels are separately listed.",
+      "citations": [
+        "turn169323view3",
+        "turn811977view6"
+      ]
+    },
+    {
+      "id": "DE-HB-OS-DE-2026",
+      "state": "Bremen",
+      "schoolType": "Oberschule",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "5-6",
+        "7-8 G",
+        "7-8 E",
+        "9-10 G",
+        "9-10 E"
+      ],
+      "documentTitle": "Bildungsplan Deutsch – Oberschule 5–10",
+      "documentType": "Bildungsplan",
+      "version": "Stand 08/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260730_Deutsch%20BP%20OS_final.pdf",
+      "pageCount": 58,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_reviewed_topics_extracted",
+      "organization": "Official content band 5/6; 7/8 and 9/10 each split into G and E levels. Standards are defined at the end of grades 6, 8 and 10; local school curriculum fills in sequencing.",
+      "learningAreas": [
+        "Sprechen und Zuhören",
+        "Schreiben",
+        "Lesen",
+        "Sich mit Texten und anderen Medien auseinandersetzen",
+        "Sprache und Sprachgebrauch untersuchen"
+      ],
+      "extractedExamples": [
+        "Gedichtvortrag, Buchvorstellung, Ballade, Präsentation und Debatte",
+        "Diskussionen und Bewerbungsgespräche",
+        "Hörtexte, Rollenspiel, Interview, Podcast und Erklärvideo",
+        "Textgestaltung, Formatierung, Quellenverzeichnis, Fußnoten und Zitieren"
+      ],
+      "sourceEvidence": "Official PDF states it is binding for Oberschule grades 5–10 and gives grade-band and G/E-level structure.",
+      "citations": [
+        "turn212954view0",
+        "turn398069view0"
+      ]
+    },
+    {
+      "id": "DE-HB-OS-MA-2026",
+      "state": "Bremen",
+      "schoolType": "Oberschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-6",
+        "7-8 G/E",
+        "9-10 G/E"
+      ],
+      "documentTitle": "Bildungsplan Mathematik – Oberschule 5–10",
+      "documentType": "Bildungsplan",
+      "version": "Stand 08/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260801_%20Mathematik%20BP%20OS_final_Druck.pdf",
+      "pageCount": 47,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_reviewed_topics_extracted",
+      "organization": "Modules are distributed across double-grade bands; G/E differentiation from grade 7/8. The official document describes end-of-grade standards at 6, 8 and 10.",
+      "learningAreas": [
+        "Arithmetik/Algebra",
+        "Geometrie",
+        "Stochastik",
+        "Funktionale Zusammenhänge"
+      ],
+      "extractedExamples": [
+        "Natürliche Zahlen, Brüche, Dezimalzahlen, Größen",
+        "Rationale Zahlen, Prozentrechnung, Terme und Gleichungen",
+        "Formen in Ebene und Raum, Winkel, geometrische Abbildungen",
+        "Daten, Zufall und funktionale Zusammenhänge"
+      ],
+      "sourceEvidence": "Official PDF contents and module list; exact distribution by stage must be taken from the original module table.",
+      "citations": [
+        "turn212954view1",
+        "turn398069view1"
+      ]
+    },
+    {
+      "id": "DE-HB-GY-DE-2026",
+      "state": "Bremen",
+      "schoolType": "Gymnasium",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "5-9"
+      ],
+      "documentTitle": "Bildungsplan Deutsch – Gymnasium Sekundarstufe I",
+      "documentType": "Bildungsplan",
+      "version": "Stand 07/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260730_Deutsch%20BP%20GY_final.pdf",
+      "pageCount": 42,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_found_grade_band_not_fully_extracted",
+      "organization": "Gymnasium Sek I document; keep distinct from Oberschule and use exact standards/grade progression from PDF.",
+      "learningAreas": [
+        "Sprechen und Zuhören",
+        "Schreiben",
+        "Lesen",
+        "Texte und Medien",
+        "Sprache und Sprachgebrauch"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Official Bremen LIS page lists the 2026 Gymnasium German PDF as a separate school-type document.",
+      "citations": [
+        "turn169323view4",
+        "turn212954view4"
+      ]
+    },
+    {
+      "id": "DE-HB-GY-MA-2026",
+      "state": "Bremen",
+      "schoolType": "Gymnasium",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-9"
+      ],
+      "documentTitle": "Bildungsplan Mathematik – Gymnasium 5–9",
+      "documentType": "Bildungsplan",
+      "version": "Stand 07/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260730_Mathematik%20BP%20GY_final_Druck.32236.pdf",
+      "pageCount": 43,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_reviewed_topics_extracted",
+      "organization": "Gymnasium Sek I is separate from Oberschule; standards at end of grade 6 and 9.",
+      "learningAreas": [
+        "Arithmetik/Algebra",
+        "Geometrie",
+        "Stochastik",
+        "Funktionale Zusammenhänge"
+      ],
+      "extractedExamples": [
+        "Natürliche Zahlen, Brüche und Dezimalzahlen",
+        "Rationale Zahlen, Prozentrechnung, Terme und Gleichungssysteme",
+        "Geometrische Grundbegriffe, Winkel, Abbildungen und Ähnlichkeit",
+        "Wahrscheinlichkeit und funktionale Zusammenhänge"
+      ],
+      "sourceEvidence": "Official PDF states the gymnasium grade band 5–9 and end-of-grade standards; topic modules are grouped by mathematical domains.",
+      "citations": [
+        "turn212954view3",
+        "turn398069view2"
+      ]
+    },
+    {
+      "id": "DE-HB-GY-NAWI-2026",
+      "state": "Bremen",
+      "schoolType": "Gymnasium",
+      "subject": "Naturwissenschaften (Biologie/Chemie/Physik)",
+      "gradeCoverage": [
+        "5-9"
+      ],
+      "documentTitle": "Bildungsplan Naturwissenschaften – Gymnasium Sekundarstufe I",
+      "documentType": "Bildungsplan",
+      "version": "Stand 08/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260801_NaWi%20BP%20GY_final.pdf",
+      "pageCount": 63,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_found_not_yet_topic_extracted",
+      "organization": "Combined science plan for Gymnasium Sek I; do not silently map each content to one of the separate science subjects.",
+      "learningAreas": [
+        "Naturwissenschaftliche Kompetenzbereiche"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Official PDF is linked under the Gymnasium section of the 2026 Bremen Sek I plans.",
+      "citations": [
+        "turn169323view4",
+        "turn212954view5"
+      ]
+    },
+    {
+      "id": "DE-HB-OS-NAWI-2026",
+      "state": "Bremen",
+      "schoolType": "Oberschule",
+      "subject": "Naturwissenschaften (Biologie/Chemie/Physik)",
+      "gradeCoverage": [
+        "5-10"
+      ],
+      "documentTitle": "Bildungsplan Naturwissenschaften – Oberschule Sekundarstufe I",
+      "documentType": "Bildungsplan",
+      "version": "Stand 08/2026",
+      "effectiveFrom": "2026-08-01",
+      "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260801_NaWi%20BP%20OS_final.pdf",
+      "pageCount": 71,
+      "sourceChecked": "2026-12-03",
+      "status": "official_pdf_found_not_yet_topic_extracted",
+      "organization": "Combined science plan for Oberschule; exact grade and G/E distribution must be extracted from the source PDF.",
+      "learningAreas": [
+        "Naturwissenschaftliche Kompetenzbereiche"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Official PDF is linked under the Oberschule section of the 2026 Bremen Sek I plans.",
+      "citations": [
+        "turn169323view4",
+        "turn212954view2"
+      ]
+    },
+    {
+      "id": "DE-HH-ALL-2023",
+      "state": "Hamburg",
+      "schoolType": "Grundschule / Stadtteilschule / Gymnasium",
+      "subject": "Mehrere Fächer",
+      "gradeCoverage": [
+        "Grundschule",
+        "5-11 Stadtteilschule",
+        "Sek I Gymnasium",
+        "Studienstufe"
+      ],
+      "documentTitle": "Hamburger Bildungspläne – geltende Rahmenpläne",
+      "documentType": "Bildungsplan-Sammlung",
+      "version": "Inkrafttreten 2023/2024",
+      "effectiveFrom": "2023-08-01",
+      "officialHtmlUrl": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene",
+      "sourceChecked": "2026-12-03",
+      "status": "official_portal_and_effective_dates_reviewed",
+      "organization": "Deutsch, Englisch, Mathematik und Religion for the named pathways took effect 01.08.2023; remaining frame plans for Stadtteilschule 5–11 and Gymnasium Sek I took effect 01.08.2024. Separate Grundschule and Studienstufe pages.",
+      "learningAreas": [],
+      "extractedExamples": [],
+      "sourceEvidence": "Official Hamburg portal identifies current plans and effective dates by school type and stage.",
+      "citations": [
+        "turn169323view5"
+      ]
+    }
+  ]
+}
