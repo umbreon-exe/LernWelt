@@ -15,6 +15,14 @@
 @media(max-width:600px){.wrap{padding:13px 13px 35px}.topbar{align-items:flex-start}.nav{justify-content:flex-end}.nav a{display:none}.brand{font-size:1.15rem}.logo{width:40px;height:40px}.hero{padding:23px;border-radius:24px}.heroart{height:150px}.island{width:220px;height:104px}.mountain{width:90px;height:92px;bottom:70px}.tree{font-size:45px;bottom:77px}.book{font-size:43px;bottom:48px}.sun{width:48px;height:48px}.statgrid{gap:7px}.stat{padding:11px;gap:8px}.stat-icon{width:34px;height:34px}.worlds{grid-template-columns:repeat(2,1fr)}.sectionhead{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}.subject-card{padding:14px;min-height:180px}.lessonbox{padding:17px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
+/* Lernmodule: Suche, Themenfilter und klare Profilkennzeichnung */
+#topicControls{display:grid;grid-template-columns:minmax(210px,1.3fr) minmax(190px,.8fr) auto;gap:10px;align-items:center;margin:12px 0}
+#topicControls input,#topicControls select{width:100%;min-width:0;border:1px solid #dce6ec;border-radius:13px;padding:11px 13px;background:#fff;color:var(--ink)}
+.topic-card{min-height:220px}
+.topic-meta{display:flex;gap:6px;flex-wrap:wrap}
+.topic-stage{display:inline-flex;background:#eef7fb;border:1px solid #dfedf2;border-radius:99px;padding:4px 8px;color:#587186;font-size:.69rem;font-weight:800}
+@media(max-width:650px){#topicControls{grid-template-columns:1fr}#topicCount{padding:2px 3px}}
+
 /* LernWelt – klare App-Navigation */
 :root{--lw-navy:#244561;--lw-sky:#e8f6ff;--lw-mint:#e7f8ef;--lw-gold:#ffe8a6}
 .wrap{max-width:1460px;padding:14px 22px 76px}
@@ -336,25 +344,45 @@ function renderSubjects(){
 function initFilters(){const groups=['Alle',...new Set(SUBJECTS.map(s=>s.group))];$('subjectFilters').innerHTML=groups.map(g=>`<button class="filter ${g===app.filter?'active':''}" data-filter="${safeText(g)}">${safeText(g)}</button>`).join('');document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{app.filter=b.dataset.filter;initFilters();renderSubjects()}));}
 function hideLearning(){['learningArea','lessonArea','quizArea'].forEach(id=>$(id).classList.add('hide'))}
 function openSubject(name){
- const s=SUBJECTS.find(x=>x.name===name);if(!s)return;
- if(!app.profile?.state||!app.profile?.school||!app.profile?.grade){
-  $('profil').classList.remove('hide');
-  $('profil').scrollIntoView({behavior:'smooth',block:'start'});
-  $('profilePrompt')?.classList.remove('hide');
-  return;
+ const subject=SUBJECTS.find(x=>x.name===name);if(!subject)return;
+ const profile=app.profile||{};
+ if(!profile.state||!profile.school||!profile.grade){
+  $('profil').classList.remove('hide');$('profil').scrollIntoView({behavior:'smooth',block:'start'});$('profilePrompt')?.classList.remove('hide');return;
  }
- app.subject=name;app.topic=null;hideLearning();document.querySelectorAll('#learningArea .notice').forEach(x=>x.remove());$('learningArea').classList.remove('hide');$('learningTitle').textContent=s.icon+' '+s.name;const verified=curriculumProfileFor(name);
- $('learningSubtitle').textContent=verified?s.desc+' · '+verified.title+' · '+verified.domains.reduce((n,d)=>n+d.topics.length,0)+' offizielle Themenpunkte':s.desc+' · LernWelt-Übungsmodule (amtlicher Einzelthemen-Abgleich für diese Kombination noch offen).';
- const schoolNotice=document.createElement('div');schoolNotice.className='notice tiny';schoolNotice.style.margin='0 0 14px';schoolNotice.innerHTML=verified?'<b>Passender Lehrplan gefunden:</b> '+safeText(verified.title)+' <button class="btn soft" id="showExactCurriculum" type="button">Lehrplanthemen ansehen →</button>':'<b>Hinweis:</b> Für '+safeText(app.profile.state)+' · '+safeText(app.profile.school)+' · Klasse '+safeText(app.profile.grade)+' ist der amtliche Einzelthemen-Abgleich in diesem Fach noch offen. Die folgenden Module sind LernWelt-Übungen und werden nicht als vollständiger Lehrplan ausgegeben.';
- $('topicGrid').before(schoolNotice);
- if(verified)schoolNotice.querySelector('#showExactCurriculum').addEventListener('click',()=>{
-  $('compassState').value=app.profile.state;
-  const st=STATE_DATA.find(x=>x.name===app.profile.state);
-  $('compassSchool').innerHTML='';(st?.schools||[]).forEach(x=>$('compassSchool').add(new Option(x,x)));
-  $('compassSchool').value=app.profile.school;
-  $('compassGrade').value=app.profile.grade;$('compassSubject').value=name;
-  renderSchoolSpecificCurriculum();$('lehrplan-kompass').scrollIntoView({behavior:'smooth'});
- });$('topicGrid').innerHTML=s.topics.map((t,i)=>`<article class="card subject-card"><div><span class="chip">${safeText(t[1])}</span><h3>${safeText(t[0])}</h3><p>${safeText(t[2].slice(0,125))}${t[2].length>125?'…':''}</p></div><button class="btn soft" data-topic="${i}">Lerneinheit starten →</button></article>`).join('');document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>openLesson(Number(b.dataset.topic))));$('learningArea').scrollIntoView({behavior:'smooth'});}
+ app.subject=name;app.topic=null;hideLearning();
+ document.querySelectorAll('#learningArea .notice').forEach(x=>x.remove());
+ $('learningArea').classList.remove('hide');
+ $('learningTitle').textContent=subject.icon+' '+subject.name;
+ const verified=curriculumProfileFor(name);
+ const stage=Number(profile.grade)<=4?'Primarstufe (Klasse 1–4)':Number(profile.grade)<=7?'untere Sekundarstufe (Klasse 5–7)':Number(profile.grade)<=10?'Sekundarstufe I (Klasse 8–10)':'gymnasiale Oberstufe / Jahrgang 11–13';
+ $('learningSubtitle').textContent=subject.desc+' · '+subject.topics.length+' LernWelt-Module · '+profile.state+' · '+profile.school+' · Jahrgang '+profile.grade;
+ const notice=document.createElement('div');notice.className='notice tiny';notice.style.margin='0 0 14px';
+ notice.innerHTML='<b>Dein Lernprofil:</b> '+safeText(profile.state)+' · '+safeText(profile.school)+' · Klasse/Jahrgang '+safeText(profile.grade)+' ('+stage+'). '+(verified?'Für diese Kombination gibt es zusätzlich einen geprüften offiziellen Fach-Lehrplan mit '+verified.domains.reduce((n,d)=>n+d.topics.length,0)+' zusammengefassten Themenpunkten.':'Für diese genaue Kombination ist der offizielle Einzelthemen-Abgleich noch offen.')+'<br><span>Die LernWelt-Module sind ergänzende Übungseinheiten. Sie werden nicht automatisch als vollständige oder exakt jahrgangsbezogene Lehrplanabdeckung ausgegeben.</span>';
+ $('topicGrid').before(notice);
+ if(verified){
+  const source=document.createElement('p');source.className='tiny muted';source.style.margin='-3px 0 12px';
+  source.innerHTML='Offizieller Lehrplan: <a href="'+verified.officialUrl+'" target="_blank" rel="noopener">'+safeText(verified.sourceName)+' ↗</a> · <button class="btn soft" id="showExactCurriculum" type="button">Alle geprüften Lehrplanthemen ansehen</button>';
+  $('topicGrid').before(source);
+  source.querySelector('#showExactCurriculum').addEventListener('click',()=>{
+   $('compassState').value=profile.state;const state=STATE_DATA.find(x=>x.name===profile.state);
+   $('compassSchool').innerHTML='';(state?.schools||[]).forEach(x=>$('compassSchool').add(new Option(x,x)));
+   $('compassSchool').value=profile.school;$('compassGrade').value=profile.grade;$('compassSubject').value=name;
+   renderSchoolSpecificCurriculum();$('lehrplan-kompass').scrollIntoView({behavior:'smooth'});
+  });
+ }
+ const controls=document.createElement('div');controls.id='topicControls';
+ controls.innerHTML='<input id="topicSearch" type="search" placeholder="Lernmodul suchen …" aria-label="Lernmodule durchsuchen"><select id="topicCategory" aria-label="Themenbereich filtern"><option value="">Alle Themenbereiche</option>'+[...new Set(subject.topics.map(t=>t[1]))].map(x=>'<option value="'+safeText(x)+'">'+safeText(x)+'</option>').join('')+'</select><span id="topicCount" aria-live="polite"></span>';
+ $('topicGrid').before(controls);
+ function renderTopicCards(){
+  const q=$('topicSearch').value.toLocaleLowerCase('de');const category=$('topicCategory').value;
+  const filtered=subject.topics.map((topic,index)=>({topic,index})).filter(({topic})=>(!category||topic[1]===category)&&(!q||topic.slice(0,5).join(' ').toLocaleLowerCase('de').includes(q)));
+  $('topicCount').textContent=filtered.length+' von '+subject.topics.length+' Modulen';
+  $('topicGrid').innerHTML=filtered.length?filtered.map(({topic,index})=>'<article class="card subject-card topic-card"><div><span class="chip">'+safeText(topic[1])+'</span><h3>'+safeText(topic[0])+'</h3><p>'+safeText(topic[2].slice(0,150))+(topic[2].length>150?'…':'')+'</p><div class="topic-meta"><span class="topic-stage">LernWelt-Übung</span><span class="topic-stage">Profil: Klasse '+safeText(profile.grade)+'</span></div></div><button class="btn soft" data-topic="'+index+'">Lerneinheit starten →</button></article>').join(''):'<div class="empty">Keine passenden Module gefunden. Ändere den Suchbegriff oder den Themenbereich.</div>';
+  document.querySelectorAll('[data-topic]').forEach(button=>button.addEventListener('click',()=>openLesson(Number(button.dataset.topic))));
+ }
+ $('topicSearch').addEventListener('input',renderTopicCards);$('topicCategory').addEventListener('change',renderTopicCards);
+ renderTopicCards();$('learningArea').scrollIntoView({behavior:'smooth'});
+}
 function openLesson(index){const s=SUBJECTS.find(x=>x.name===app.subject);if(!s)return;app.topic=index;const t=s.topics[index];hideLearning();$('lessonArea').classList.remove('hide');$('lessonContent').innerHTML=`<span class="tag">${s.icon} ${safeText(s.name)} · ${safeText(t[1])}</span><h2>${safeText(t[0])}</h2><h3>🎯 Das lernst du</h3><p>Du kannst die Grundidee von <b>${safeText(t[0].toLowerCase())}</b> in eigenen Worten erklären und an einem Beispiel anwenden.</p><div class="explain"><h3>💡 Einfach erklärt</h3><p>${safeText(t[2])}</p></div><div class="example"><b>📌 Beispiel</b><p style="margin-bottom:0">${safeText(t[3])}</p></div><div class="card" style="box-shadow:none;background:#f4faf4"><b>🌱 Merke</b><p style="margin-bottom:0">${safeText(t[4])}</p></div><div class="divider"></div><h3>Selbst ausprobieren</h3><p>Erkläre das Thema in einem Satz oder erfinde ein eigenes Beispiel. Bei Unsicherheit lies die Erklärung noch einmal und markiere den Begriff im Heft.</p><div class="toolbar"><button class="btn primary" id="beginQuiz">Wissen testen →</button><button class="btn soft" id="saveMistake">Ins Fehlerheft aufnehmen</button><button class="btn soft" id="topicBack">← Themenübersicht</button></div><p class="tiny muted" style="margin-top:15px">Lernstatus: Dieses Modul ist eine selbst erstellte Lernhilfe. Die exakte Lehrplan-Zuordnung für deine Auswahl ist noch nicht geprüft.</p>`;$('beginQuiz').addEventListener('click',startQuiz);$('saveMistake').addEventListener('click',addMistake);$('topicBack').addEventListener('click',()=>openSubject(app.subject));$('lessonArea').scrollIntoView({behavior:'smooth'});}
 function startQuiz(){app.quizIndex=0;app.quizScore=0;app.quizAnswered=false;renderQuestion();}
 function renderQuestion(){const s=SUBJECTS.find(x=>x.name===app.subject),t=s.topics[app.topic];hideLearning();$('quizArea').classList.remove('hide');const pct=app.quizIndex/3*100;$('quizContent').innerHTML=`<div class="toolbar" style="justify-content:space-between"><span class="tag">${safeText(s.name)} · Wissens-Check</span><b>Frage ${app.quizIndex+1} von 3</b></div><div class="progress" style="margin:14px 0"><span style="width:${pct}%"></span></div><h2>${safeText(app.quizIndex===0?t[5]:app.quizIndex===1?followupQuestion(s.name):thirdQuestion(s.name))}</h2><div id="answers">${(app.quizIndex===0?t[6]:app.quizIndex===1?followupOptions(s.name):thirdOptions(s.name)).map((a,i)=>`<button class="quiz-option" data-answer="${i}">${String.fromCharCode(65+i)}. ${safeText(a)}</button>`).join('')}</div><p class="tiny muted">Antwortprüfung: Die Auswahl wird mit dem hinterlegten Lösungsschlüssel verglichen. Das ist eine nachvollziehbare Regelprüfung, keine KI-Freitextbewertung.</p><div id="quizFeedback"></div><div class="toolbar" style="margin-top:14px"><button class="btn soft" id="quitQuiz">Lektion ansehen</button><button class="btn primary hide" id="nextQuestion">Weiter →</button></div>`;document.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click',()=>answer(Number(b.dataset.answer))));$('quitQuiz').addEventListener('click',()=>openLesson(app.topic));$('nextQuestion').addEventListener('click',nextQuestion);$('quizArea').scrollIntoView({behavior:'smooth'});}
