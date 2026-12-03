@@ -93,3 +93,12 @@ Render-Konfiguration für eine Static Site:
 - Die Quiz-Auswertung vergleicht die ausgewählte Antwort mit dem hinterlegten Lösungsschlüssel und gibt die richtige Lösung mit Erklärung aus.
 - Die Antwortprüfung ist regelbasiert und nachvollziehbar. **Sie ist keine generative KI** und bewertet keine beliebig formulierten Freitexte semantisch.
 - Ein Länderkürzel oder Schulartprofil wird nicht automatisch als Ersatz für einen anderen Lehrplan verwendet.
+
+
+## Quellenregister der amtlichen Lehrpläne (Recherche-Stand 03.12.2026)
+
+- Neu: `curriculum-inventory.json` dokumentiert offizielle Lehrplan-/Bildungsplan-Portale und geprüfte Unterseiten aller **16 Bundesländer**.
+- Die Recherche erfasst je Land die verfügbaren Einstiegsseiten, zentrale Schulformen/Bildungsgänge sowie Hinweise auf Gültigkeit und Übergangsregelungen für das Schuljahr 2026/27.
+- Die Quellenkarten auf der Website verlinken jetzt zusätzlich auf recherchierte offizielle Unterseiten, etwa Primarstufe, Sekundarstufe I/II und ausgewählte Schulform-Dokumentationen.
+- **Abgrenzung:** Das Register ist noch keine vollständige Auswertung jedes einzelnen Fachdokuments. Eine Lehrplan-Zuordnung bleibt solange offen, bis Originaldokument, Fach, Schulform/Bildungsgang, Jahrgang bzw. Stufenband, Niveau und Gültigkeit geprüft wurden. Es erfolgt keine Übernahme aus einer anderen Schulform oder Klasse.
+- Lehrpläne können als jahrgangsübergreifende Bänder, Doppeljahrgangsstufen, Kursniveaus oder Kompetenzstufen organisiert sein. LernWelt muss diese Originalstruktur bewahren.
