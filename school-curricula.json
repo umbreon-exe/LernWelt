@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-03",
   "title": "Schulartspezifische Lehrplan-Datensätze",
   "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile mit Doppeljahrgangsstufen bewahren das amtliche Jahrgangsband.",
-  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Nordrhein-Westfalen, Saarland und Sachsen-Anhalt. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
+  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Nordrhein-Westfalen, Saarland, Sachsen-Anhalt und Schleswig-Holstein. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
   "profiles": [
     {
       "id": "BY-GYM-5-ENG",
@@ -5849,13 +5849,570 @@
           ]
         }
       ]
+    },
+    {
+      "id": "SH-GY-5-6-MA",
+      "state": "Schleswig-Holstein",
+      "schoolType": "Gymnasium",
+      "gradeFrom": 5,
+      "gradeTo": 6,
+      "gradeLabel": "Gymnasium · Klassenstufen 5–6",
+      "subject": "Mathematik",
+      "title": "Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik",
+      "officialUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/mathematik.html?cid=16990&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FSekundarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Sekundarstufe+%282024%29%2C+barrierearm.pdf",
+      "sourceName": "Fachanforderungen Mathematik Sekundarstufe I/II · 2024 · Schleswig-Holstein",
+      "status": "official_primary_plan_grade_band_table_reviewed_with_lernwelt_units",
+      "summary": "Die Fachanforderungen 2024 ordnen für Gymnasium und Gemeinschaftsschule in den Klassen 5/6 verbindliche Themen fünf Leitideen zu. LernWelt bildet diese Inhalte in fünf interaktiven Lernmodulen ab.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Natürliche Zahlen darstellen und ordnen",
+            "Positive Bruchzahlen verstehen und darstellen",
+            "Dezimalzahlen vergleichen und in verschiedenen Schreibweisen nutzen"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Grundgrößen aus dem Alltag nutzen",
+            "Flächen von Rechtecken berechnen",
+            "Volumen von Quadern berechnen"
+          ]
+        },
+        {
+          "title": "3 · Strukturen und funktionaler Zusammenhang",
+          "topics": [
+            "Einfache Zuordnungen untersuchen",
+            "Zuordnungen in Tabellen und Diagrammen darstellen"
+          ]
+        },
+        {
+          "title": "4 · Raum und Form",
+          "topics": [
+            "Einfache geometrische Figuren und Körper beschreiben",
+            "Symmetrie erkennen und darstellen",
+            "Geometrische Konstruktionen mit geeigneten Hilfsmitteln durchführen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Einfache statistische Erhebungen planen und auswerten",
+            "Einfache kombinatorische Fragestellungen systematisch untersuchen",
+            "Einstufige Zufallsexperimente durchführen und beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "SH-GY-5-6-MA-L1",
+          "title": "Zahlenwelt: Natürliche Zahlen, Brüche und Dezimalzahlen",
+          "duration": 22,
+          "goals": [
+            "Du ordnest natürliche Zahlen.",
+            "Du erkennst Brüche als Anteile.",
+            "Du vergleichst einfache Dezimalzahlen."
+          ],
+          "explanation": [
+            "Natürliche Zahlen kannst du mit einer Stellenwerttafel darstellen und auf dem Zahlenstrahl ordnen. Vergleiche Ziffer für Ziffer von links nach rechts.",
+            "Ein Bruch beschreibt einen Anteil: Der Nenner gibt die Anzahl gleich großer Teile an, der Zähler sagt, wie viele Teile betrachtet werden.",
+            "Dezimalzahlen vergleichst du stellenweise. Bei Bedarf kannst du Nullen ergänzen: 0,7 = 0,70."
+          ],
+          "example": {
+            "title": "Beispiel: 3/4 als Dezimalzahl darstellen",
+            "steps": [
+              "Ein Viertel entspricht 0,25.",
+              "Drei Viertel sind dreimal 0,25.",
+              "3/4 = 0,75."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl ist größer?",
+              "options": [
+                {
+                  "text": "4 509",
+                  "correct": false,
+                  "feedback": "4 509 ist kleiner als 4 590."
+                },
+                {
+                  "text": "4 590",
+                  "correct": true,
+                  "feedback": "Richtig: Bei den Zehnern steht 9 statt 0, deshalb ist 4 590 größer."
+                },
+                {
+                  "text": "4 059",
+                  "correct": false,
+                  "feedback": "4 059 ist kleiner als beide."
+                },
+                {
+                  "text": "4 095",
+                  "correct": false,
+                  "feedback": "4 095 ist kleiner als 4 590."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Bruch beschreibt drei von vier gleich großen Teilen?",
+              "options": [
+                {
+                  "text": "1/4",
+                  "correct": false,
+                  "feedback": "1/4 beschreibt einen von vier Teilen."
+                },
+                {
+                  "text": "2/4",
+                  "correct": false,
+                  "feedback": "2/4 beschreibt zwei von vier Teilen."
+                },
+                {
+                  "text": "3/4",
+                  "correct": true,
+                  "feedback": "Richtig: Drei Teile von vier entsprechen 3/4."
+                },
+                {
+                  "text": "4/3",
+                  "correct": false,
+                  "feedback": "4/3 ist größer als ein Ganzes und beschreibt nicht drei von vier Teilen."
+                }
+              ]
+            },
+            {
+              "question": "Welche Dezimalzahl ist gleich 0,6?",
+              "options": [
+                {
+                  "text": "0,06",
+                  "correct": false,
+                  "feedback": "0,06 sind sechs Hundertstel."
+                },
+                {
+                  "text": "0,60",
+                  "correct": true,
+                  "feedback": "Richtig: Eine angehängte Null verändert den Wert nicht."
+                },
+                {
+                  "text": "0,16",
+                  "correct": false,
+                  "feedback": "0,16 ist größer als 0,6? Nein, 0,16 ist kleiner und nicht gleich."
+                },
+                {
+                  "text": "0,66",
+                  "correct": false,
+                  "feedback": "0,66 ist größer als 0,6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GY-5-6-MA-L2",
+          "title": "Größen-Check: Rechteckfläche und Quader-Volumen",
+          "duration": 21,
+          "goals": [
+            "Du rechnest mit Grundgrößen.",
+            "Du berechnest Rechteckflächen.",
+            "Du bestimmst Volumen von Quadern."
+          ],
+          "explanation": [
+            "Eine Fläche wird in Quadrateinheiten angegeben, zum Beispiel cm² oder m². Bei einem Rechteck multiplizierst du Länge und Breite: A = a · b.",
+            "Das Volumen beschreibt den Rauminhalt. Bei einem Quader berechnest du es mit Länge · Breite · Höhe. Die Einheit ist eine Kubikeinheit wie cm³ oder dm³.",
+            "Achte darauf, Fläche und Volumen nicht zu verwechseln: cm² beschreibt eine Fläche, cm³ einen Rauminhalt."
+          ],
+          "example": {
+            "title": "Beispiel: Quader 4 cm × 3 cm × 2 cm",
+            "steps": [
+              "Grundfläche: 4 · 3 = 12 cm².",
+              "Multipliziere mit der Höhe: 12 · 2 = 24.",
+              "Das Volumen beträgt 24 cm³."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist die Fläche eines Rechtecks mit 7 cm und 4 cm?",
+              "options": [
+                {
+                  "text": "11 cm²",
+                  "correct": false,
+                  "feedback": "11 ist die Summe der beiden Seitenlängen."
+                },
+                {
+                  "text": "22 cm²",
+                  "correct": false,
+                  "feedback": "22 ist der Umfang, nicht der Flächeninhalt."
+                },
+                {
+                  "text": "28 cm²",
+                  "correct": true,
+                  "feedback": "Richtig: 7 · 4 = 28 cm²."
+                },
+                {
+                  "text": "35 cm²",
+                  "correct": false,
+                  "feedback": "35 ist nicht das Produkt der Seitenlängen."
+                }
+              ]
+            },
+            {
+              "question": "Wie groß ist das Volumen eines Quaders mit 2 cm, 3 cm und 5 cm?",
+              "options": [
+                {
+                  "text": "10 cm³",
+                  "correct": false,
+                  "feedback": "10 ist nur das Produkt von zwei Kanten."
+                },
+                {
+                  "text": "15 cm³",
+                  "correct": false,
+                  "feedback": "15 ist nur das Produkt von zwei Kanten."
+                },
+                {
+                  "text": "30 cm³",
+                  "correct": true,
+                  "feedback": "Richtig: 2 · 3 · 5 = 30 cm³."
+                },
+                {
+                  "text": "60 cm³",
+                  "correct": false,
+                  "feedback": "60 ist doppelt so groß wie das korrekte Volumen."
+                }
+              ]
+            },
+            {
+              "question": "Welche Einheit passt zum Volumen?",
+              "options": [
+                {
+                  "text": "cm",
+                  "correct": false,
+                  "feedback": "cm ist eine Längeneinheit."
+                },
+                {
+                  "text": "cm²",
+                  "correct": false,
+                  "feedback": "cm² misst eine Fläche."
+                },
+                {
+                  "text": "cm³",
+                  "correct": true,
+                  "feedback": "Richtig: cm³ ist eine Kubikeinheit für Volumen."
+                },
+                {
+                  "text": "kg",
+                  "correct": false,
+                  "feedback": "kg misst Masse."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GY-5-6-MA-L3",
+          "title": "Zuordnungen entdecken: Tabellen und Diagramme",
+          "duration": 18,
+          "goals": [
+            "Du untersuchst einfache Zuordnungen.",
+            "Du liest Werte aus Tabellen und Diagrammen ab.",
+            "Du beschreibst Zusammenhänge in eigenen Worten."
+          ],
+          "explanation": [
+            "Eine Zuordnung verbindet Werte zweier Größen. Eine Tabelle kann zeigen, welcher Wert zu welchem anderen Wert gehört.",
+            "Ein Diagramm macht die Werte anschaulich. Achte immer auf die Beschriftung der Achsen und darauf, welche Größe dargestellt wird.",
+            "Beschreibe einen Zusammenhang mit vollständigen Sätzen, zum Beispiel: Wenn die Anzahl der gleich teuren Hefte steigt, steigt auch der Gesamtpreis."
+          ],
+          "example": {
+            "title": "Beispiel: Preis für Hefte",
+            "steps": [
+              "Ein Heft kostet 2 €.",
+              "Für 1, 2 und 3 Hefte zahlst du 2 €, 4 € und 6 €.",
+              "Die Wertepaare kannst du in einer Tabelle mit den Spalten „Anzahl“ und „Preis“ ordnen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Ein Heft kostet 3 €. Was kosten 4 Hefte?",
+              "options": [
+                {
+                  "text": "7 €",
+                  "correct": false,
+                  "feedback": "7 € entspricht nicht vier gleichen Stückpreisen."
+                },
+                {
+                  "text": "9 €",
+                  "correct": false,
+                  "feedback": "9 € wären drei Hefte."
+                },
+                {
+                  "text": "12 €",
+                  "correct": true,
+                  "feedback": "Richtig: 4 · 3 € = 12 €."
+                },
+                {
+                  "text": "15 €",
+                  "correct": false,
+                  "feedback": "15 € wären fünf Hefte."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung zeigt Wertepaare zweier Größen übersichtlich?",
+              "options": [
+                {
+                  "text": "Eine Tabelle mit zwei Spalten",
+                  "correct": true,
+                  "feedback": "Richtig: Jede Zeile kann ein Wertepaar der beiden Größen enthalten."
+                },
+                {
+                  "text": "Ein unbeschriftetes Bild",
+                  "correct": false,
+                  "feedback": "Ohne Beschriftung sind keine Wertepaare erkennbar."
+                },
+                {
+                  "text": "Eine einzelne Zahl ohne Einheit",
+                  "correct": false,
+                  "feedback": "Eine Einzelzahl beschreibt keine Zuordnung."
+                },
+                {
+                  "text": "Eine zufällige Farbliste",
+                  "correct": false,
+                  "feedback": "Farben allein geben keine Größenwerte an."
+                }
+              ]
+            },
+            {
+              "question": "In einer Tabelle stehen bei 1, 2, 3 Heften die Preise 2 €, 4 €, 6 €. Wie viel kostet ein Heft?",
+              "options": [
+                {
+                  "text": "1 €",
+                  "correct": false,
+                  "feedback": "1 € passt nicht zu den angegebenen Paaren."
+                },
+                {
+                  "text": "2 €",
+                  "correct": true,
+                  "feedback": "Richtig: Jeder Preis ist doppelt so hoch wie die Anzahl."
+                },
+                {
+                  "text": "3 €",
+                  "correct": false,
+                  "feedback": "3 € würde 1 Heft für 3 € bedeuten."
+                },
+                {
+                  "text": "4 €",
+                  "correct": false,
+                  "feedback": "4 € wäre nicht der Einzelpreis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GY-5-6-MA-L4",
+          "title": "Geometrie-Studio: Figuren, Körper und Symmetrie",
+          "duration": 22,
+          "goals": [
+            "Du beschreibst geometrische Figuren und Körper.",
+            "Du erkennst Symmetrieachsen.",
+            "Du nutzt einfache Konstruktionen mit Lineal und Geodreieck."
+          ],
+          "explanation": [
+            "Ebene Figuren haben Seiten und Winkel. Körper besitzen Flächen, Kanten und Ecken. Du kannst sie durch Eigenschaften unterscheiden.",
+            "Eine Symmetrieachse teilt eine Figur in zwei spiegelbildliche Hälften. Bei einer achsensymmetrischen Figur liegen entsprechende Punkte gleich weit von der Achse entfernt.",
+            "Beim Konstruieren arbeitest du genau: Markiere Punkte, nutze das Lineal für Strecken und das Geodreieck für Winkel."
+          ],
+          "example": {
+            "title": "Beispiel: Quadrat",
+            "steps": [
+              "Ein Quadrat hat vier gleich lange Seiten.",
+              "Alle Innenwinkel sind rechte Winkel.",
+              "Es hat vier Symmetrieachsen: zwei Mittellinien und zwei Diagonalen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Symmetrieachsen hat ein Quadrat?",
+              "options": [
+                {
+                  "text": "1",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat mehr als eine Symmetrieachse."
+                },
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "Es hat zusätzlich zu den beiden Mittellinien zwei Diagonalen als Achsen."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Quadrat hat insgesamt vier Symmetrieachsen."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat nicht acht Symmetrieachsen."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Körper hat sechs quadratische Flächen?",
+              "options": [
+                {
+                  "text": "Quader",
+                  "correct": false,
+                  "feedback": "Ein Quader hat sechs Rechteckflächen; sie müssen nicht quadratisch sein."
+                },
+                {
+                  "text": "Würfel",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Würfel besitzt sechs quadratische Flächen."
+                },
+                {
+                  "text": "Kegel",
+                  "correct": false,
+                  "feedback": "Ein Kegel besitzt eine kreisförmige Grundfläche und eine Spitze."
+                },
+                {
+                  "text": "Zylinder",
+                  "correct": false,
+                  "feedback": "Ein Zylinder hat zwei kreisförmige Grundflächen und eine Mantelfläche."
+                }
+              ]
+            },
+            {
+              "question": "Welche Hilfsmittel eignen sich zum Zeichnen und Messen eines rechten Winkels?",
+              "options": [
+                {
+                  "text": "Zirkel allein",
+                  "correct": false,
+                  "feedback": "Ein Zirkel zeichnet Kreise und Bögen, misst aber allein keinen rechten Winkel."
+                },
+                {
+                  "text": "Geodreieck",
+                  "correct": true,
+                  "feedback": "Richtig: Das Geodreieck hat eine Skala und eine 90°-Winkelmarkierung."
+                },
+                {
+                  "text": "Waage",
+                  "correct": false,
+                  "feedback": "Eine Waage misst Masse."
+                },
+                {
+                  "text": "Stoppuhr",
+                  "correct": false,
+                  "feedback": "Eine Stoppuhr misst Zeit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SH-GY-5-6-MA-L5",
+          "title": "Daten und Zufall: Erheben, zählen, ausprobieren",
+          "duration": 20,
+          "goals": [
+            "Du planst eine einfache statistische Erhebung.",
+            "Du zählst Möglichkeiten systematisch.",
+            "Du untersuchst einstufige Zufallsexperimente."
+          ],
+          "explanation": [
+            "Bei einer statistischen Erhebung sammelst du Antworten oder Messwerte und ordnest sie in einer Tabelle. Eine Strichliste hilft, Häufigkeiten beim Sammeln festzuhalten.",
+            "Bei kombinatorischen Aufgaben suchst du alle Möglichkeiten systematisch. Eine Tabelle oder ein Baumdiagramm hilft, nichts zu vergessen oder doppelt zu zählen.",
+            "Ein einstufiges Zufallsexperiment besteht aus einem einzelnen Versuch, zum Beispiel einem Würfelwurf. Du kannst mögliche Ergebnisse auflisten und ein Ereignis als sicher, möglich oder unmöglich beschreiben."
+          ],
+          "example": {
+            "title": "Beispiel: Eine Münze werfen",
+            "steps": [
+              "Mögliche Ergebnisse sind Kopf oder Zahl.",
+              "Das Ereignis „Kopf“ ist möglich, aber nicht sicher.",
+              "Das Ereignis „Kopf oder Zahl“ ist sicher."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wozu dient eine Strichliste?",
+              "options": [
+                {
+                  "text": "Häufigkeiten beim Sammeln von Daten festhalten",
+                  "correct": true,
+                  "feedback": "Richtig: Striche werden gesammelt, um Häufigkeiten übersichtlich zu zählen."
+                },
+                {
+                  "text": "Flächeninhalte berechnen",
+                  "correct": false,
+                  "feedback": "Flächen werden mit Längen oder Einheitsquadraten bestimmt."
+                },
+                {
+                  "text": "Winkel messen",
+                  "correct": false,
+                  "feedback": "Winkel misst du mit einem Geodreieck."
+                },
+                {
+                  "text": "Körpernetze zeichnen",
+                  "correct": false,
+                  "feedback": "Körpernetze gehören zur Geometrie."
+                }
+              ]
+            },
+            {
+              "question": "Ein normaler Würfel hat die Seiten 1 bis 6. Das Ereignis „Es fällt eine 8“ ist …",
+              "options": [
+                {
+                  "text": "sicher",
+                  "correct": false,
+                  "feedback": "Eine 8 steht auf keiner Würfelseite."
+                },
+                {
+                  "text": "möglich",
+                  "correct": false,
+                  "feedback": "Eine 8 kann bei diesem Würfel nicht erscheinen."
+                },
+                {
+                  "text": "unmöglich",
+                  "correct": true,
+                  "feedback": "Richtig: Die möglichen Ergebnisse sind 1 bis 6."
+                },
+                {
+                  "text": "häufig",
+                  "correct": false,
+                  "feedback": "„Häufig“ beschreibt keine Einordnung als möglich oder unmöglich."
+                }
+              ]
+            },
+            {
+              "question": "Du hast 2 T-Shirts und 3 Hosen. Wie viele verschiedene Kombinationen aus einem T-Shirt und einer Hose gibt es?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "2 + 3 zählt Kleidungsstücke, nicht Kombinationen."
+                },
+                {
+                  "text": "6",
+                  "correct": true,
+                  "feedback": "Richtig: Zu jedem der 2 T-Shirts passen 3 Hosen, also 2 · 3 = 6."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "8 ist nicht das Produkt 2 · 3."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "9 wäre 3 · 3 Kombinationen."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 10,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik",
-    "profilesWithInteractiveLernWeltLessons": 7,
-    "totalInteractiveLessons": 50,
+    "officialSchoolSpecificProfiles": 11,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik",
+    "profilesWithInteractiveLernWeltLessons": 8,
+    "totalInteractiveLessons": 55,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
     "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
   }
