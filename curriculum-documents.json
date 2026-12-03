@@ -5,7 +5,7 @@
   "title": "Verifizierte amtliche Lehrplandokumente – Recherchebestand LernWelt",
   "purpose": "Dokumentenregister mit Originalquellen, Schulformen, Fächern, Jahrgangs-/Stufenbändern, Gültigkeit und extrahierten Inhaltsbereichen. Ein Eintrag bedeutet nicht automatisch, dass jeder Themenpunkt bereits in ein LernWelt-Lernmodul umgewandelt wurde.",
   "coverageSummary": {
-    "officialDocumentsFound": 25,
+    "officialDocumentsFound": 27,
     "statesCovered": [
       "Sachsen",
       "Bremen",
@@ -20,16 +20,40 @@
       "Schleswig-Holstein",
       "Berlin",
       "Brandenburg",
-      "Rheinland-Pfalz"
+      "Rheinland-Pfalz",
+      "Sachsen-Anhalt",
+      "Thüringen"
     ],
-    "statesCoveredCount": 14,
-    "documentsWithTopicOutline": 10,
+    "statesCoveredCount": 16,
+    "documentsWithTopicOutline": 12,
     "documentsWithFullLessonModuleMapping": 0,
     "profilesWithInteractiveLernWeltLessons": 1,
-    "note": "16 offizielle Landesportale sind im Quelleninventar erfasst. Konkrete Fachplan-/Dokumenteinträge gibt es aktuell aus 14 Ländern; Sachsen-Anhalt und Thüringen bleiben im Dokumentenimport offen. Ein Dokumentenfund ist noch keine vollständige Lernmodulzuordnung.",
+    "note": "Die Quelleninventur umfasst 16 Länderportale. Dieses Dokumentenregister enthält Primär-Fachpläne und einzelne amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
     "statesPendingIndividualDocumentResearch": [
+      "Sachsen-Anhalt",
+      "Thüringen"
+    ],
+    "statesWithPrimaryCurriculumDocument": 4,
+    "statesPendingAdditionalPrimaryResearch": [
+      "Thüringen"
+    ],
+    "statesPendingSchoolFormAndSubjectExpansion": [
+      "Sachsen",
+      "Bremen",
+      "Hamburg",
+      "Bayern",
+      "Baden-Württemberg",
+      "Mecklenburg-Vorpommern",
+      "Niedersachsen",
+      "Nordrhein-Westfalen",
+      "Hessen",
+      "Saarland",
+      "Schleswig-Holstein",
+      "Berlin",
+      "Brandenburg",
+      "Rheinland-Pfalz",
       "Sachsen-Anhalt",
       "Thüringen"
     ]
@@ -584,23 +608,27 @@
       "gradeCoverage": [
         "5-10"
       ],
-      "documentTitle": "Kernlehrplan Mathematik – Realschule",
+      "documentTitle": "Kernlehrplan Mathematik – Realschule NRW (Heft 3302)",
       "documentType": "Kernlehrplan",
-      "version": "2022",
+      "version": "Festsetzung 02.06.2022",
       "effectiveFrom": "2022-08-01",
-      "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_mathematik_0.pdf",
+      "officialPdfUrl": null,
       "sourceChecked": "2026-12-03",
-      "status": "official_document_found_validity_reviewed",
-      "organization": "Einführung ab Jahrgang 5 zum Schuljahr 2022/23 aufwachsend; für die endgültige Klassen-/Kompetenzzuordnung die Kapitel und Stufenregelungen des Originaldokuments verwenden.",
+      "status": "official_2022_decree_and_effective_date_verified_curriculum_pdf_link_pending",
+      "organization": "Der Erlass setzt den Realschul-Kernlehrplan Mathematik (Heft 3302) fest, gültig ab 01.08.2022 aufsteigend beginnend mit Klasse 5. Die frühere 2004-Fassung trat zum 31.07.2022 auslaufend außer Kraft. Der direkte Original-PDF-Link des 2022er Mathematik-KLP ist in dieser Recherche noch nicht sicher verifiziert; daher keine Themenextraktion.",
       "learningAreas": [
-        "Mathematik – Realschule Sekundarstufe I"
+        "Kernlehrplan Mathematik Realschule – 2022; Originalthemen noch nicht extrahiert"
       ],
       "extractedExamples": [],
-      "sourceEvidence": "Offizieller Lehrplannavigator stellt das Realschul-Kernlehrplandokument bereit; Inkrafttreten zum 01.08.2022 und beginnende Jahrgangsstufe 5 sind im amtlichen Einführungstext ausgewiesen.",
+      "sourceEvidence": "Offizieller BASS-Erlass benennt Heft 3302 Mathematik, Datum der Festsetzung und den Beginn ab Klasse 5 zum 01.08.2022. Der frühere rs_mathematik_0.pdf-Link wurde als nicht mehr gültige 2004-Fassung entfernt.",
       "sourceRefs": [
-        "turn753904search38",
-        "turn753904search41"
-      ]
+        "turn185296view1",
+        "turn911980search27",
+        "turn452931search0",
+        "turn452931search14"
+      ],
+      "officialHtmlUrl": "https://bass.schule.nrw/19657.htm",
+      "officialDecreePdfUrl": "https://bass.schule.nrw/pdf/19657.pdf?20260320135720"
     },
     {
       "id": "DE-NRW-RS-DE-2022",
@@ -834,14 +862,96 @@
         "turn555640search49",
         "turn555640search54"
       ]
+    },
+    {
+      "id": "DE-ST-GS-MA-2026",
+      "state": "Sachsen-Anhalt",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "Schuleingangsphase",
+        "3-4"
+      ],
+      "documentTitle": "Fachlehrplan Mathematik Grundschule – Stand 01.08.2026",
+      "documentType": "Fachlehrplan",
+      "version": "Stand 01.08.2026",
+      "effectiveFrom": "2026-08-01",
+      "officialHtmlUrl": "https://www.bildung-lsa.de/informationsportal/unterricht/grundschule/schulformbezogene_informationen/lehrplan.htm",
+      "officialPdfUrl": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Mathe_LT_01082026.pdf",
+      "pageCount": 27,
+      "sourceChecked": "2026-12-03",
+      "status": "official_current_primary_plan_reviewed_topics_extracted",
+      "organization": "Der Plan wurde vom Land Sachsen-Anhalt zum 01.08.2026 in Kraft gesetzt. Er unterscheidet Schuleingangsphase und Schuljahrgänge 3/4. LernWelt erhält die Doppeljahrgangsstruktur 3/4 und ordnet sie nicht künstlich als getrennte Einzelklassen.",
+      "learningAreas": [
+        "Zahl und Operation",
+        "Raum und Form",
+        "Muster, Strukturen und funktionaler Zusammenhang",
+        "Größen und Messen",
+        "Daten und Zufall"
+      ],
+      "extractedExamples": [
+        "Zahlen bis 1 000 000; Stellenwertsystem; Teilbarkeit; Runden und Zahlensysteme",
+        "Rechenoperationen verstehen und in Kontexten anwenden",
+        "Körper, Figuren, Geraden, Strecken, Symmetrie, Umfang, Flächeninhalt und Rauminhalt",
+        "Muster, Algorithmen, Programmieren und funktionale Beziehungen",
+        "Einheiten, Umrechnen, Schätzen und Sachaufgaben",
+        "Daten erfassen, darstellen und interpretieren; Kombinatorik und Zufallsexperimente"
+      ],
+      "sourceEvidence": "Offizielle PDF-Titelseite und Inhaltsverzeichnis nennen Stand und Inkrafttreten ab 01.08.2026; Kapitel 3.2 enthält verbindliche Kompetenzerwartungen für Schuljahrgänge 3 und 4.",
+      "sourceRefs": [
+        "turn705777view0",
+        "turn599168view0",
+        "turn599168view1",
+        "turn599168view2"
+      ]
+    },
+    {
+      "id": "DE-TH-MA-HANDREICHUNG-5-6-2025",
+      "state": "Thüringen",
+      "schoolType": "Sekundarstufe I (Doppeljahrgang 5/6)",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-6"
+      ],
+      "documentTitle": "Handreichung zum Lehrplan Mathematik für die Doppeljahrgangsstufe 5/6",
+      "documentType": "Amtliche Handreichung / Stoffverteilungsplan zum Lehrplan",
+      "version": "Stand 19.09.2025",
+      "effectiveFrom": "2025-08-01",
+      "officialPdfUrl": "https://www.schulportal-thueringen.de/get-data/0d696ad3-7bca-44b0-8b2d-6c8fdce8339d/Handreichung_neuerLehrplan_Ma_Klassenstufen_56.pdf",
+      "supplementaryOfficialUrl": "https://www.schulportal-thueringen.de/get-data/3dad6aea-7073-4db1-a4a5-68e8840ab86c/Informationsveranstaltung_Lehrplne.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_supplement_to_new_curriculum_reviewed_not_primary_plan",
+      "organization": "Die Handreichung begleitet den neuen Mathematik-Lehrplan, der mit Beginn des Schuljahres 2025/26 in Kraft trat. Sie liefert Stundenkontingente, Stoffverteilungspläne und Unterrichtsimpulse für Jahrgangsband 5/6. Sie ersetzt nicht den eigentlichen Lehrplan; die Inhalte werden hier nicht auf Einzelklassen 5 und 6 aufgeteilt.",
+      "learningAreas": [
+        "Daten erfassen und darstellen",
+        "Natürliche Zahlen",
+        "Größen",
+        "Figuren und Körper",
+        "Gebrochene Zahlen kennenlernen",
+        "Rechnen mit gebrochenen Zahlen",
+        "Dreiecke und Kreise",
+        "Daten auswerten und mit Zufall experimentieren",
+        "Zuordnungen"
+      ],
+      "extractedExamples": [
+        "Doppeljahrgangsstufe 5/6 mit ausdrücklich ausgewiesenen Lernbereichen und Stundenkontingenten",
+        "Unterrichtsimpulse und mögliche Stoffverteilung, als Empfehlung und nicht als einzig richtige Reihenfolge"
+      ],
+      "sourceEvidence": "Handreichung vom 19.09.2025; die Einleitung sagt, dass der neue Lehrplan mit Beginn des Schuljahres 2025/26 in Kraft trat und die Handreichung konkrete Stoffverteilungen und Unterrichtsimpulse ergänzt.",
+      "sourceRefs": [
+        "turn330705view0",
+        "turn849056search7",
+        "turn849056search2",
+        "turn185296view4"
+      ]
     }
   ],
   "pendingStateResearch": [
     {
       "state": "Sachsen-Anhalt",
       "officialPortalUrl": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien",
-      "status": "current_individual_documents_pending",
-      "nextStep": "Die LISA-Seite verweist auf aktuelle Lehrpläne je Schulform. Der überarbeitete Grundschul-Mathematikplan wird auf der offiziellen Seite noch unter Erprobung geführt und darf nicht als bereits geltender Lehrplan eingesetzt werden.",
+      "status": "primary_math_plan_for_grundschule_imported_more_school_types_and_subjects_pending",
+      "nextStep": "Der aktuelle Fachlehrplan Mathematik Grundschule Stand 01.08.2026 ist nun als Primärdokument erfasst und die Jahrgangsbänder Schuleingangsphase sowie 3/4 wurden geprüft. Weitere Primärpläne für Sekundarschule, Gemeinschaftsschule, Gymnasium und berufsbildende Schulen müssen separat ergänzt werden.",
       "officialNotes": [
         {
           "title": "Aktuelle Lehrpläne nach Schulform",
@@ -860,8 +970,8 @@
     {
       "state": "Thüringen",
       "officialPortalUrl": "https://www.schulportal-thueringen.de/lehrplaene",
-      "status": "official_implementation_overview_found_primary_subject_plan_pending",
-      "nextStep": "Eine offizielle Mathematik-Informationsveranstaltung vom 29.04.2025 beschreibt neue Lehrpläne und die schrittweise Einführung. Die Primär-Fachpläne müssen vom Landesportal einzeln übernommen werden; das Schulportal war bei der letzten Prüfung wegen Wartungsarbeiten nicht erreichbar.",
+      "status": "official_implementation_handreichung_found_primary_curriculum_file_pending",
+      "nextStep": "Die offizielle Handreichung zum neuen Mathematik-Lehrplan 5/6, Stand 19.09.2025, ist registriert und fachlich als Begleitmaterial gekennzeichnet. Der vollständige Primär-Fachplan und weitere Bildungsgänge müssen noch separat erfasst werden.",
       "officialNotes": [
         {
           "title": "Informationsveranstaltung Mathematik – neue Lehrpläne (29.04.2025)",
@@ -901,10 +1011,21 @@
     },
     {
       "state": "Sachsen-Anhalt",
-      "note": "Die LISA-Seite trennt aktuell gültige Lehrpläne ausdrücklich von Lehrplänen in Anhörung/Erprobung. Die neue Grundschul-Mathematikfassung wird nicht als geltend importiert, solange sie offiziell nur als Erprobung ausgewiesen ist.",
+      "note": "Der aktuelle Fachlehrplan Mathematik Grundschule (Stand 01.08.2026) liegt als offizielles PDF vor und ist ab 01.08.2026 in Kraft. Er ist in school-curricula.json für die Schuljahrgänge 3/4 mit sechs selbst erstellten Lernmodulen umgesetzt. Weitere Schulformen bleiben getrennt zu recherchieren.",
       "sourceRefs": [
-        "turn219988view1",
-        "turn555640search6"
+        "turn705777view0",
+        "turn599168view0",
+        "turn599168view1",
+        "turn599168view2"
+      ]
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "note": "Der frühere gespeicherte Mathematik-Link zeigte auf die 2004er Realschul-Fassung. Diese ist zum 31.07.2022 außer Kraft getreten. Der aktuelle 2022er Erlass (Heft 3302) und sein Inkrafttreten sind jetzt über BASS dokumentiert; der direkte Mathematik-KLP-PDF-Link bleibt offen, daher wurden keine Themen übernommen.",
+      "sourceRefs": [
+        "turn185296view1",
+        "turn452931search0",
+        "turn452931search14"
       ]
     }
   ]
