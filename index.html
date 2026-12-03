@@ -142,6 +142,46 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .curriculum-fold[open] summary:after{content:"−"}
 .curriculum-fold ul{margin:0;padding:0 18px 13px 36px;display:grid;gap:7px}
 .curriculum-fold li{font-size:.87rem;color:#526b7e;line-height:1.45}
+
+/* Einstieg: erst passendes Schulprofil wählen */
+.school-gate{max-width:1180px;margin:18px auto 28px;padding:26px 30px;background:linear-gradient(125deg,#fffefa,#f0fbff 60%,#effaf2);border:1px solid #dcebf0;border-radius:26px;box-shadow:0 14px 36px #37577816}
+.gate-head h1{font-size:clamp(1.7rem,3.8vw,2.7rem);line-height:1.08;letter-spacing:-.045em;margin:10px 0}
+.gate-head p{max-width:850px;margin:8px 0 18px;color:#5d7184}
+.gate-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.gate-fields .field{margin:0}.gate-fields label{font-weight:850}
+.gate-fields select{width:100%;padding:13px;border:1px solid #d7e5eb;border-radius:13px;background:#fff;color:#24364b;min-height:48px}
+.gate-fields select:disabled{background:#f2f5f6;color:#8796a2}
+.gate-status{margin-top:15px;padding:12px 14px;border-radius:13px;background:#f3f8fa;color:#536d80;font-size:.88rem}
+.gate-status.has-match{background:#e8f7ed;color:#2c7050}.gate-status.no-match{background:#fff5e0;color:#7a5a1c}
+.gate-actions{margin-top:16px;align-items:center}
+body:not(.profile-unlocked) .app-shell,body:not(.profile-unlocked) .mobile-dock{display:none!important}
+body.profile-unlocked .school-gate{display:none!important}
+#profil{display:none!important}
+.lw-profile-scoped-hidden{display:none!important}
+#subjectFilters,#subjectSearch,#clearSearch{display:none!important}
+.lw-scope-topic{padding:12px 14px;margin:7px 0;border:1px solid #e1ecf0;border-radius:13px;background:#fbfefd;color:#3f596d}
+.lw-scope-topic.done{background:#eff9f2;border-color:#cbe9d5}
+.lw-scope-topic button{margin-left:10px;float:right;font-size:.76rem;padding:6px 9px}
+.lw-domain{border:1px solid #dfebef;border-radius:17px;background:#fff;margin:12px 0;overflow:hidden}
+.lw-domain h3{margin:0;padding:13px 15px;background:#f2f9fb;color:#34546a;font-size:1rem}
+.lw-domain .lw-domain-body{padding:6px 12px 12px}
+.dragon-scene{width:min(100%,460px);height:auto;max-width:460px;margin:auto;perspective:none;overflow:visible}
+.dragon-scene svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 13px 12px #315d7922)}
+.lw-dragon-body{transform-origin:240px 190px;animation:lw-bob 4.8s ease-in-out infinite}
+.lw-dragon-wings{transform-origin:170px 185px;animation:lw-flap 3.4s ease-in-out infinite}
+.lw-dragon-backwing{transform-origin:325px 180px;animation:lw-flap-back 3.4s ease-in-out infinite}
+.lw-dragon-tail{transform-origin:170px 215px;animation:lw-tail 3.2s ease-in-out infinite}
+.lw-dragon-head{transform-origin:320px 125px;animation:lw-head 5s ease-in-out infinite}
+.lw-dragon-book{transform-origin:230px 270px;animation:lw-book 4.8s ease-in-out infinite}
+@keyframes lw-bob{0%,100%{transform:translateY(2px)}50%{transform:translateY(-7px)}}
+@keyframes lw-flap{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes lw-flap-back{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+@keyframes lw-tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@keyframes lw-head{0%,100%{transform:rotate(0)}45%{transform:rotate(2deg)}}
+@keyframes lw-book{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(-2deg) translateY(-2px)}}
+@media(max-width:760px){.school-gate{margin:12px 0 20px;padding:20px 17px;border-radius:20px}.gate-fields{grid-template-columns:1fr}.gate-actions{align-items:flex-start;flex-direction:column}.dragon-scene{max-width:390px}}
+@media(prefers-reduced-motion:reduce){.lw-dragon-body,.lw-dragon-wings,.lw-dragon-backwing,.lw-dragon-tail,.lw-dragon-head,.lw-dragon-book{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -150,6 +190,20 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   <div class="brand"><div class="logo" aria-hidden="true">✦</div><span>LernWelt</span></div>
   <nav class="nav" aria-label="Hauptnavigation"><a href="#faecher">Fächer</a><a href="#lernplan">Lernplan</a><a href="#quellen">Lehrplanquellen</a><button class="soft" id="profileTop">Mein Lernprofil</button></nav>
 </header>
+<section class="school-gate" id="schoolGate" aria-labelledby="gateTitle">
+  <div class="gate-head">
+    <span class="eyebrow">🎒 DEIN PERSÖNLICHER SCHULBEREICH</span>
+    <h1 id="gateTitle">Erst dein Lehrplan. Dann deine Lernwelt.</h1>
+    <p>Wähle Bundesland, Schulform und Klassenstufe. Danach zeigt LernWelt nur Themen, die zu genau dieser Kombination in den geprüften Lehrplandaten hinterlegt sind.</p>
+  </div>
+  <div class="gate-fields">
+    <div class="field"><label for="gateState">1. Bundesland</label><select id="gateState"><option value="">Bundesland auswählen …</option></select></div>
+    <div class="field"><label for="gateSchool">2. Schulform / Bildungsgang</label><select id="gateSchool" disabled><option value="">Erst Bundesland auswählen …</option></select></div>
+    <div class="field"><label for="gateGrade">3. Klasse / Schuljahrgang</label><select id="gateGrade"><option value="">Klasse auswählen …</option></select></div>
+  </div>
+  <div class="gate-status" id="gateStatus" aria-live="polite">Deine Auswahl bestimmt, welche Lehrplanthemen angezeigt werden.</div>
+  <div class="toolbar gate-actions"><button class="btn primary" id="gateContinue" type="button">Meine LernWelt öffnen →</button><span class="tiny muted">Die Auswahl wird auf diesem Gerät gespeichert und kann jederzeit geändert werden.</span></div>
+</section>
 <main class="app-shell">
   <aside class="side-nav" aria-label="LernWelt-Navigation">
     <div class="side-caption">LernWelt</div>
@@ -166,28 +220,78 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   <div class="page-content">
 <section class="hero" id="start">
   <div><span class="eyebrow">✦ DEIN LERNABENTEUER</span><h1>Entdecken. Verstehen. <span style="color:#3186b5">Weiterkommen.</span></h1><p>Deine Lernwelt für die Schule: verständliche Erklärungen, kleine Wissens-Checks und ein Lernplan, der zu deinem Schulalltag passt.</p><div class="toolbar"><button class="btn primary" id="startExplore">Fächer entdecken ↓</button><button class="btn soft" id="profileHero">Lernprofil einrichten</button></div></div>
-  <div class="heroart"><div class="dragon-scene" role="img" aria-label="Animierter blauer 3D-Low-Poly-Drache mit goldenem Buch">
-    <div class="dragon-spark spark-a">✦</div><div class="dragon-spark spark-b">✧</div><div class="dragon-spark spark-c">✦</div>
-    <div class="dragon-shadow"></div>
-    <div class="dragon">
-      <div class="dragon-tail"><i></i><i></i><i></i></div>
-      <div class="dragon-wing wing-left"><span></span><i></i><b></b></div>
-      <div class="dragon-wing wing-right"><span></span><i></i><b></b></div>
-      <div class="dragon-spines"><i></i><i></i><i></i><i></i></div>
-      <div class="dragon-body"><div class="dragon-belly"></div><div class="body-facet"></div></div>
-      <div class="dragon-arm arm-left"><i></i></div><div class="dragon-arm arm-right"><i></i></div>
-      <div class="dragon-foot foot-left"></div><div class="dragon-foot foot-right"></div>
-      <div class="dragon-pack"><span></span></div>
-      <div class="dragon-head">
-        <div class="dragon-horn horn-left"></div><div class="dragon-horn horn-right"></div>
-        <div class="dragon-ear ear-left"></div><div class="dragon-ear ear-right"></div>
-        <div class="dragon-eye eye-left"><i></i><b></b></div><div class="dragon-eye eye-right"><i></i><b></b></div>
-        <div class="dragon-muzzle"><span></span><i></i><b></b><em></em></div>
-        <div class="dragon-smile"></div>
-      </div>
-      <div class="dragon-book"><span></span><i></i><b></b></div>
+  <div class="heroart">
+    <div class="dragon-scene" role="img" aria-label="Freundlicher türkisblauer Fantasiedrache mit goldenen Flügeln und offenem Buch">
+      <svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="lwDragonBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9f4f1"/><stop offset=".42" stop-color="#62c9d7"/><stop offset="1" stop-color="#267fae"/></linearGradient>
+          <linearGradient id="lwDragonDark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4caecb"/><stop offset="1" stop-color="#195b8a"/></linearGradient>
+          <linearGradient id="lwDragonGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b7"/><stop offset=".55" stop-color="#f8c45d"/><stop offset="1" stop-color="#d88739"/></linearGradient>
+          <linearGradient id="lwDragonBelly" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff1d2"/><stop offset="1" stop-color="#eabf83"/></linearGradient>
+          <linearGradient id="lwBook" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e79a45"/><stop offset="1" stop-color="#a95b2d"/></linearGradient>
+          <filter id="lwDragonShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+        </defs>
+        <ellipse cx="242" cy="307" rx="132" ry="17" fill="#466f7b" opacity=".18" filter="url(#lwDragonShadow)"/>
+        <g class="lw-dragon-tail">
+          <path d="M183 227 C132 268 88 277 51 245 C78 247 91 225 83 205 C112 225 146 218 168 192Z" fill="url(#lwDragonDark)" stroke="#276f98" stroke-width="3"/>
+          <path d="M55 245 L24 222 L42 266Z" fill="url(#lwDragonGold)" stroke="#c8873c" stroke-width="3"/>
+          <path d="M106 244 L88 258 L116 263Z" fill="#79d8df" opacity=".9"/>
+          <path d="M146 229 L131 248 L158 243Z" fill="#4aabc6"/>
+        </g>
+        <g class="lw-dragon-wings">
+          <path d="M203 176 C160 91 91 55 42 74 C72 96 76 129 61 167 C106 151 133 176 153 219Z" fill="url(#lwDragonGold)" stroke="#bd833c" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M184 177 L48 78 L88 175 L143 205Z" fill="#f3d37e" stroke="#d49b4c" stroke-width="2"/>
+          <path d="M181 178 L107 104 L119 184 L155 206Z" fill="#ffd987" stroke="#d49b4c" stroke-width="2"/>
+          <path d="M179 179 L170 91 L193 65 L216 153Z" fill="url(#lwDragonGold)" stroke="#bd833c" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M191 171 L181 102 L204 142Z" fill="#ffe5a0"/>
+        </g>
+        <g class="lw-dragon-body">
+          <path d="M164 184 C157 146 178 117 217 111 C261 102 303 125 316 168 C334 222 297 277 241 282 C183 286 148 242 164 184Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="5"/>
+          <path d="M213 151 C245 132 281 155 286 194 C293 237 267 262 238 263 C202 264 182 231 191 194 C195 174 202 160 213 151Z" fill="url(#lwDragonBelly)" stroke="#d9b27b" stroke-width="3"/>
+          <path d="M177 184 L211 145 L197 203 L169 227Z" fill="#d0faf0" opacity=".32"/>
+          <path d="M256 117 L296 161 L282 202 L269 163Z" fill="#176c9a" opacity=".25"/>
+          <path d="M206 170 L225 163 L218 184Z M232 190 L252 177 L247 200Z M204 213 L225 204 L219 228Z M245 229 L265 216 L259 241Z" fill="#e4f8d9" opacity=".45"/>
+          <path d="M186 272 Q177 292 160 292 L146 284 Q153 270 167 260Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="4"/>
+          <path d="M266 271 Q278 290 299 288 L310 278 Q301 264 284 257Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="4"/>
+          <path d="M150 286 L168 286 L177 293 L151 299 L138 294Z M290 284 L305 279 L319 287 L307 298 L283 294Z" fill="#e7b45a" stroke="#a9783b" stroke-width="3"/>
+          <path d="M181 143 L191 116 L205 145Z M207 126 L219 97 L232 127Z M237 123 L250 99 L261 133Z" fill="url(#lwDragonGold)" stroke="#b77936" stroke-width="2"/>
+        </g>
+        <g class="lw-dragon-backwing">
+          <path d="M269 157 C311 82 377 59 421 89 C390 102 385 131 401 164 C362 149 337 177 320 214Z" fill="url(#lwDragonGold)" stroke="#b97b37" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M286 166 L414 91 L377 180 L326 209Z" fill="#f8d27d" stroke="#d49b4c" stroke-width="2"/>
+          <path d="M291 164 L354 106 L347 185 L320 206Z" fill="#ffe5a0" stroke="#d49b4c" stroke-width="2"/>
+        </g>
+        <g class="lw-dragon-head">
+          <path d="M249 75 C259 33 282 19 307 46 L306 80Z" fill="url(#lwDragonGold)" stroke="#b97b37" stroke-width="4"/>
+          <path d="M348 73 C363 32 389 34 393 81 L365 105Z" fill="url(#lwDragonGold)" stroke="#b97b37" stroke-width="4"/>
+          <path d="M254 111 C254 64 292 42 337 57 C372 68 389 97 378 131 C368 163 329 178 292 158 C270 147 255 132 254 111Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="5"/>
+          <path d="M337 117 C372 106 409 119 415 144 C419 164 391 177 361 169 L326 153Z" fill="#79d7dc" stroke="#246e98" stroke-width="4"/>
+          <path d="M272 92 C285 64 313 54 342 67" fill="none" stroke="#e5fffa" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+          <ellipse cx="302" cy="108" rx="21" ry="27" fill="#fffdf0" stroke="#2b789d" stroke-width="3"/>
+          <ellipse cx="309" cy="113" rx="9" ry="15" fill="#174568"/>
+          <circle cx="312" cy="106" r="4.5" fill="#fff"/>
+          <ellipse cx="354" cy="110" rx="17" ry="22" fill="#fffdf0" stroke="#2b789d" stroke-width="3"/>
+          <ellipse cx="358" cy="115" rx="7" ry="12" fill="#174568"/>
+          <circle cx="360" cy="109" r="3.5" fill="#fff"/>
+          <ellipse cx="396" cy="143" rx="4" ry="3" fill="#1c638b"/><ellipse cx="380" cy="143" rx="4" ry="3" fill="#1c638b"/>
+          <path d="M357 159 Q375 171 391 157" fill="none" stroke="#9e5660" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M270 151 Q285 165 300 163" fill="none" stroke="#65bfcf" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <g class="lw-dragon-arms">
+          <path d="M181 192 C160 191 148 209 154 229 L177 244 Q191 229 196 210Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="4"/>
+          <path d="M285 192 C306 186 323 203 315 226 L295 246 Q278 230 274 210Z" fill="url(#lwDragonBlue)" stroke="#246e98" stroke-width="4"/>
+          <path d="M155 229 L166 238 L180 232 M302 228 L292 239 L280 231" fill="none" stroke="#eaf9e9" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g class="lw-dragon-book" transform="translate(193 245) rotate(-5)">
+          <path d="M0 10 Q37 -3 73 12 L73 63 Q38 47 0 60Z" fill="url(#lwBook)" stroke="#87512e" stroke-width="4"/>
+          <path d="M7 16 Q37 5 66 17 L66 53 Q37 42 7 53Z" fill="#fff6dc" stroke="#d2bd8c" stroke-width="2"/>
+          <path d="M36 13 L36 55" stroke="#c5a77a" stroke-width="3"/>
+          <path d="M14 25 L29 22 M14 33 L29 30 M44 24 L60 27 M44 33 L60 36" stroke="#c3a77d" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M33 59 L42 64 L51 59" fill="none" stroke="#9d5a31" stroke-width="3"/>
+        </g>
+      </svg>
     </div>
-  </div></div>
+  </div>
 </section>
 <section class="section questboard" id="missionen">
   <div class="questhero">
@@ -563,6 +667,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   if($('compassState'))renderCompass();
 
   const SCHOOL_CURRICULA=[{"id":"BY-GYM-5-ENG","state":"Bayern","schoolType":"Gymnasium","grade":5,"subject":"Englisch","title":"Bayern · Gymnasium · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 (1. Fremdsprache)","status":"official_page_reviewed_topic_outline","summary":"Der Gymnasiallehrplan führt unter anderem present simple und present progressive, ein breiteres Spektrum an Pronomen und Nebensätzen, Modalverben sowie eine vertiefte Arbeit mit Texten und Medien auf.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hör- und Hörsehverstehen: kurze, einfache Gespräche in britischer und amerikanischer Standardsprache","Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen","Deutlich erkennbare Gefühle und Einstellungen von Sprechenden erkennen","Leseverstehen: kurze Texte, Postkarten, Tier- und Zoogeschichten verstehen","Gezielt Informationen aus Texten entnehmen und einfache bekannte Texte laut lesen","Sprechen: über Person, Familie, Wohnen, Haustiere, Freunde, Schule und Freizeit sprechen","Einfache Gespräche führen: Vorstellen, Einkaufen, Tischgespräche und classroom talk","Alltagserlebnisse, Tagesablauf und Feste in mehreren zusammenhängenden Sätzen erzählen","Schreiben: kurze Texte zu vertrauten Themen, Dialoge, E-Mails und Urlaubspostkarten","Sprachmittlung: einfache Informationen mündlich und schriftlich sinngemäß übertragen"]},{"title":"2 · Wortschatz und sprachliche Mittel","topics":["Kardinal- und Ordinalzahlen sowie Uhrzeit","Orts-, Zeit- und Häufigkeitsangaben, Monate und Wochentage","Familie und Verwandtschaft, Mahlzeiten und Lebensmittel","Wohnräume und Möbel, Kleidung und Schulfächer","Freizeitaktivitäten, Haustiere, Ländernamen und Sehenswürdigkeiten","Einfache geografische Begriffe und erste unregelmäßige Verben","Idioms, collocations und erste phrasal verbs","Classroom phrases und Wortschatz zur Bildbeschreibung","Ausdrücke wie I want / I’d like (you) to und I like doing","me, too und not … either","False friends wie to become und to mean","Unzählbare Nomen wie information und homework"]},{"title":"3 · Grammatik","topics":["Nomen: Singular und regelmäßiger bzw. unregelmäßiger Plural","Bestimmte und unbestimmte Artikel","’s-Genitiv und of-genitive","Personalpronomen","Mengenangaben: much, many, a lot of und lots of","Demonstrativpronomen und Demonstrativbegleiter","Possessivbegleiter","Indefinite Pronomen und Begleiter: some, any, somebody, anybody, nobody, something und nothing","Wortstellung: subject–verb–object und place–time","Einfache temporale und kausale Nebensätze sowie that-Objektsätze","Verneinung und Imperativ","Fragewörter who, what, whose und Entscheidungsfragen","Kurzantworten","Hilfsverben be, have (got) und do","Modalverben can, must, needn’t und mustn’t","Present simple und present progressive unterscheiden","Simple past"]},{"title":"4 · Aussprache und Intonation","topics":["Verständliche Aussprache in britischer oder amerikanischer Variante","Intonation und Betonung auch in längeren bekannten Sätzen","Ausgewählte Symbole der internationalen Lautschrift zuordnen","Aussprache mit Hörbeispielen und minimal pairs überprüfen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Geografische Grundlagen und Sehenswürdigkeiten des Vereinigten Königreichs und der USA","Grundzüge von Großbritannien, den Britischen Inseln, Kanada, Alaska und Hawaii","London, Washington D.C. und New York: wichtige Sehenswürdigkeiten","Alltagsleben von Gleichaltrigen und Familien im Vereinigten Königreich","Kulturelle Gemeinsamkeiten und Unterschiede wahrnehmen","Höflich und sozial angemessen in einfachen Alltagssituationen kommunizieren","Englisch als Weltsprache und aktuelle kulturelle oder politische Anlässe"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Fahrpläne, Durchsagen, Karten, Plakate und persönliche Briefe verstehen","Foto-Stories, Videoclips, Dialoge, Erzählungen und Internetseiten auswerten","Inhalte zusammenfassen und einfache Handlungsabläufe nacherzählen","Texte zu Bildvorlagen, Sprachnachrichten, E-Mails und Postkarten verfassen","Kinderliteratur, nursery rhymes, Lieder und kurze poetische Texte kennenlernen","Wortfelder, Wortfamilien und chunks zum Lernen und Wiederholen nutzen","Unbekannte Wörter aus Kontext und Vorwissen erschließen","Wörterbuch, Vokabelanhang, Grammatikhilfen und digitale Werkzeuge verwenden"]},{"title":"7 · Themengebiete","topics":["Leben im sozialen Umfeld im Schwerpunkt Vereinigtes Königreich: Familie, Freunde, Freizeit und Schulalltag","Wohnen, Essgewohnheiten, Tages- und Jahresablauf, Feste und Bräuche","Einkaufen und einfache Alltagssituationen","Geografische und politische Gliederung der Britischen Inseln und Nordamerikas","Sehenswürdigkeiten und wichtige Orte in Großbritannien und den USA","Aktuelle Anlässe, Sportereignisse, kulturelle Veranstaltungen und Wahlen","Englisch als Weltsprache","Sprachreflexion: false friends, Wort-für-Wort-Übersetzung, Aussprache, short forms und erste Einblicke in aspect"]}]},{"id":"BY-MS-5-ENG","state":"Bayern","schoolType":"Mittelschule (Regelklasse)","grade":5,"subject":"Englisch","title":"Bayern · Mittelschule · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch/regelklasse","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Mittelschule Regelklasse","status":"official_page_reviewed_topic_outline","summary":"Der Mittelschul-Lehrplan setzt die Schwerpunkte stärker auf vertraute Alltagssituationen, elementare Sprachmittel und angeleitete, kurze mündliche und schriftliche Aufgaben. Die Themengebiete nennen konkrete Alltagssituationen.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hörverstehen: einfache Äußerungen zu vertrauten Themen wie Familie verstehen","Kurze, klar strukturierte Hörtexte und persönliche Nachrichten verstehen","Wesentliche Einzelheiten aus Hörtexten zum Schulalltag entnehmen","Leseverstehen: Arbeitsanweisungen, Fragen und kurze persönliche Mitteilungen lesen","Einfache bildgestützte Geschichten und Verkaufsanzeigen verstehen","Konkrete Einzelheiten in kurzen Alltagstexten, Schildern, Prospekten und Plakaten finden","Sprechen: kurze Aussagen und Fragen zu Schule, Hobbys und Einkaufen formulieren","Von Schulweg, Unterricht und Spielen mit einfachen Redemitteln erzählen","Kurze, listenartige Präsentation zu einem vertrauten Thema wie dem Tagesablauf halten","Schreiben: Steckbrief, Einkaufsliste, Einladung, Postkarte und einfacher Brief mit Vorlagen","Sprachmittlung: Preisangaben und konkrete Informationen beim Einkauf übertragen","Kurze einfache englische Texte, zum Beispiel Einladungen, sinngemäß auf Deutsch zusammenfassen"]},{"title":"2 · Wortschatz","topics":["Wortschatzumfang als Orientierung: etwa 550 Wörter und Wendungen","Unregelmäßige Plurale: men, women und children","Grundzahlen bis 100","Mengenangaben: much, many, a lot of und lots of","Indefinite Begleiter: some, any und no","Demonstrativpronomen: this und that","Fragewörter: who, what, where, when, how und why","Zeit-, Orts- und Häufigkeitsadverbien: today, yesterday, here, there und sometimes","Einfache phrasal verbs wie get up und come from","Grundlegende collocations wie do your homework und have lunch","Gerund-ing-Form nach bestimmten Ausdrücken wie I like/dislike","Präpositionen: in, on, under, at, into, over, with, next to und behind","Konjunktionen: and, but und because","Wendungen: I’d like (to) und want (to)"]},{"title":"3 · Grammatik","topics":["Regelmäßige und unregelmäßige Pluralbildung","Bestimmte und unbestimmte Artikel","Possessivbegleiter wie my und your","’s-Genitiv","Personalpronomen als Subjekt","Simple present für Routinen und wiederkehrende Handlungen","Simple past für Vergangenes","Ja-/Nein-Fragen und Fragen mit who, what, where, when, how und why","Verneinung","Befehlsform / Imperativ","Einfache Kurzantworten mit Yes und No","Hilfsverben be, do und have got","Grundwortstellung subject–verb–object"]},{"title":"4 · Aussprache und Intonation","topics":["Bekannten themenbezogenen Wortschatz klar und verständlich aussprechen","Grundlegende Intonation in Aussage-, Aufforderungs- und Fragesätzen","Ausgewählte Symbole der Lautschrift zur Unterscheidung von Lautung und Schreibung nutzen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Großbritannien: geografische und politische Gliederung, Lage, Länder und Hauptstadt","Erster Überblick über die weltweite Verbreitung des Englischen","Tagesablauf und Schultag von Gleichaltrigen in Großbritannien","Mahlzeiten und Alltagskultur mit der eigenen Lebenswelt vergleichen","Grußformeln und grundlegende höfliche Verhaltensmuster"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Kurze einfache Texte mithilfe von Überschriften, Bildern und Kontext verstehen","Einladungen und Briefe nach Aufbau und Textabsicht untersuchen","Sehr einfache Rätsel und Reime mit Sprachbausteinen verändern","Einfache Dialoge mit Körpersprache und Realien vortragen","Wortfelder und wordwebs für den Wortschatz anlegen","Bildkarten, Karteikarten und wiederholtes Lesen zum Lernen nutzen","Selektives Zuhören und suchendes Lesen anwenden","Zweisprachige Wörterlisten und Vokabelanhänge verwenden"]},{"title":"7 · Themengebiete","topics":["Großbritannien: Lage, Länder, Hauptstadt und grundlegende geografische Orientierung","Englisch als Weltsprache","Alltagsleben: Familie, Freunde, Nachbarn und Haustiere","Wohnen, Tagesablauf, Mahlzeiten, Essen und Trinken","Dienstleistungen: Geschäft, Markt, Supermarkt, Flohmarkt und Imbissstand","Schulleben: Schule, Schulweg, Stundenplan, Fächer, Unterricht und Schulkantine","Lehrkräfte und Mitschülerinnen bzw. Mitschüler","Freizeit: Hobbys, Sport, Spiele, Ausflüge und Unterhaltung","Feiertage, Feste, aktuelle Sport- und Kulturereignisse sowie eigene Interessen"]}]},{"id":"BY-RS-5-ENG","state":"Bayern","schoolType":"Realschule","grade":5,"subject":"Englisch","title":"Bayern · Realschule · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Realschule","status":"official_page_reviewed_topic_outline","summary":"Der Realschul-Lehrplan enthält eigene Wortschatz- und Grammatikfestlegungen. Dazu gehören zum Beispiel could/couldn’t, should, present progressive und der Vergleich von simple present und present progressive.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hörverstehen: kurze, deutlich gesprochene Alltagsgespräche und classroom phrases","Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen","Leseverstehen: kurze erzählende und dialogische Texte, Foto-Stories, Lieder, Gedichte und Gebrauchstexte","Einfache Ganzschrift, zum Beispiel eine Detektiv- oder Abenteuergeschichte, in den wesentlichen Inhalten erfassen","Sprechen: Begrüßung, Verabschiedung, Bitte, Dank und einfache Unterrichtssituationen","Über Hobbys, vertraute Themen und vergangene Aktivitäten berichten","Schreiben: Mitteilungen, Notizen, Einladungen, Postkarten und kommentierte Bildergeschichten","Sprachmittlung: Informationen aus Speisekarten, Fahrplänen, Stundenplänen und Hinweisschildern sinngemäß auf Deutsch wiedergeben"]},{"title":"2 · Wortschatz und sprachliche Mittel","topics":["Wortschatzumfang als Orientierung: etwa 700 Wörter und Wendungen","Classroom phrases","Demonstrativpronomen und -begleiter: this, that, these und those","Kardinal- und Ordinalzahlen","How much / how many und häufige unzählbare Nomen","Could/couldn’t und should","Gerund als Subjekt, zum Beispiel swimming is fun","Präpositionen und Präpositionalgruppen wie in time","Verknüpfungswörter: and, but, because und or","Collocations und phrasal verbs","Verb + to-infinitive und Verb + -ing"]},{"title":"3 · Grammatik","topics":["Nomen: Singular und regelmäßige bzw. unregelmäßige Pluralformen","Bestimmte und unbestimmte Artikel","’s- und of-genitive","Personalpronomen in Subjekt- und Objektform","Possessive adjectives","Interrogative pronouns","Simple present für Zustände und Routinen","Present progressive für gerade ablaufende Handlungen","Unterschied zwischen simple present und present progressive","Simple past","Zukünftige Bedeutung mit Zeitangaben rezeptiv verstehen","Hilfsverben be und do sowie have got","Modalverben can/can’t, may und must","Wortstellung, Satzverknüpfungen und Adverbien der Zeit, des Ortes und der Häufigkeit","Ja-/Nein-Fragen und W-Fragen mit who, what, which, whose, where, why, when und how","Kurzantworten, Verneinung und Imperativ"]},{"title":"4 · Aussprache und Intonation","topics":["Aussprache in britischer oder amerikanischer Variante","Intonation bei Aussagen, Fragen und Aufforderungen","Lautschrift, stumme Laute sowie stimmhafte und stimmlose Laute","Unterschiede zwischen englischen Lauten und deutscher Aussprache erkennen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Englisch als Weltsprache","Geografische und politische Aspekte Großbritanniens","Alltagsleben in Großbritannien mit der eigenen Lebenswelt vergleichen","Höflich und angemessen in interkulturellen Kontaktsituationen reagieren"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Kurze Geschichten, Songs, Reime und Bildergeschichten verstehen","Schlüsselwörter und Informationen zu Personen, Handlung, Ort und Zeit finden","Minidialoge gestalten und vortragen","Kurze Postkarten und Einladungen mit sprachlichen Vorgaben verfassen","Lese-, Hör- und Hörsehverstehen mit Kontext und Bildmaterial unterstützen","Wortfelder bilden und Wortschatz regelmäßig in neuen Kontexten wiederholen"]},{"title":"7 · Themengebiete","topics":["Englisch als Weltsprache und Verbreitung auf den Britischen Inseln","Alltagsleben in Großbritannien: Familie, häusliches Umfeld, Tiere, Feiertage, Essen, Kleidung, Einkaufen und Gesundheit","Verbraucherrolle und Alltagssituationen","Schule in Großbritannien: Klasse, Schulart, Mitschüler, Stundenplan und Schulweg","Freizeitgestaltung: Hobbys, soziales Engagement, Sport, Spiele und Medien","Ausflüge, Sehenswürdigkeiten, Reiseziele und Ferien","Weitere Interessensgebiete und erste Ganzschrift"]}]}];
+  window.LW_SCHOOL_CURRICULA = SCHOOL_CURRICULA;
 
   function curriculumProfileFor(subject){
     const p=app.profile||{};
@@ -650,6 +755,120 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   const topProfile=$('profileTop');
   if(topProfile)topProfile.addEventListener('click',()=>{$('profil').classList.remove('hide');showProfile();});
   document.querySelectorAll('.side-nav a[href="#profil"]').forEach(a=>a.addEventListener('click',()=>{$('profil').classList.remove('hide');}));
+})();
+</script>
+<script>
+(function(){
+  const gateState=$('gateState'),gateSchool=$('gateSchool'),gateGrade=$('gateGrade'),gateStatus=$('gateStatus');
+  const canonicalSchool=value=>value==='Mittelschule'?'Mittelschule (Regelklasse)':value;
+  const profiles=()=>Array.isArray(window.LW_SCHOOL_CURRICULA)?window.LW_SCHOOL_CURRICULA:[];
+  const exactProfiles=()=>{
+    const p=app.profile||{};
+    return profiles().filter(x=>x.state===p.state&&x.schoolType===canonicalSchool(p.school)&&x.grade===Number(p.grade));
+  };
+  const statePortal=()=>STATE_DATA.find(x=>x.name===gateState.value);
+  function fillGateSchools(selected){
+    const state=statePortal();gateSchool.innerHTML='<option value="">Schulform auswählen …</option>';
+    if(state){state.schools.forEach(value=>gateSchool.add(new Option(value,value)));gateSchool.disabled=false;}
+    else{gateSchool.disabled=true;gateSchool.innerHTML='<option value="">Erst Bundesland auswählen …</option>';}
+    if(selected&&[...gateSchool.options].some(o=>canonicalSchool(o.value)===canonicalSchool(selected)))gateSchool.value=selected;
+    updateGateStatus();
+  }
+  function updateGateStatus(){
+    const state=gateState.value,school=gateSchool.value,grade=gateGrade.value;
+    if(!state||!school||!grade){gateStatus.className='gate-status';gateStatus.textContent='Wähle alle drei Angaben. Danach prüft LernWelt, ob genau für diese Kombination bereits Lehrplanthemen eingepflegt sind.';return;}
+    const matches=profiles().filter(x=>x.state===state&&x.schoolType===canonicalSchool(school)&&x.grade===Number(grade));
+    const subjects=[...new Set(matches.map(x=>x.subject))];
+    if(matches.length){gateStatus.className='gate-status has-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind aktuell '+subjects.length+' Fach/Fächer mit geprüften Lehrplanthemen verfügbar: '+subjects.join(', ')+'.';}
+    else{gateStatus.className='gate-status no-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind noch keine passenden Original-Lehrplanprofile eingepflegt. LernWelt zeigt dann keine allgemeinen oder fremden Ersatzthemen an.';}
+  }
+  for(const state of STATE_DATA)gateState.add(new Option(state.name,state.name));
+  for(let grade=1;grade<=13;grade++)gateGrade.add(new Option(grade<=10?'Klasse '+grade:'Jahrgang '+grade,String(grade)));
+  if(app.profile?.state){gateState.value=app.profile.state;fillGateSchools(app.profile.school);gateGrade.value=String(app.profile.grade||'');}
+  else fillGateSchools('');
+  gateState.addEventListener('change',()=>fillGateSchools(''));
+  gateSchool.addEventListener('change',updateGateStatus);
+  gateGrade.addEventListener('change',updateGateStatus);
+  $('gateContinue').addEventListener('click',()=>{
+    const state=gateState.value,school=gateSchool.value,grade=gateGrade.value;
+    if(!state||!school||!grade){gateStatus.className='gate-status no-match';gateStatus.textContent='Bitte wähle Bundesland, Schulform und Klasse aus.';return;}
+    app.profile={state,school,grade};app.search='';app.filter='Alle';save();updateProfileText();
+    document.body.classList.add('profile-unlocked');
+    renderSubjects();
+    hideLearning();
+    $('faecher').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  function showGate(){
+    const p=app.profile||{};
+    gateState.value=p.state||'';fillGateSchools(p.school||'');gateGrade.value=String(p.grade||'');
+    updateGateStatus();document.body.classList.remove('profile-unlocked');
+    gateState.focus({preventScroll:true});window.scrollTo({top:0,behavior:'smooth'});
+  }
+  const profileTop=$('profileTop');
+  if(profileTop){const fresh=profileTop.cloneNode(true);profileTop.replaceWith(fresh);fresh.addEventListener('click',showGate);}
+  const profileHero=$('profileHero');
+  if(profileHero){const fresh=profileHero.cloneNode(true);profileHero.replaceWith(fresh);fresh.addEventListener('click',showGate);}
+  document.querySelectorAll('.side-nav a[href="#profil"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showGate();}));
+  document.querySelectorAll('.side-nav a[href="#missionen"],.side-nav a[href="#lernplan"],.side-nav a[href="#werkzeuge"],.side-nav a[href="#lehrplan-kompass"],.side-nav a[href="#quellen"]').forEach(a=>a.classList.add('lw-profile-scoped-hidden'));
+  document.querySelectorAll('.nav a[href="#lernplan"],.nav a[href="#quellen"]').forEach(a=>a.classList.add('lw-profile-scoped-hidden'));
+  ['missionen','lernplan','werkzeuge','lehrplan-kompass','quellen'].forEach(id=>$(id)?.classList.add('lw-profile-scoped-hidden'));
+
+  function renderSubjectsStrict(){
+    const available=exactProfiles();
+    const count=[...new Set(available.map(x=>x.subject))];
+    $('subjectCount').textContent=count.length+(count.length===1?' Fach':' Fächer');
+    $('subjectFilters').innerHTML='';$('subjectFilters').classList.add('hide');
+    $('subjectSearch').value='';$('subjectSearch').classList.add('hide');$('clearSearch').classList.add('hide');
+    $('activeSchoolProfile').innerHTML='<b>Aktive Auswahl:</b> '+safeText(app.profile.state)+' · '+safeText(app.profile.school)+' · Klasse/Jahrgang '+safeText(app.profile.grade)+' <button class="btn soft" type="button" id="changeScopeProfile">Ändern</button>';
+    $('changeScopeProfile').addEventListener('click',showGate);
+    if(!available.length){
+      const state=STATE_DATA.find(x=>x.name===app.profile.state);
+      $('subjectGrid').innerHTML='<div class="empty" style="grid-column:1/-1"><div style="font-size:2rem">🧭</div><h3>Dein Lehrplanbereich ist ausgewählt</h3><p>Für <b>'+safeText(app.profile.state)+' · '+safeText(app.profile.school)+' · Klasse '+safeText(app.profile.grade)+'</b> sind die passenden Original-Lehrplanthemen noch nicht eingepflegt.</p><p>LernWelt blendet deshalb allgemeine Lernmodule und Themen anderer Schulen oder Jahrgänge aus.</p>'+(state?'<a class="btn soft" href="'+state.url+'" target="_blank" rel="noopener">Offiziellen Lehrplan von '+safeText(state.name)+' öffnen ↗</a>':'')+'</div>';
+      return;
+    }
+    $('subjectGrid').innerHTML=available.map(item=>{
+      const points=item.domains.reduce((n,d)=>n+d.topics.length,0);
+      return '<article class="card subject-card"><div><div class="top"><span class="emoji">📘</span><span class="chip">Offizielle Quelle geprüft</span></div><h3>'+safeText(item.subject)+'</h3><p>'+safeText(item.summary)+'</p><div class="topic-meta"><span class="topic-stage">'+points+' Lehrplanthemen</span><span class="topic-stage">Klasse '+item.grade+'</span></div></div><button class="btn soft" data-verified-subject="'+safeText(item.subject)+'">Lehrplanthemen öffnen →</button></article>';
+    }).join('');
+    document.querySelectorAll('[data-verified-subject]').forEach(button=>button.addEventListener('click',()=>openVerifiedSubject(button.dataset.verifiedSubject)));
+  }
+  function openVerifiedSubject(subjectName){
+    const item=exactProfiles().find(x=>x.subject===subjectName);
+    if(!item)return;
+    hideLearning();$('learningArea').classList.remove('hide');
+    $('learningTitle').textContent='📘 '+item.subject;
+    $('learningSubtitle').textContent=item.title+' · '+item.domains.reduce((n,d)=>n+d.topics.length,0)+' Themenpunkte aus der geprüften Originalquelle';
+    const completed=new Set(app.completedCurriculum||[]);
+    const query='<div class="toolbar" style="margin:12px 0"><input id="verifiedTopicSearch" class="searchbox" type="search" placeholder="Lehrplanthema suchen …" aria-label="Lehrplanthemen durchsuchen"></div>';
+    const domains=item.domains.map((domain,domainIndex)=>{
+      const rows=domain.topics.map((topic,topicIndex)=>{
+        const id=item.id+':'+domainIndex+':'+topicIndex;
+        const done=completed.has(id);
+        return '<div class="lw-scope-topic '+(done?'done':'')+'" data-topic-text="'+safeText(topic.toLocaleLowerCase('de'))+'"><span>'+safeText(topic)+'</span><button class="btn soft" type="button" data-curriculum-done="'+safeText(id)+'">'+(done?'✓ Gelernt':'Als gelernt markieren')+'</button><div style="clear:both"></div></div>';
+      }).join('');
+      return '<section class="lw-domain"><h3>'+safeText(domain.title)+' <span class="chip">'+domain.topics.length+'</span></h3><div class="lw-domain-body">'+rows+'</div></section>';
+    }).join('');
+    $('topicGrid').innerHTML=query+domains+'<p class="tiny muted">Die Themenbezeichnungen sind Zusammenfassungen der geprüften Original-Lehrplanseite. LernWelt zeigt hier keine Themen aus anderen Schulformen oder Klassen.</p><p class="tiny"><a href="'+item.officialUrl+'" target="_blank" rel="noopener">'+safeText(item.sourceName)+' – Original-Lehrplan öffnen ↗</a></p>';
+    $('topicCount')?.remove();$('topicControls')?.remove();
+    $('verifiedTopicSearch').addEventListener('input',()=>{
+      const q=$('verifiedTopicSearch').value.toLocaleLowerCase('de');
+      document.querySelectorAll('.lw-scope-topic').forEach(row=>row.style.display=row.dataset.topicText.includes(q)?'':'none');
+      document.querySelectorAll('.lw-domain').forEach(section=>section.style.display=[...section.querySelectorAll('.lw-scope-topic')].some(row=>row.style.display!=='none')?'':'none');
+    });
+    document.querySelectorAll('[data-curriculum-done]').forEach(button=>button.addEventListener('click',()=>{
+      const id=button.dataset.curriculumDone;const saved=new Set(app.completedCurriculum||[]);
+      if(saved.has(id))saved.delete(id);else saved.add(id);
+      app.completedCurriculum=[...saved];save();
+      const done=saved.has(id);button.textContent=done?'✓ Gelernt':'Als gelernt markieren';
+      button.closest('.lw-scope-topic').classList.toggle('done',done);
+    }));
+    $('learningArea').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  renderSubjects=renderSubjectsStrict;
+  openSubject=openVerifiedSubject;
+  document.body.classList.remove('profile-unlocked');
+  $('profil').classList.add('hide');
+  renderSubjectsStrict();
 })();
 </script>
 </body>
