@@ -140,3 +140,12 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - **Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik:** Der gemeinsame amtliche Lehrplan von Juli 2023 ist als 63-seitiges Originaldokument erfasst. Er enthält elf Themenfelder. Die Gewichtungsangaben sind Prozent-Richtwerte für die gesamte Unterrichtszeit der beiden Schuljahre und werden nicht als Gewichtung einer einzelnen Klasse missverstanden.
 - LernWelt bildet die elf Themenfelder in elf interaktiven Lernmodulen mit jeweils drei Aufgaben ab. Jedes Modul enthält Lernziele, verständliche Erklärungen, einen gerechneten Beispielweg und direktes Feedback.
 - Die Klassenstufen 5 und 6 bleiben als gemeinsames G9-Jahrgangsband erhalten. Die Website schaltet das Profil bei Auswahl von Klasse 5 oder Klasse 6 frei und zeigt das originale Band in der Anzeige.
+
+
+## Berlin / Brandenburg – Mathematik an Grundschulen (Stand 03.12.2026)
+
+- **Berlin, Klasse 5:** Niveaustufen C–D aus dem gemeinsamen Fachteil C Mathematik 2023.
+- **Berlin, Klasse 6:** Niveaustufe D, teilweise E. Prozent- und negative Zahlendarstellungen werden daher ausdrücklich als E-Vertiefung markiert und nicht als allgemeines Pflichtwissen ausgegeben.
+- **Brandenburg, Klassenstufen 5–6:** gemeinsames Jahrgangsband auf Niveaustufe D.
+- Die Länder nutzen denselben Fachteil C, führen ihn aber zu unterschiedlichen Schuljahren ein: Brandenburg gilt ab 2024/25 für Jahrgänge 1–10, Berlin ab 2025/26. Die Stufenunterschiede bleiben in LernWelt getrennt.
+- Für diese drei Profile gibt es sechs Einheiten je Profil (Berlin Klasse 6 enthält zusätzlich eine Niveau-E-Vertiefung), jeweils mit Lernzielen, Erklärungen, Schrittbeispielen und direkt bewerteten Aufgaben.
