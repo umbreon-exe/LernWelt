@@ -7159,22 +7159,22 @@
                 {
                   "text": "615",
                   "correct": false,
-                  "feedback": "Die Summe ist 725; 615 ist deutlich zu klein."
+                  "feedback": "368 + 257 ergibt 625; 615 ist um 10 zu klein."
                 },
                 {
                   "text": "625",
-                  "correct": false,
-                  "feedback": "Die Summe beträgt 725, nicht 625."
+                  "correct": true,
+                  "feedback": "Richtig: 368 + 200 = 568; +50 = 618; +7 = 625."
                 },
                 {
                   "text": "715",
                   "correct": false,
-                  "feedback": "715 ist um 10 zu klein."
+                  "feedback": "715 ist um 90 zu groß; addiere 368 und 257 stellenweise."
                 },
                 {
                   "text": "725",
-                  "correct": true,
-                  "feedback": "Richtig: 368 + 200 = 568; +50 = 618; +7 = 625."
+                  "correct": false,
+                  "feedback": "725 ist um 100 zu groß; 368 + 257 ergibt 625."
                 }
               ]
             },
