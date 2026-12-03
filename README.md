@@ -188,3 +188,12 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - Jahrgangsbänder, Schuleingangsphasen und Kompetenz-Erwartungshorizonte werden so angezeigt, wie sie im Originalplan organisiert sind. Die niedersächsische Übersichtsseite erläutert fünf Leitideen; LernWelt behauptet dort keine nicht belegte Verteilung auf Einzelklassen.
 - Erklärungen, Beispiele und Multiple-Choice-Übungen sind redaktionell von LernWelt verfasst. Die Lehrplan-Themen und Gültigkeitsinformationen verweisen auf die offiziellen Originalquellen.
 - **Noch nicht vollständig:** Das sind gezielte, geprüfte Erweiterungen – keine vollständige Abdeckung aller Kombinationen aus 16 Bundesländern, sämtlichen Schulformen, Fächern und Jahrgängen. Nicht eingepflegte Profile bleiben sichtbar als „Originalprüfung offen“ und erhalten keine Inhalte anderer Schularten als Ersatz.
+
+
+## Realschule-Ausbau – höhere Jahrgänge (Recherche-Stand 03.12.2026)
+
+- Die Sammlung umfasst jetzt 33 schulartspezifische Profile, darunter 13 Realschulprofile. Insgesamt enthalten 30 Profile 124 interaktive LernWelt-Lektionen.
+- **Nordrhein-Westfalen · Realschule:** Mathematik und Deutsch sind zusätzlich für die offiziellen Doppeljahrgangsstufen 7/8 und 9/10 erfasst. Die Originalstruktur der Kernlehrpläne (Heft 3302 und Heft 3315, 2022) bleibt erhalten.
+- **Bayern · Realschule · Klasse 10:** Ergänzt sind Mathematik, Deutsch, Englisch, Biologie, Chemie und Physik. Die in den offiziellen Jahrgangsstufenprofilen ausgewiesenen Wahlpflichtfächergruppen in Mathematik, Chemie und Physik werden getrennt dargestellt.
+- Für jedes neue Profil gibt es fachbezogene Erklärungen, Beispiele und interaktive Übungsfragen. Die Aufgaben sind von LernWelt verfasst; die fachlichen Themen orientieren sich an den jeweils verlinkten amtlichen Quellen.
+- **Weiterer Ausbau erforderlich:** Das ist ein gezielter Schwerpunkt-Ausbau, keine vollständige Abdeckung aller Realschul-Fächer, Bundesländer und Jahrgänge. Noch nicht geprüfte Kombinationen bleiben als offen markiert.
