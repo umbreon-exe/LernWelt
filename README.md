@@ -133,3 +133,10 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 
 
 - Insgesamt sind jetzt 13 interaktive Lernmodule mit 39 Aufgaben und unmittelbarem Feedback in zwei verifizierten Mathematik-Lehrplanprofilen enthalten (Bayern Realschule Klasse 5 sowie Sachsen-Anhalt Grundschule Schuljahrgänge 3/4).
+
+
+## Saarland – Mathematik im G9 (Stand 03.12.2026)
+
+- **Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik:** Der gemeinsame amtliche Lehrplan von Juli 2023 ist als 63-seitiges Originaldokument erfasst. Er enthält elf Themenfelder. Die Gewichtungsangaben sind Prozent-Richtwerte für die gesamte Unterrichtszeit der beiden Schuljahre und werden nicht als Gewichtung einer einzelnen Klasse missverstanden.
+- LernWelt bildet die elf Themenfelder in elf interaktiven Lernmodulen mit jeweils drei Aufgaben ab. Jedes Modul enthält Lernziele, verständliche Erklärungen, einen gerechneten Beispielweg und direktes Feedback.
+- Die Klassenstufen 5 und 6 bleiben als gemeinsames G9-Jahrgangsband erhalten. Die Website schaltet das Profil bei Auswahl von Klasse 5 oder Klasse 6 frei und zeigt das originale Band in der Anzeige.
