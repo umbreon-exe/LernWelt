@@ -165,3 +165,10 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - Für Jahrgang 5/6 sind natürliche Zahlen, positive Bruchzahlen und Dezimalzahlen, Grundgrößen, Rechteckflächen, Quader-Volumen, einfache Zuordnungen, Grundgeometrie, Symmetrie, Konstruktionen, statistische Erhebungen, einfache kombinatorische Fragen und einstufige Zufallsexperimente ausgewiesen.
 - Das genaue Timing und die Reihenfolge innerhalb des Jahrgangsbandes werden durch das schulinterne Fachcurriculum festgelegt. LernWelt zeigt daher bewusst das gemeinsame Band 5/6 und behauptet nicht, die Inhalte auf Klasse 5 oder Klasse 6 zu verteilen.
 - Fünf interaktive Lernmodule mit Lernzielen, Erklärungen, Beispielen und je drei Übungsaufgaben sind ergänzt.
+
+
+## Sachsen – Mathematik Grundschule Klasse 3 (Stand 03.12.2026)
+
+- **Aktueller Fachlehrplan Mathematik 2025:** Der aktualisierte sächsische Plan berücksichtigt die KMK-Bildungsstandards 2022 und trat am 01.08.2025 in Kraft. Er weist die Klassenstufe 3 separat aus; die Schuleingangsphase 1/2 ist ein gemeinsames Jahrgangsband.
+- Das Klasse-3-Profil enthält sechs Lernmodule mit insgesamt 18 Aufgaben: Zahlen bis 1 000, Addition/Subtraktion und Multiplikation/Division, Geometrie und Körper, Geld/Länge/Zeit/Masse sowie Diagramme, Kombinatorik und Zufall.
+- Die Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ wird laut Lehrplan in alle Lernbereiche integriert und nicht als eigenständiger Lernbereich behandelt. LernWelt übernimmt das so.
