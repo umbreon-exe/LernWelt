@@ -5,7 +5,7 @@
   "title": "Verifizierte amtliche Lehrplandokumente – Recherchebestand LernWelt",
   "purpose": "Dokumentenregister mit Originalquellen, Schulformen, Fächern, Jahrgangs-/Stufenbändern, Gültigkeit und extrahierten Inhaltsbereichen. Ein Eintrag bedeutet nicht automatisch, dass jeder Themenpunkt bereits in ein LernWelt-Lernmodul umgewandelt wurde.",
   "coverageSummary": {
-    "officialDocumentsFound": 22,
+    "officialDocumentsFound": 25,
     "statesCovered": [
       "Sachsen",
       "Bremen",
@@ -17,19 +17,19 @@
       "Nordrhein-Westfalen",
       "Hessen",
       "Saarland",
-      "Schleswig-Holstein"
-    ],
-    "statesCoveredCount": 11,
-    "documentsWithTopicOutline": 9,
-    "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 1,
-    "note": "Dokumentenfund und Themenoutline sind nicht gleichbedeutend mit einer vollständigen amtlichen Zuordnung aller Lektionen. Nur die in school-curricula.json beschriebenen Profile schalten passgenaue Lernmodule frei.",
-    "statesWithPortalInInventory": 16,
-    "statesWithoutIndividualDocumentEntry": 5,
-    "statesPendingIndividualDocumentResearch": [
+      "Schleswig-Holstein",
       "Berlin",
       "Brandenburg",
-      "Rheinland-Pfalz",
+      "Rheinland-Pfalz"
+    ],
+    "statesCoveredCount": 14,
+    "documentsWithTopicOutline": 10,
+    "documentsWithFullLessonModuleMapping": 0,
+    "profilesWithInteractiveLernWeltLessons": 1,
+    "note": "16 offizielle Landesportale sind im Quelleninventar erfasst. Konkrete Fachplan-/Dokumenteinträge gibt es aktuell aus 14 Ländern; Sachsen-Anhalt und Thüringen bleiben im Dokumentenimport offen. Ein Dokumentenfund ist noch keine vollständige Lernmodulzuordnung.",
+    "statesWithPortalInInventory": 16,
+    "statesWithoutIndividualDocumentEntry": 2,
+    "statesPendingIndividualDocumentResearch": [
       "Sachsen-Anhalt",
       "Thüringen"
     ]
@@ -735,38 +735,177 @@
         "turn654178view1",
         "turn768438search2"
       ]
+    },
+    {
+      "id": "DE-BE-RLP-MA-2023",
+      "state": "Berlin",
+      "schoolType": "Gemeinsamer Rahmenlehrplan der Schulen 1–10",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-10"
+      ],
+      "documentTitle": "Fachteil C Mathematik – Rahmenlehrplan Berlin, amtliche Fassung 2023",
+      "documentType": "Fachteil C / Rahmenlehrplan",
+      "version": "Amtliche Fassung 2023",
+      "effectiveFrom": "2024-08-01",
+      "officialHtmlUrl": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/begriff/rlp",
+      "officialPdfUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_subject_document_and_rollout_verified",
+      "organization": "Gemeinsamer Fachteil C für Jahrgangsstufen 1–10. In Berlin ab 01.08.2024 beginnend mit den Jahrgangsstufen 1–3 und 7/8; ab Schuljahr 2025/26 für Jahrgangsstufen 1–10 gültig. Oberstufe separat.",
+      "learningAreas": [
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Raum und Form",
+        "Gleichungen und Funktionen",
+        "Daten und Zufall"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Bildungsserver-Seite listet Mathematik (2023) für 1–10; amtliche PDF-Fassung nennt Berliner Geltung und aufwachsende Unterrichtswirksamkeit.",
+      "sourceRefs": [
+        "turn851125search0",
+        "turn851125search2",
+        "turn851125search38"
+      ]
+    },
+    {
+      "id": "DE-BB-RLP-MA-2023",
+      "state": "Brandenburg",
+      "schoolType": "Gemeinsamer Rahmenlehrplan der Schulen 1–10",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-10"
+      ],
+      "documentTitle": "Fachteil C Mathematik – Rahmenlehrplan Brandenburg, amtliche Fassung 2023",
+      "documentType": "Fachteil C / Rahmenlehrplan",
+      "version": "Amtliche Fassung 2023",
+      "effectiveFrom": "2023-08-01",
+      "officialHtmlUrl": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/begriff/rlp",
+      "officialPdfUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_subject_document_and_rollout_verified",
+      "organization": "Gemeinsamer Fachteil C für Jahrgangsstufen 1–10. In Brandenburg ab 01.08.2023 beginnend mit den Jahrgangsstufen 1/2 und 7/8; ab Schuljahr 2024/25 für Jahrgangsstufen 1–10 gültig. Oberstufe separat.",
+      "learningAreas": [
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Raum und Form",
+        "Gleichungen und Funktionen",
+        "Daten und Zufall"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Bildungsserver-Seite listet Mathematik (2023) für 1–10; amtliche PDF-Fassung nennt Brandenburger Geltung und aufwachsende Unterrichtswirksamkeit.",
+      "sourceRefs": [
+        "turn851125search0",
+        "turn851125search2",
+        "turn851125search38"
+      ]
+    },
+    {
+      "id": "DE-RP-GS-MA-2015",
+      "state": "Rheinland-Pfalz",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-4"
+      ],
+      "documentTitle": "Teilrahmenplan Mathematik – Grundschule Rheinland-Pfalz",
+      "documentType": "Teilrahmenplan",
+      "version": "Überarbeitete Fassung 2015",
+      "officialHtmlUrl": "https://bildung.rlp.de/grundschule/rechtsgrundlagen",
+      "officialPdfUrl": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Rechtsgrundlagen/Rahmenplaene/Rahmenplan_Grundschule_TRP_Mathe_01_08_2015.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_primary_document_and_current_basis_page_reviewed",
+      "organization": "Teilrahmenplan für die Grundschule Klassen 1–4. Der Landesbildungsserver bezeichnet den Rahmenplan mit den Teilrahmenplänen als Grundlage für die Unterrichts- und Arbeitsplanung der Grundschulen. Die schulinternen Arbeitspläne konkretisieren die Reihenfolge.",
+      "learningAreas": [
+        "Raum und Form",
+        "Zahlen und Operationen",
+        "Größen und Messen",
+        "Daten, Häufigkeit und Wahrscheinlichkeit"
+      ],
+      "extractedExamples": [
+        "Zahlvorstellungen, Zahlenraum und Grundrechenarten",
+        "Geometrische Figuren und räumliche Beziehungen",
+        "Größen messen, schätzen, umrechnen und mit ihnen rechnen",
+        "Daten erfassen und darstellen sowie erste kombinatorische Strategien"
+      ],
+      "sourceEvidence": "Offizielle Grundschul-Rechtsgrundlagenseite verlinkt den Teilrahmenplan Mathematik und erklärt dessen Rolle als curriculare Grundlage; offizielles Dokument nennt die Leitideen und Kompetenzen.",
+      "sourceRefs": [
+        "turn555640search4",
+        "turn555640search49",
+        "turn555640search54"
+      ]
     }
   ],
   "pendingStateResearch": [
     {
-      "state": "Berlin",
-      "officialPortalUrl": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/",
-      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
-      "nextStep": "Rahmenlehrplan 1–10 und gesonderte Oberstufenpläne; konkrete Fach- und Schulformdokumente noch einzeln zu importieren."
-    },
-    {
-      "state": "Brandenburg",
-      "officialPortalUrl": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/",
-      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
-      "nextStep": "Gemeinsamer Rahmenlehrplan 1–10, dazu landesspezifische Umsetzung und Oberstufencurricula; konkrete Fachseiten noch einzeln zu importieren."
-    },
-    {
-      "state": "Rheinland-Pfalz",
-      "officialPortalUrl": "https://bildung.rlp.de/lehrplaene",
-      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
-      "nextStep": "Lehrplandatenbank; Fach-, Schulform- und Gültigkeitsfilter noch systematisch auszuwerten."
-    },
-    {
       "state": "Sachsen-Anhalt",
       "officialPortalUrl": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien",
-      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
-      "nextStep": "Nur aktuell gültige Fassungen übernehmen; Entwürfe und Erprobungsfassungen getrennt halten."
+      "status": "current_individual_documents_pending",
+      "nextStep": "Die LISA-Seite verweist auf aktuelle Lehrpläne je Schulform. Der überarbeitete Grundschul-Mathematikplan wird auf der offiziellen Seite noch unter Erprobung geführt und darf nicht als bereits geltender Lehrplan eingesetzt werden.",
+      "officialNotes": [
+        {
+          "title": "Aktuelle Lehrpläne nach Schulform",
+          "url": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+        },
+        {
+          "title": "Anhörungsverfahren und Erprobung",
+          "url": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien/anhoerungsverfahren-erprobung"
+        }
+      ],
+      "sourceRefs": [
+        "turn219988view1",
+        "turn555640search6"
+      ]
     },
     {
       "state": "Thüringen",
       "officialPortalUrl": "https://www.schulportal-thueringen.de/lehrplaene",
-      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
-      "nextStep": "Landesportal vorhanden; konkrete aktuelle Fach- und Schulformdokumente noch einzeln zu erfassen."
+      "status": "official_implementation_overview_found_primary_subject_plan_pending",
+      "nextStep": "Eine offizielle Mathematik-Informationsveranstaltung vom 29.04.2025 beschreibt neue Lehrpläne und die schrittweise Einführung. Die Primär-Fachpläne müssen vom Landesportal einzeln übernommen werden; das Schulportal war bei der letzten Prüfung wegen Wartungsarbeiten nicht erreichbar.",
+      "officialNotes": [
+        {
+          "title": "Informationsveranstaltung Mathematik – neue Lehrpläne (29.04.2025)",
+          "url": "https://www.schulportal-thueringen.de/get-data/3dad6aea-7073-4db1-a4a5-68e8840ab86c/Informationsveranstaltung_Lehrplne.pdf"
+        },
+        {
+          "title": "Weiterführende Schulen – Mathematik",
+          "url": "https://www.schulportal-thueringen.de/mint_unterricht/mathematik/weiterfuehrende_schulen"
+        }
+      ],
+      "learningAreasForGradeBand5_6": [
+        "Daten erfassen und darstellen",
+        "Natürliche Zahlen",
+        "Größen",
+        "Figuren und Körper",
+        "Gebrochene Zahlen kennenlernen",
+        "Rechnen mit gebrochenen Zahlen",
+        "Dreiecke und Kreise",
+        "Daten auswerten und mit Zufall experimentieren",
+        "Zuordnungen"
+      ],
+      "sourceRefs": [
+        "turn379271view0",
+        "turn925349view0",
+        "turn219988view0"
+      ]
+    }
+  ],
+  "researchNotes": [
+    {
+      "state": "Thüringen",
+      "note": "Die offizielle Präsentation vom 29.04.2025 nennt für 2026/27 die Einführung des neuen Mathematik-Lehrplans in Klassenstufe 7; die Doppeljahrgangsstufe 5/6 ist bereits zuvor eingeführt worden. Die Präsentation ist eine Implementierungsübersicht und kein Ersatz für den verbindlichen Fachlehrplan.",
+      "sourceRefs": [
+        "turn379271view0",
+        "turn925349view0"
+      ]
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "note": "Die LISA-Seite trennt aktuell gültige Lehrpläne ausdrücklich von Lehrplänen in Anhörung/Erprobung. Die neue Grundschul-Mathematikfassung wird nicht als geltend importiert, solange sie offiziell nur als Erprobung ausgewiesen ist.",
+      "sourceRefs": [
+        "turn219988view1",
+        "turn555640search6"
+      ]
     }
   ]
 }
