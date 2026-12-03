@@ -102,3 +102,8 @@ Render-Konfiguration für eine Static Site:
 - Die Quellenkarten auf der Website verlinken jetzt zusätzlich auf recherchierte offizielle Unterseiten, etwa Primarstufe, Sekundarstufe I/II und ausgewählte Schulform-Dokumentationen.
 - **Abgrenzung:** Das Register ist noch keine vollständige Auswertung jedes einzelnen Fachdokuments. Eine Lehrplan-Zuordnung bleibt solange offen, bis Originaldokument, Fach, Schulform/Bildungsgang, Jahrgang bzw. Stufenband, Niveau und Gültigkeit geprüft wurden. Es erfolgt keine Übernahme aus einer anderen Schulform oder Klasse.
 - Lehrpläne können als jahrgangsübergreifende Bänder, Doppeljahrgangsstufen, Kursniveaus oder Kompetenzstufen organisiert sein. LernWelt muss diese Originalstruktur bewahren.
+
+
+## Geprüfte Original-Lehrplandokumente
+
+Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Dokumentenbestand mit Original-PDFs/HTML-Seiten, Gültigkeitsständen, Schulformen, Jahrgangsbändern und extrahierten Inhaltsbereichen. Der aktuelle Stand umfasst 11 Dokumenteinträge aus Bremen, Sachsen und Hamburg. Die Einträge sind absichtlich unterschiedlich detailliert: Inhalte werden nur dann als extrahiert markiert, wenn die Originalquelle tatsächlich geprüft wurde. Die Sammlung ist noch nicht vollständig für alle 16 Länder.
