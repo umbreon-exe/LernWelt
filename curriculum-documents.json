@@ -7,28 +7,28 @@
   "coverageSummary": {
     "officialDocumentsFound": 27,
     "statesCovered": [
-      "Sachsen",
+      "Baden-Württemberg",
+      "Bayern",
+      "Berlin",
+      "Brandenburg",
       "Bremen",
       "Hamburg",
-      "Bayern",
-      "Baden-Württemberg",
+      "Hessen",
       "Mecklenburg-Vorpommern",
       "Niedersachsen",
       "Nordrhein-Westfalen",
-      "Hessen",
-      "Saarland",
-      "Schleswig-Holstein",
-      "Berlin",
-      "Brandenburg",
       "Rheinland-Pfalz",
+      "Saarland",
+      "Sachsen",
       "Sachsen-Anhalt",
+      "Schleswig-Holstein",
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 17,
+    "documentsWithTopicOutline": 20,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 10,
-    "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
+    "profilesWithInteractiveLernWeltLessons": 20,
+    "note": "16 offizielle Landesportale sind registriert. Zusätzlich werden nur Fach- und Jahrgangsprofile als geprüft angezeigt, deren Originalstruktur und Gültigkeit nachvollzogen wurden. Die Gesamtzuordnung aller Schulformen, Fächer und Jahrgänge ist weiterhin nicht abgeschlossen.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
     "statesPendingIndividualDocumentResearch": [
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 68
+    "totalInteractiveLessons": 98
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -535,21 +535,23 @@
       "effectiveFrom": "2024-02-29",
       "officialHtmlUrl": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GS_M",
       "sourceChecked": "2026-12-03",
-      "status": "official_page_reviewed_grade_bands_and_learning_areas",
+      "status": "official_current_primary_plan_grade_bands_reviewed_with_lernwelt_units",
       "organization": "Die offizielle Seite gliedert die Kompetenzbereiche nach den Jahrgangsbändern 1/2 und 3/4. Einzelne Klassen dürfen nicht als getrennte amtliche Stofflisten ausgegeben werden.",
       "learningAreas": [
         "Zahlen und Operationen",
         "Raum und Form",
         "Größen und Messen",
-        "Daten, Häufigkeit und Wahrscheinlichkeit"
+        "Daten und Zufall"
       ],
       "extractedExamples": [
-        "Zahlvorstellungen und Rechenoperationen",
-        "Geometrische Formen und räumliche Orientierung",
-        "Größen vergleichen und messen",
-        "Daten sammeln, darstellen und Zufallssituationen beschreiben"
+        "Jahrgangsband 1/2: Zahldarstellungen, Zahlbeziehungen, Rechenoperationen und Rechnen in Kontexten",
+        "Jahrgangsband 1/2: Raumorientierung, einfache Figuren, geometrische Abbildungen und Flächen legen",
+        "Jahrgangsband 1/2: Größenvorstellungen und Sachsituationen zu Größen",
+        "Jahrgangsband 1/2: Daten erfassen und darstellen; einfache Zufallsexperimente",
+        "Jahrgangsband 3/4: Zahlbeziehungen und Rechenoperationen; geometrische Figuren, Abbildungen und Flächen-/Rauminhalte",
+        "Jahrgangsband 3/4: Größenvorstellungen, Daten, Diagramme und Wahrscheinlichkeiten"
       ],
-      "sourceEvidence": "Offizielle Bildungsplanseite mit getrennten Themen-/Kompetenzbereichen für 1/2 und 3/4.",
+      "sourceEvidence": "Offizielle Bildungsplanseite V2 vom 29.02.2024. Sie führt die Kompetenzbereiche ausdrücklich getrennt für Klassen 1/2 und 3/4 auf; die Themenprofile behalten diese Originalbänder bei.",
       "sourceRefs": [
         "turn593528view1",
         "turn995361search8"
@@ -569,13 +571,22 @@
       "effectiveFrom": "2024-08-01",
       "officialHtmlUrl": "https://www.bildung-mv.de/unterricht/rahmenplaene/rahmenplaene-fuer-die-allgemein-bildenden-faecher/mathematik/",
       "sourceChecked": "2026-12-03",
-      "status": "official_subject_page_and_validity_reviewed",
+      "status": "official_current_primary_plan_grade_bands_reviewed_with_lernwelt_units",
       "organization": "Jahrgangsstufen 1–4; Geltung erfolgt aufwachsend. Die genaue Zuordnung von Themen zu Klassen ist im Originalrahmenplan nachzuschlagen.",
       "learningAreas": [
-        "Mathematik – Primarstufe"
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Raum und Form",
+        "Daten und Zufall"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle Fachseite des Bildungsministeriums weist den Grundschulrahmenplan und das Inkrafttreten ab 01.08.2024 aufwachsend aus.",
+      "extractedExamples": [
+        "Schuleingangsphase: Zahlen und Zahlbeziehungen, grundlegende Operationen, Größen und Messen",
+        "Jahrgangsstufe 3: Stellenwertsystem und Zahlenraum bis 1 000; Rechnen und Sachaufgaben",
+        "Jahrgangsstufe 4: Zahlenraum bis 1 000 000 und vertiefte Zahl- und Operationsvorstellungen",
+        "Raum und Form: Figuren, Körper, Orientierung und Symmetrie",
+        "Daten und Zufall: Daten erfassen und darstellen, kombinatorische Aufgaben und Zufallsexperimente"
+      ],
+      "sourceEvidence": "Das offizielle PDF (Stand 2024) nennt in der Gliederung Schuleingangsphase, Jahrgangsstufe 3 und Jahrgangsstufe 4 separat.",
       "sourceRefs": [
         "turn593528view0",
         "turn995361search0"
@@ -621,13 +632,24 @@
       "effectiveFrom": "2025-08-01",
       "officialHtmlUrl": "https://bildungsportal-niedersachsen.de/allgemeinbildung/unterrichtsfaecher/mathematische-und-technische-faecher/mathematik-primarbereich",
       "sourceChecked": "2026-12-03",
-      "status": "official_document_index_and_effective_date_reviewed",
+      "status": "official_current_primary_plan_topic_outline_reviewed_with_lernwelt_units",
       "organization": "Das Kerncurriculum gilt für die Primarstufe; für konkrete Kompetenzverteilung ist die gültige CuVo-Fassung maßgeblich.",
       "learningAreas": [
-        "Mathematik – Primarbereich"
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Muster, Strukturen und funktionaler Zusammenhang",
+        "Raum und Form",
+        "Daten und Zufall"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle Fachseite erklärt das Inkrafttreten des neuen Kerncurriculums zum 01.08.2025 und verlinkt auf die CuVo-Dokumente.",
+      "extractedExamples": [
+        "Neues Kerncurriculum Mathematik Primarbereich, in Kraft seit 01.08.2025",
+        "Zahl und Operation: Zahl- und Operationsvorstellungen, Rechenstrategien, schriftliche Algorithmen und Rechnen in Kontexten",
+        "Größen und Messen: Geld, Längen, Zeitspannen, Massen, Flächeninhalte und Volumina",
+        "Muster und Strukturen: Beziehungen zwischen Zahlen, Formen und Größen sowie Tabellen, Sortierungen und Ordnungen",
+        "Raum und Form: räumliches Vorstellungsvermögen, Figuren, Körper, Symmetrie und geometrisches Zeichnen",
+        "Daten und Zufall: Daten erfassen und interpretieren, Häufigkeiten, Kombinatorik und Zufallsexperimente"
+      ],
+      "sourceEvidence": "Offizielle Seite Mathematik im Primarbereich des Niedersächsischen Bildungsportals. Sie bestätigt das Inkrafttreten zum 01.08.2025 und erläutert fünf inhaltsbezogene Leitideen. Eine verbindliche Verteilung auf einzelne Klassen wird hier nicht behauptet.",
       "sourceRefs": [
         "turn753904search5",
         "turn650662search6"
@@ -815,13 +837,23 @@
       "officialHtmlUrl": "https://fachportal.lernnetz.de/index.php/sh/faecher/mathematik/fachanforderungen.html",
       "officialPdfUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/index.php/sh/fachanforderungen/mathematik.html?cid=16989&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FPrimarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Primarstufe+%282024%2C+barrierearm%29.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_document_and_validity_reviewed",
+      "status": "official_current_primary_plan_grade_bands_reviewed_with_lernwelt_units",
       "organization": "Die Fachanforderungen 2024 werden seit 2024/25 aufwachsend eingeführt; frühere Fachanforderungen werden jahrgangsweise abgelöst.",
       "learningAreas": [
-        "Mathematik – Primarstufe"
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Raum und Form",
+        "Daten, Zufall und Kombinatorik"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle IQSH-Fachseite nennt Fachanforderungen 2024 und den aufwachsenden Geltungsbeginn ab Schuljahr 2024/25.",
+      "extractedExamples": [
+        "Eingangsphase: Zahlenraum bis 20, Zahlzerlegungen sowie Addition und Subtraktion bis 20",
+        "Eingangsphase: Geld, Zeit und Länge; Messgeräte, Schätzen und Sachsituationen",
+        "Eingangsphase: Relationsbegriffe, einfache Pläne, Achsensymmetrie und Lineal",
+        "Jahrgangsstufen 3/4: Zahlenraum bis 1 000, vertiefte Multiplikation und Division, halbschriftliche und schriftliche Rechenverfahren",
+        "Jahrgangsstufen 3/4: Körper, Kantenmodelle, Würfel-/Quadernetze, Symmetrie und geometrische Werkzeuge",
+        "Jahrgangsstufen 3/4: Daten, Häufigkeiten, Tabellen, Diagramme, Zufall und systematische Kombinatorik"
+      ],
+      "sourceEvidence": "Offizielle Fachanforderungen Mathematik Primarstufe, 2. überarbeitete Auflage 2024. Die Themenübersicht weist Eingangsphase und Jahrgangsstufen 3/4 aus; Geltung aufwachsend ab Schuljahr 2024/25.",
       "sourceRefs": [
         "turn654178view1",
         "turn768438search2"
@@ -984,7 +1016,7 @@
       "officialHtmlUrl": "https://bildung.rlp.de/grundschule/rechtsgrundlagen",
       "officialPdfUrl": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Rechtsgrundlagen/Rahmenplaene/Rahmenplan_Grundschule_TRP_Mathe_01_08_2015.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_primary_document_and_current_basis_page_reviewed",
+      "status": "official_current_primary_plan_end_of_grade2_and_grade4_expectations_reviewed_with_lernwelt_units",
       "organization": "Teilrahmenplan für die Grundschule Klassen 1–4. Der Landesbildungsserver bezeichnet den Rahmenplan mit den Teilrahmenplänen als Grundlage für die Unterrichts- und Arbeitsplanung der Grundschulen. Die schulinternen Arbeitspläne konkretisieren die Reihenfolge.",
       "learningAreas": [
         "Raum und Form",
@@ -993,12 +1025,14 @@
         "Daten, Häufigkeit und Wahrscheinlichkeit"
       ],
       "extractedExamples": [
-        "Zahlvorstellungen, Zahlenraum und Grundrechenarten",
-        "Geometrische Figuren und räumliche Beziehungen",
-        "Größen messen, schätzen, umrechnen und mit ihnen rechnen",
-        "Daten erfassen und darstellen sowie erste kombinatorische Strategien"
+        "Kompetenzerwartungen für Raum und Form, Zahlen und Operationen, Größen und Messen sowie Daten/Häufigkeit/Wahrscheinlichkeit",
+        "Getrennte Erwartungshorizonte am Ende des 2. und des 4. Schuljahres",
+        "Raum und Form: Orientierung, Figuren und Abbildungen sowie Messen von Flächen- und Rauminhalten",
+        "Zahlen und Operationen: Zahlvorstellungen, Rechenoperationen, Sachkontexte, Überschlagen und funktionale Beziehungen",
+        "Größen und Messen: Geld, Längen, Zeitspannen und Umrechnungen",
+        "Daten und Wahrscheinlichkeit: Listen, Tabellen, Diagramme, Häufigkeiten und einfache Zufallsexperimente"
       ],
-      "sourceEvidence": "Offizielle Grundschul-Rechtsgrundlagenseite verlinkt den Teilrahmenplan Mathematik und erklärt dessen Rolle als curriculare Grundlage; offizielles Dokument nennt die Leitideen und Kompetenzen.",
+      "sourceEvidence": "Offizieller Teilrahmenplan Mathematik der Grundschule, in Kraft seit 01.08.2015. Das Dokument stellt Kompetenzerwartungen am Ende des 2. und 4. Schuljahres gegenüber.",
       "sourceRefs": [
         "turn555640search4",
         "turn555640search49",
