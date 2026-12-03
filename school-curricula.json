@@ -469,13 +469,13 @@
               "options": [
                 {
                   "text": "7 800",
-                  "correct": false,
-                  "feedback": "Die Zehnerziffer ist 4? Prüfe die Zahl: Bei 7 849 ist sie 4, daher wird auf 7 800 gerundet – diese Antwort ist also richtig."
+                  "correct": true,
+                  "feedback": "Richtig: Die Zehnerziffer ist 4 und damit kleiner als 5. Die Hunderterstelle bleibt unverändert: 7 800."
                 },
                 {
                   "text": "7 900",
                   "correct": false,
-                  "feedback": "Die Hunderterstelle wird nicht erhöht, denn die Zehnerziffer ist 4."
+                  "feedback": "Die Zehnerziffer ist 4 und damit kleiner als 5. Deshalb bleibt die Hunderterstelle unverändert: 7 800."
                 },
                 {
                   "text": "7 840",
