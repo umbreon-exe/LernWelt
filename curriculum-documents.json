@@ -25,9 +25,9 @@
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 16,
+    "documentsWithTopicOutline": 17,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 7,
+    "profilesWithInteractiveLernWeltLessons": 8,
     "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 50
+    "totalInteractiveLessons": 55
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -804,24 +804,37 @@
         "Sekundarstufe I",
         "Sekundarstufe II"
       ],
-      "documentTitle": "Fachanforderungen Mathematik – Sekundarstufe",
+      "documentTitle": "Fachanforderungen Mathematik – Allgemeinbildende Schulen Sekundarstufe I/II",
       "documentType": "Fachanforderungen",
-      "version": "2024",
+      "version": "2. überarbeitete Auflage · Juni 2024",
       "effectiveFrom": "2024-08-01",
-      "officialHtmlUrl": "https://fachportal.lernnetz.de/index.php/sh/faecher/mathematik/fachanforderungen.html",
-      "officialPdfUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/index.php/sh/fachanforderungen/mathematik.html?cid=16990&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FSekundarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Sekundarstufe+%282024%29%2C+barrierearm.pdf",
+      "officialHtmlUrl": "https://fachportal.lernnetz.de/sh/fachanforderungen/mathematik.html",
+      "officialPdfUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/mathematik.html?cid=16990&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FSekundarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Sekundarstufe+%282024%29%2C+barrierearm.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_document_and_validity_reviewed",
-      "organization": "Aufwachsende Einführung ab Schuljahr 2024/25; für Sek I und Sek II gelten unterschiedliche Ablösezeitpunkte älterer Fachanforderungen. Klassen- und Kurszuordnung muss anhand der Originalunterlagen erfolgen.",
+      "status": "official_2024_primary_plan_grade_band_table_reviewed",
+      "organization": "Fachanforderungen gelten für Gemeinschaftsschulen und Gymnasien. Die Themenverteilung für die Sekundarstufe I ordnet für Jahrgang 5/6 natürliche Zahlen, positive Bruchzahlen, Dezimalzahlen, Grundgrößen, Rechteckflächen, Quader-Volumen, einfache Zuordnungen in Tabellen/Diagrammen, Grundfiguren/-körper, Symmetrie, Konstruktionen, einfache statistische Erhebungen, kombinatorische Fragestellungen und einstufige Zufallsexperimente zu. Die konkrete Zuordnung und Reihenfolge innerhalb dieses verbindlichen Rahmens wird durch das schulinterne Fachcurriculum festgelegt.",
       "learningAreas": [
-        "Mathematik – Sekundarstufe"
+        "Zahl und Operation",
+        "Größen und Messen",
+        "Strukturen und funktionaler Zusammenhang",
+        "Raum und Form",
+        "Daten und Zufall"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle IQSH-Fachseite nennt getrennte Fachanforderungen 2024 für Primarstufe und Sekundarstufe sowie ihre Geltungs-/Übergangsregelungen.",
+      "extractedExamples": [
+        "Jahrgang 5/6: natürliche Zahlen, positive Bruchzahlen und Dezimalzahlen",
+        "Jahrgang 5/6: Grundgrößen, Rechteckflächen und Volumen von Quadern",
+        "Jahrgang 5/6: einfache Zuordnungen in Tabellen und Diagrammen",
+        "Jahrgang 5/6: geometrische Figuren und Körper, Symmetrie und Konstruktionen",
+        "Jahrgang 5/6: einfache statistische Erhebungen, kombinatorische Fragen und einstufige Zufallsexperimente"
+      ],
+      "sourceEvidence": "Offizielle 2. überarbeitete Auflage (Juni 2024). Kapitel 3, Seite 45, enthält die verbindliche Jahrgangsverteilung für Gemeinschaftsschulen und Gymnasien. Die Fachanforderungen 2024 gelten ab Schuljahr 2024/25 aufwachsend. Abschnitt 'Schulinternes Fachcurriculum' bestimmt, dass konkrete Klassenverteilung und Reihenfolge die Schulen intern konkretisieren.",
       "sourceRefs": [
-        "turn654178view1",
-        "turn768438search2"
-      ]
+        "turn911662view0",
+        "turn356525search0",
+        "turn356525search12",
+        "turn356525search13"
+      ],
+      "pageCount": 86
     },
     {
       "id": "DE-BE-RLP-MA-2023",
