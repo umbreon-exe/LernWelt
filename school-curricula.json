@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-03",
   "title": "Schulartspezifische Lehrplan-Datensätze",
   "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile mit Doppeljahrgangsstufen bewahren das amtliche Jahrgangsband.",
-  "caution": "Aktuell existieren geprüfte Einzelprofile für Bayern Klasse 5 (Englisch: drei Schulformen; Mathematik: Realschule), Sachsen-Anhalt Grundschule Schuljahrgänge 3–4 Mathematik und Saarland Gymnasium G9 Klassenstufen 5–6 Mathematik. Das vollständige Länder-/Fächer-/Klassenraster ist nicht abgeschlossen.",
+  "caution": "Aktuell existieren geprüfte Lehrplanprofile aus Bayern, Berlin, Brandenburg, Saarland und Sachsen-Anhalt. Diese bilden nur die jeweils ausdrücklich genannten Schulformen, Fächer und Jahrgangsstufen ab; das Gesamtangebot aller Länder und Bildungsgänge ist noch nicht vollständig.",
   "profiles": [
     {
       "id": "BY-GYM-5-ENG",
@@ -3009,13 +3009,2089 @@
           ]
         }
       ]
+    },
+    {
+      "id": "BE-GS-5-MA",
+      "state": "Berlin",
+      "schoolType": "Grundschule",
+      "grade": 5,
+      "subject": "Mathematik",
+      "gradeLabel": "Klasse 5",
+      "title": "Berlin · Grundschule · Klasse 5 · Mathematik",
+      "officialUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
+      "sourceName": "Rahmenlehrplan Teil C Mathematik · amtliche Fassung 2023 (Berlin/Brandenburg)",
+      "status": "official_shared_primary_plan_reviewed_grade_level_with_lernwelt_units",
+      "sourceYear": "2023",
+      "niveaustufe": "Niveaustufen C–D",
+      "summary": "Berlin weist für die Grundschule in Jahrgangsstufe 5 die Niveaustufen C–D aus. Die Einheiten verbinden sichere Grundrechenstrategien mit ersten Bruch-, Geometrie- und Größeninhalten.",
+      "domains": [
+        {
+          "title": "1 · Zahlen und Operationen",
+          "topics": [
+            "Natürliche und gebrochene Zahlen darstellen, ordnen und vergleichen",
+            "Rechenoperationen verstehen und Zahlbeziehungen nutzen",
+            "Teilbarkeitsregeln und Zahlmuster anwenden",
+            "Mit Brüchen, Dezimalzahlen und je nach Niveau Prozentdarstellungen arbeiten"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Längen, Zeit, Geld, Masse und Hohlmaße vergleichen und umrechnen",
+            "Größen messen, schätzen und in Sachaufgaben nutzen",
+            "Flächeninhalte, Volumina und Winkelgrößen erfassen",
+            "Umfang und Größenangaben sachgerecht bestimmen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Geometrische Figuren und Körper erkennen und beschreiben",
+            "Lagebeziehungen, Winkel und Symmetrien untersuchen",
+            "Figuren zeichnen und Koordinaten verwenden",
+            "Körpermodelle, Ansichten und Netze untersuchen"
+          ]
+        },
+        {
+          "title": "4 · Gleichungen und Funktionen",
+          "topics": [
+            "Zahlenterme und einfache Gleichungen zu Sachverhalten bilden",
+            "Platzhalter bzw. Variablen verwenden und Lösungen prüfen",
+            "Arithmetische und geometrische Muster beschreiben",
+            "Direkt proportionale Zuordnungen in Alltagssituationen erkennen und darstellen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Daten erfassen, ordnen und in Tabellen oder Diagrammen darstellen",
+            "Häufigkeiten vergleichen und Aussagen aus Daten ableiten",
+            "Kombinatorische Möglichkeiten systematisch zählen",
+            "Zufallsereignisse untersuchen und beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BE-GS-5-MA-L1",
+          "title": "Zahlen sicher nutzen: Rechnen und Stellenwerte",
+          "duration": 20,
+          "goals": [
+            "Du liest und ordnest Zahlen bis in große Zahlenräume.",
+            "Du wählst passende Rechenstrategien.",
+            "Du prüfst Ergebnisse mit Überschlag und Umkehraufgaben."
+          ],
+          "explanation": [
+            "Im Zahlenraum bis 1 000 000 helfen Stellenwerttafel und Zerlegung. Du kannst Zahlen additiv zerlegen und sie am Zahlenstrahl ordnen.",
+            "Bei mehreren Rechenschritten achtest du auf Klammern und Punkt-vor-Strich. Rechengesetze helfen beim geschickten Umordnen. Am Ende prüfst du, ob das Ergebnis zur Sachaufgabe passt."
+          ],
+          "example": {
+            "title": "Beispiel: 3 480 + 2 650",
+            "steps": [
+              "3 480 + 2 000 = 5 480.",
+              "5 480 + 650 = 6 130.",
+              "Die Summe lautet 6 130."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die 6 in 364 218?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "Die 6 steht nicht an der Einerstelle."
+                },
+                {
+                  "text": "600",
+                  "correct": false,
+                  "feedback": "600 wäre der Wert an der Hunderterstelle."
+                },
+                {
+                  "text": "60 000",
+                  "correct": true,
+                  "feedback": "Richtig: Die 6 steht an der Zehntausenderstelle."
+                },
+                {
+                  "text": "600 000",
+                  "correct": false,
+                  "feedback": "600 000 gehört zur Hunderttausenderstelle."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 48 + 6 · 5?",
+              "options": [
+                {
+                  "text": "270",
+                  "correct": false,
+                  "feedback": "Multiplikation kommt vor Addition."
+                },
+                {
+                  "text": "78",
+                  "correct": true,
+                  "feedback": "Richtig: 6 · 5 = 30 und 48 + 30 = 78."
+                },
+                {
+                  "text": "54",
+                  "correct": false,
+                  "feedback": "54 addiert nicht das Produkt vollständig."
+                },
+                {
+                  "text": "240",
+                  "correct": false,
+                  "feedback": "240 ist das Produkt 48 · 5, nicht der Term."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist durch 10 teilbar?",
+              "options": [
+                {
+                  "text": "145",
+                  "correct": false,
+                  "feedback": "145 endet nicht auf 0."
+                },
+                {
+                  "text": "230",
+                  "correct": true,
+                  "feedback": "Richtig: Eine durch 10 teilbare Zahl endet auf 0."
+                },
+                {
+                  "text": "237",
+                  "correct": false,
+                  "feedback": "237 endet nicht auf 0."
+                },
+                {
+                  "text": "253",
+                  "correct": false,
+                  "feedback": "253 endet nicht auf 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-5-MA-L2",
+          "title": "Brüche entdecken: Anteile und Dezimalzahlen",
+          "duration": 22,
+          "goals": [
+            "Du stellst Brüche als Anteile eines Ganzen dar.",
+            "Du vergleichst einfache Brüche.",
+            "Du verbindest Bruch-, Bild- und Dezimaldarstellungen."
+          ],
+          "explanation": [
+            "Ein Bruch beschreibt einen Anteil. Der Nenner gibt an, in wie viele gleich große Teile ein Ganzes zerlegt wird. Der Zähler zählt, wie viele dieser Teile gemeint sind.",
+            "Du kannst Brüche an Streifenmodellen oder am Zahlenstrahl darstellen. Gleichwertige Brüche zeigen denselben Anteil, auch wenn Zähler und Nenner verschieden sind."
+          ],
+          "example": {
+            "title": "Beispiel: 3/4 als Dezimalzahl",
+            "steps": [
+              "1/4 = 0,25.",
+              "Drei Viertel sind 3 · 0,25.",
+              "3/4 = 0,75."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was bedeutet der Nenner im Bruch 2/5?",
+              "options": [
+                {
+                  "text": "Die Zahl der markierten Teile",
+                  "correct": false,
+                  "feedback": "Das beschreibt den Zähler."
+                },
+                {
+                  "text": "Die Anzahl gleich großer Teile des Ganzen",
+                  "correct": true,
+                  "feedback": "Richtig: Der Nenner zeigt die Anzahl der gleich großen Teile des Ganzen."
+                },
+                {
+                  "text": "Die Zahl der Ganzen",
+                  "correct": false,
+                  "feedback": "Der Nenner gibt nicht die Zahl der ganzen Objekte an."
+                },
+                {
+                  "text": "Die Größe jedes einzelnen Teils in Zentimetern",
+                  "correct": false,
+                  "feedback": "Die Größe eines Teils hängt vom Ganzen ab und ist nicht automatisch in Zentimetern angegeben."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Bruch ist gleich 1/2?",
+              "options": [
+                {
+                  "text": "1/3",
+                  "correct": false,
+                  "feedback": "1/3 ist kleiner als 1/2."
+                },
+                {
+                  "text": "2/4",
+                  "correct": true,
+                  "feedback": "Richtig: 2/4 und 1/2 beschreiben denselben Anteil."
+                },
+                {
+                  "text": "3/4",
+                  "correct": false,
+                  "feedback": "3/4 ist größer als 1/2."
+                },
+                {
+                  "text": "2/5",
+                  "correct": false,
+                  "feedback": "2/5 ist kleiner als 1/2."
+                }
+              ]
+            },
+            {
+              "question": "Welche Dezimalzahl entspricht 1/4?",
+              "options": [
+                {
+                  "text": "0,2",
+                  "correct": false,
+                  "feedback": "0,2 entspricht 1/5."
+                },
+                {
+                  "text": "0,25",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Viertel ist 0,25."
+                },
+                {
+                  "text": "0,4",
+                  "correct": false,
+                  "feedback": "0,4 entspricht 2/5."
+                },
+                {
+                  "text": "0,5",
+                  "correct": false,
+                  "feedback": "0,5 entspricht 1/2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-5-MA-L3",
+          "title": "Größen-Check: Messen und Umrechnen",
+          "duration": 18,
+          "goals": [
+            "Du unterscheidest wichtige Größen und ihre Einheiten.",
+            "Du rechnest mit Längen, Zeit, Masse und Hohlmaßen.",
+            "Du bestimmst Umfänge durch Messen und Addieren."
+          ],
+          "explanation": [
+            "Größen wie Länge, Zeit, Masse und Volumen werden mit passenden Einheiten angegeben. Vor dem Rechnen bringst du unterschiedliche Einheiten auf eine gemeinsame Einheit.",
+            "Ein Umfang ist die Länge des Randes einer Figur. Du kannst ihn durch Messen und Addieren der Seitenlängen bestimmen."
+          ],
+          "example": {
+            "title": "Beispiel: 2 m 35 cm in Zentimeter",
+            "steps": [
+              "2 m sind 200 cm.",
+              "200 cm + 35 cm = 235 cm.",
+              "Ergebnis: 235 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Zentimeter sind 3 m?",
+              "options": [
+                {
+                  "text": "30 cm",
+                  "correct": false,
+                  "feedback": "Ein Meter entspricht 100 Zentimetern."
+                },
+                {
+                  "text": "300 cm",
+                  "correct": true,
+                  "feedback": "Richtig: 3 · 100 cm = 300 cm."
+                },
+                {
+                  "text": "3 000 cm",
+                  "correct": false,
+                  "feedback": "3 000 cm wären 30 m."
+                },
+                {
+                  "text": "3 cm",
+                  "correct": false,
+                  "feedback": "3 cm sind viel kürzer als 3 m."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Minuten sind 1 Stunde und 20 Minuten?",
+              "options": [
+                {
+                  "text": "60",
+                  "correct": false,
+                  "feedback": "Eine Stunde hat 60 Minuten, dazu kommen 20."
+                },
+                {
+                  "text": "70",
+                  "correct": false,
+                  "feedback": "70 Minuten würden 10 Minuten zu wenig enthalten."
+                },
+                {
+                  "text": "80",
+                  "correct": true,
+                  "feedback": "Richtig: 60 + 20 = 80 Minuten."
+                },
+                {
+                  "text": "120",
+                  "correct": false,
+                  "feedback": "120 Minuten sind 2 Stunden."
+                }
+              ]
+            },
+            {
+              "question": "Ein Rechteck hat Seiten 5 cm und 3 cm. Wie groß ist sein Umfang?",
+              "options": [
+                {
+                  "text": "8 cm",
+                  "correct": false,
+                  "feedback": "8 cm ist nur die Summe zweier benachbarter Seiten."
+                },
+                {
+                  "text": "15 cm",
+                  "correct": false,
+                  "feedback": "15 cm ist nicht die Summe aller vier Seiten."
+                },
+                {
+                  "text": "16 cm",
+                  "correct": true,
+                  "feedback": "Richtig: 5 + 3 + 5 + 3 = 16 cm."
+                },
+                {
+                  "text": "30 cm",
+                  "correct": false,
+                  "feedback": "30 cm ist nicht der Umfang dieses Rechtecks."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-5-MA-L4",
+          "title": "Geometrie-Labor: Figuren und Körper",
+          "duration": 22,
+          "goals": [
+            "Du beschreibst Eigenschaften einfacher Figuren.",
+            "Du erkennst Symmetrien und Körper.",
+            "Du liest einfache Koordinaten und Baupläne."
+          ],
+          "explanation": [
+            "Figuren kannst du anhand von Seiten, Ecken und Winkeln unterscheiden. Ein Rechteck hat vier rechte Winkel; bei einem Quadrat sind zusätzlich alle Seiten gleich lang.",
+            "Körper sind räumliche Gebilde. Würfel und Quader haben Flächen, Kanten und Ecken. In Bauplänen und Ansichten erkennst du, wie Körper zusammengesetzt sind."
+          ],
+          "example": {
+            "title": "Beispiel: Ein Quadrat",
+            "steps": [
+              "Alle vier Seiten sind gleich lang.",
+              "Alle vier Innenwinkel sind rechte Winkel.",
+              "Ein Quadrat ist damit auch ein besonderes Rechteck."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele rechte Winkel hat ein Rechteck?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "Ein Rechteck hat nicht nur zwei rechte Winkel."
+                },
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "Ein Rechteck hat nicht nur drei rechte Winkel."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Richtig: Alle vier Innenwinkel sind rechte Winkel."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "Ein Rechteck hat vier, nicht fünf Ecken."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Ecken hat ein Würfel?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist die Anzahl der Flächen."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Würfel hat acht Ecken."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 ist nicht die Anzahl der Ecken eines Würfels."
+                },
+                {
+                  "text": "12",
+                  "correct": false,
+                  "feedback": "12 ist die Anzahl der Kanten."
+                }
+              ]
+            },
+            {
+              "question": "Welche Form ist achsensymmetrisch?",
+              "options": [
+                {
+                  "text": "Ein unregelmäßiger Zickzack ohne Spiegelachse",
+                  "correct": false,
+                  "feedback": "Ohne Spiegelachse ist die Form nicht achsensymmetrisch."
+                },
+                {
+                  "text": "Ein gleichschenkliges Dreieck",
+                  "correct": true,
+                  "feedback": "Richtig: Ein gleichschenkliges Dreieck besitzt eine Symmetrieachse durch die Spitze und die Mitte der Grundseite."
+                },
+                {
+                  "text": "Ein beliebiges schiefes Viereck",
+                  "correct": false,
+                  "feedback": "Ein beliebiges schiefes Viereck muss keine Symmetrieachse haben."
+                },
+                {
+                  "text": "Eine offene Linie ohne Spiegelachse",
+                  "correct": false,
+                  "feedback": "Eine offene Linie hat in dieser Beschreibung keine Spiegelachse."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-5-MA-L5",
+          "title": "Muster und Zuordnungen: Rechenregeln entdecken",
+          "duration": 19,
+          "goals": [
+            "Du erkennst Regeln in Zahlen- und Figurenmustern.",
+            "Du stellst Zuordnungen in Tabellen dar.",
+            "Du erkennst einfache proportionale Zusammenhänge."
+          ],
+          "explanation": [
+            "Ein Muster folgt einer Regel. Du untersuchst mehrere aufeinanderfolgende Glieder und beschreibst, was sich ändert.",
+            "Bei einer proportionalen Zuordnung wächst eine Größe im gleichen Verhältnis wie die andere. Wenn ein Heft immer gleich viel kostet, verdoppelt sich der Gesamtpreis bei doppelter Heftanzahl."
+          ],
+          "example": {
+            "title": "Beispiel: Hefte kaufen",
+            "steps": [
+              "Ein Heft kostet 3 €.",
+              "2 Hefte kosten 6 €, 3 Hefte kosten 9 €.",
+              "Die Anzahl und der Preis werden in einer Tabelle als Wertepaare dargestellt."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie geht die Folge 4, 8, 12, 16 weiter?",
+              "options": [
+                {
+                  "text": "18",
+                  "correct": false,
+                  "feedback": "Die Regel ist +4."
+                },
+                {
+                  "text": "20",
+                  "correct": true,
+                  "feedback": "Richtig: 16 + 4 = 20."
+                },
+                {
+                  "text": "22",
+                  "correct": false,
+                  "feedback": "22 passt nicht zur Regel +4."
+                },
+                {
+                  "text": "24",
+                  "correct": false,
+                  "feedback": "24 würde zwei Schritte weiter liegen."
+                }
+              ]
+            },
+            {
+              "question": "Ein Heft kostet 3 €. Was kosten 5 Hefte?",
+              "options": [
+                {
+                  "text": "8 €",
+                  "correct": false,
+                  "feedback": "8 € ist keine Summe von fünf gleichen Stückpreisen."
+                },
+                {
+                  "text": "12 €",
+                  "correct": false,
+                  "feedback": "12 € entsprechen vier Heften."
+                },
+                {
+                  "text": "15 €",
+                  "correct": true,
+                  "feedback": "Richtig: 5 · 3 € = 15 €."
+                },
+                {
+                  "text": "18 €",
+                  "correct": false,
+                  "feedback": "18 € entsprechen sechs Heften."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung hilft, eine Anzahl-Preis-Zuordnung übersichtlich zu zeigen?",
+              "options": [
+                {
+                  "text": "Eine Tabelle mit zwei Spalten",
+                  "correct": true,
+                  "feedback": "Richtig: Die Tabelle ordnet Anzahl und Preis direkt als Wertepaare."
+                },
+                {
+                  "text": "Ein unbeschriftetes Bild",
+                  "correct": false,
+                  "feedback": "Ein unbeschriftetes Bild zeigt keine genauen Werte."
+                },
+                {
+                  "text": "Eine einzelne Zahl ohne Einheit",
+                  "correct": false,
+                  "feedback": "Eine einzelne Zahl stellt keine Zuordnung dar."
+                },
+                {
+                  "text": "Eine zufällige Liste ohne Ordnung",
+                  "correct": false,
+                  "feedback": "Eine ungeordnete Liste ist schwer zu vergleichen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-5-MA-L6",
+          "title": "Daten und Zufall: Sammeln, Darstellen, Vergleichen",
+          "duration": 18,
+          "goals": [
+            "Du sammelst Daten und trägst sie in Tabellen ein.",
+            "Du liest Informationen aus Diagrammen ab.",
+            "Du beschreibst Ereignisse als sicher, möglich oder unmöglich."
+          ],
+          "explanation": [
+            "Daten kannst du durch Befragungen, Recherchen oder Experimente sammeln. Eine Tabelle oder ein Balkendiagramm macht die Ergebnisse übersichtlich.",
+            "Bei Zufallsexperimenten beschreibt sicher ein Ereignis, das eintreten muss. Möglich bedeutet, dass es eintreten kann; unmöglich, dass es nicht eintreten kann."
+          ],
+          "example": {
+            "title": "Beispiel: Lieblingsobst",
+            "steps": [
+              "Apfel: 7 Stimmen, Banane: 4, Birne: 3.",
+              "Apfel hat die größte Häufigkeit.",
+              "Insgesamt wurden 7 + 4 + 3 = 14 Stimmen abgegeben."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Information kannst du aus einem Balkendiagramm ablesen?",
+              "options": [
+                {
+                  "text": "Häufigkeiten der dargestellten Kategorien",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Balkendiagramm kann Häufigkeiten der Kategorien zeigen."
+                },
+                {
+                  "text": "Die Lieblingsfarbe des Erstellers",
+                  "correct": false,
+                  "feedback": "Die Farbe sagt nicht automatisch etwas über die Meinung des Erstellers aus."
+                },
+                {
+                  "text": "Die genaue Uhrzeit der Befragung ohne Beschriftung",
+                  "correct": false,
+                  "feedback": "Ohne eine solche Beschriftung ist diese Information nicht ablesbar."
+                },
+                {
+                  "text": "Die Meinung aller Menschen in Deutschland",
+                  "correct": false,
+                  "feedback": "Eine Befragung zeigt nicht automatisch die Meinung aller Menschen eines Landes."
+                }
+              ]
+            },
+            {
+              "question": "Ein normaler Würfel zeigt die Zahlen 1 bis 6. Ist eine 8 zu würfeln …",
+              "options": [
+                {
+                  "text": "sicher",
+                  "correct": false,
+                  "feedback": "Eine 8 gehört nicht zu den möglichen Würfelergebnissen."
+                },
+                {
+                  "text": "möglich",
+                  "correct": false,
+                  "feedback": "Eine 8 kann bei diesem Würfel nicht auftreten."
+                },
+                {
+                  "text": "unmöglich",
+                  "correct": true,
+                  "feedback": "Richtig: Der Würfel hat keine Seite mit der Zahl 8."
+                },
+                {
+                  "text": "wahrscheinlicher als eine 6",
+                  "correct": false,
+                  "feedback": "Eine 8 ist gar nicht möglich."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung ist geeignet, um die Häufigkeit von Antworten zu vergleichen?",
+              "options": [
+                {
+                  "text": "Balkendiagramm",
+                  "correct": true,
+                  "feedback": "Richtig: Balken machen Häufigkeiten gut vergleichbar."
+                },
+                {
+                  "text": "Geometrisches Körpernetz",
+                  "correct": false,
+                  "feedback": "Ein Körpernetz ist eine geometrische Darstellung."
+                },
+                {
+                  "text": "Zahlenstrahl ohne Datenwerte",
+                  "correct": false,
+                  "feedback": "Ein Zahlenstrahl ohne Datenwerte zeigt keine Antwort-Häufigkeiten."
+                },
+                {
+                  "text": "Kreis ohne Einteilung",
+                  "correct": false,
+                  "feedback": "Ein nicht eingeteilter Kreis lässt keine Werte vergleichen."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BE-GS-6-MA",
+      "state": "Berlin",
+      "schoolType": "Grundschule",
+      "grade": 6,
+      "subject": "Mathematik",
+      "gradeLabel": "Klasse 6",
+      "title": "Berlin · Grundschule · Klasse 6 · Mathematik",
+      "officialUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
+      "sourceName": "Rahmenlehrplan Teil C Mathematik · amtliche Fassung 2023 (Berlin/Brandenburg)",
+      "status": "official_shared_primary_plan_reviewed_grade_level_with_lernwelt_units",
+      "sourceYear": "2023",
+      "niveaustufe": "Niveaustufe D · teilweise E",
+      "summary": "Berlin weist in Jahrgangsstufe 6 die Niveaustufe D und in Teilen E aus. Die Lernmodule vertiefen Brüche/Dezimalzahlen, Teilbarkeit, Größen, Geometrie, Gleichungen und Datenauswertung; Prozent- und negative Zahlen sind als E-Vertiefung gekennzeichnet.",
+      "domains": [
+        {
+          "title": "1 · Zahlen und Operationen",
+          "topics": [
+            "Natürliche und gebrochene Zahlen darstellen, ordnen und vergleichen",
+            "Rechenoperationen verstehen und Zahlbeziehungen nutzen",
+            "Teilbarkeitsregeln und Zahlmuster anwenden",
+            "Mit Brüchen, Dezimalzahlen und je nach Niveau Prozentdarstellungen arbeiten"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Längen, Zeit, Geld, Masse und Hohlmaße vergleichen und umrechnen",
+            "Größen messen, schätzen und in Sachaufgaben nutzen",
+            "Flächeninhalte, Volumina und Winkelgrößen erfassen",
+            "Umfang und Größenangaben sachgerecht bestimmen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Geometrische Figuren und Körper erkennen und beschreiben",
+            "Lagebeziehungen, Winkel und Symmetrien untersuchen",
+            "Figuren zeichnen und Koordinaten verwenden",
+            "Körpermodelle, Ansichten und Netze untersuchen"
+          ]
+        },
+        {
+          "title": "4 · Gleichungen und Funktionen",
+          "topics": [
+            "Zahlenterme und einfache Gleichungen zu Sachverhalten bilden",
+            "Platzhalter bzw. Variablen verwenden und Lösungen prüfen",
+            "Arithmetische und geometrische Muster beschreiben",
+            "Direkt proportionale Zuordnungen in Alltagssituationen erkennen und darstellen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Daten erfassen, ordnen und in Tabellen oder Diagrammen darstellen",
+            "Häufigkeiten vergleichen und Aussagen aus Daten ableiten",
+            "Kombinatorische Möglichkeiten systematisch zählen",
+            "Zufallsereignisse untersuchen und beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BE-GS-6-MA-L1",
+          "title": "Bruch- und Dezimalzahlen ordnen",
+          "duration": 22,
+          "goals": [
+            "Du vergleichst Brüche und Dezimalzahlen.",
+            "Du kürzt und erweiterst Brüche.",
+            "Du rundest Dezimalzahlen und nutzt den Zahlenstrahl.",
+            "Vertiefung: Du erkennst Prozent- und negative Zahlendarstellungen als weiterführende Inhalte der Niveaustufe E."
+          ],
+          "explanation": [
+            "Gleichwertige Brüche können unterschiedlich aussehen, aber denselben Wert haben. Durch Kürzen und Erweitern veränderst du Zähler und Nenner mit demselben Faktor.",
+            "Dezimalzahlen vergleichst du stellenweise. Ergänze bei Bedarf Nullen, damit beide Zahlen gleich viele Nachkommastellen haben.",
+            "In Teilen der Jahrgangsstufe 6 kann bereits Niveaustufe E erreicht werden. Als Vertiefung werden Prozente als weitere Darstellung von Brüchen und negative Zahlen in passenden Alltagssituationen angeboten. Diese Zusatzaufgaben sind als Niveau-E-Vertiefung gekennzeichnet."
+          ],
+          "example": {
+            "title": "Beispiel: 0,7 und 0,65 vergleichen",
+            "steps": [
+              "Schreibe 0,7 als 0,70.",
+              "Vergleiche 70 Hundertstel mit 65 Hundertsteln.",
+              "0,70 ist größer als 0,65."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Bruch ist größer?",
+              "options": [
+                {
+                  "text": "3/4",
+                  "correct": true,
+                  "feedback": "Richtig: 3/4 = 0,75 und ist größer als 2/3 ≈ 0,67."
+                },
+                {
+                  "text": "2/3",
+                  "correct": false,
+                  "feedback": "2/3 ist kleiner als 3/4."
+                },
+                {
+                  "text": "Beide sind gleich",
+                  "correct": false,
+                  "feedback": "Die Brüche haben unterschiedliche Werte."
+                },
+                {
+                  "text": "Das ist ohne Dezimalzahlen nicht entscheidbar",
+                  "correct": false,
+                  "feedback": "Die Brüche lassen sich auch mit gemeinsamen Nennern vergleichen."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Bruch ist vollständig gekürzt?",
+              "options": [
+                {
+                  "text": "4/8",
+                  "correct": false,
+                  "feedback": "4/8 lässt sich durch 4 kürzen."
+                },
+                {
+                  "text": "3/9",
+                  "correct": false,
+                  "feedback": "3/9 lässt sich durch 3 kürzen."
+                },
+                {
+                  "text": "5/7",
+                  "correct": true,
+                  "feedback": "Richtig: 5 und 7 haben außer 1 keinen gemeinsamen Teiler."
+                },
+                {
+                  "text": "6/10",
+                  "correct": false,
+                  "feedback": "6/10 lässt sich durch 2 kürzen."
+                }
+              ]
+            },
+            {
+              "question": "Auf eine Nachkommastelle gerundet ist 3,76 …",
+              "options": [
+                {
+                  "text": "3,7",
+                  "correct": false,
+                  "feedback": "Die Hundertstelziffer 6 führt zum Aufrunden."
+                },
+                {
+                  "text": "3,8",
+                  "correct": true,
+                  "feedback": "Richtig: Die Hundertstelziffer ist 6, daher wird 3,7 auf 3,8 gerundet."
+                },
+                {
+                  "text": "3,76",
+                  "correct": false,
+                  "feedback": "3,76 hat zwei Nachkommastellen."
+                },
+                {
+                  "text": "4,0",
+                  "correct": false,
+                  "feedback": "4,0 wäre auf ganze Zahlen gerundet."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L2",
+          "title": "Teilbarkeit und Primzahlen",
+          "duration": 20,
+          "goals": [
+            "Du wendest Teilbarkeitsregeln an.",
+            "Du erkennst Primzahlen und gemeinsame Teiler.",
+            "Du nutzt Vielfache in Sachaufgaben."
+          ],
+          "explanation": [
+            "Eine Zahl ist durch 3 teilbar, wenn ihre Quersumme durch 3 teilbar ist. Für 4 prüfst du die letzten beiden Ziffern, für 5 die letzte Ziffer, für 9 wieder die Quersumme.",
+            "Primzahlen haben genau zwei positive Teiler. Gemeinsame Teiler und Vielfache helfen, Zahlenbeziehungen zu untersuchen."
+          ],
+          "example": {
+            "title": "Beispiel: 144 auf Teilbarkeit durch 4 prüfen",
+            "steps": [
+              "Betrachte die letzten zwei Ziffern: 44.",
+              "44 ist durch 4 teilbar.",
+              "Daher ist 144 durch 4 teilbar."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl ist durch 9 teilbar?",
+              "options": [
+                {
+                  "text": "124",
+                  "correct": false,
+                  "feedback": "Die Quersumme 7 ist nicht durch 9 teilbar."
+                },
+                {
+                  "text": "135",
+                  "correct": true,
+                  "feedback": "Richtig: Die Quersumme 1 + 3 + 5 = 9."
+                },
+                {
+                  "text": "142",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 7."
+                },
+                {
+                  "text": "155",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 11."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist eine Primzahl?",
+              "options": [
+                {
+                  "text": "21",
+                  "correct": false,
+                  "feedback": "21 hat die Teiler 3 und 7."
+                },
+                {
+                  "text": "27",
+                  "correct": false,
+                  "feedback": "27 ist durch 3 teilbar."
+                },
+                {
+                  "text": "31",
+                  "correct": true,
+                  "feedback": "Richtig: 31 hat nur die positiven Teiler 1 und 31."
+                },
+                {
+                  "text": "33",
+                  "correct": false,
+                  "feedback": "33 ist durch 3 und 11 teilbar."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist ein gemeinsamer Teiler von 18 und 24?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "18 ist nicht durch 5 teilbar."
+                },
+                {
+                  "text": "6",
+                  "correct": true,
+                  "feedback": "Richtig: 18 : 6 = 3 und 24 : 6 = 4."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "18 ist nicht durch 8 teilbar."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "24 ist nicht durch 9 teilbar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L3",
+          "title": "Größen: Flächen, Volumen und Winkel",
+          "duration": 22,
+          "goals": [
+            "Du rechnest mit Größen und Einheiten.",
+            "Du unterscheidest Fläche und Umfang.",
+            "Du misst und beschreibst Winkel."
+          ],
+          "explanation": [
+            "Flächeninhalt und Umfang sind verschiedene Größen: Der Umfang misst den Rand, die Fläche den bedeckten Bereich. Volumen beschreibt den Rauminhalt eines Körpers.",
+            "Flächen werden in Quadrateinheiten wie cm², Volumen in Kubikeinheiten wie cm³ angegeben. Winkel misst du in Grad."
+          ],
+          "example": {
+            "title": "Beispiel: Rechteck 6 cm × 4 cm",
+            "steps": [
+              "Umfang: 6 + 4 + 6 + 4 = 20 cm.",
+              "Flächeninhalt: 6 · 4 = 24 cm².",
+              "Die Einheiten zeigen, dass Umfang und Fläche verschieden sind."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Einheit passt zum Flächeninhalt?",
+              "options": [
+                {
+                  "text": "cm",
+                  "correct": false,
+                  "feedback": "cm ist eine Längeneinheit."
+                },
+                {
+                  "text": "cm²",
+                  "correct": true,
+                  "feedback": "Richtig: cm² beschreibt eine Fläche."
+                },
+                {
+                  "text": "cm³",
+                  "correct": false,
+                  "feedback": "cm³ beschreibt ein Volumen."
+                },
+                {
+                  "text": "kg",
+                  "correct": false,
+                  "feedback": "kg beschreibt eine Masse."
+                }
+              ]
+            },
+            {
+              "question": "Wie groß ist die Fläche eines Rechtecks mit 9 cm und 4 cm?",
+              "options": [
+                {
+                  "text": "13 cm²",
+                  "correct": false,
+                  "feedback": "13 ist die Summe der beiden Seitenlängen."
+                },
+                {
+                  "text": "26 cm²",
+                  "correct": false,
+                  "feedback": "26 cm ist der Umfang, nicht die Fläche."
+                },
+                {
+                  "text": "36 cm²",
+                  "correct": true,
+                  "feedback": "Richtig: 9 · 4 = 36 cm²."
+                },
+                {
+                  "text": "72 cm²",
+                  "correct": false,
+                  "feedback": "72 ist das Doppelte des Flächeninhalts."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Winkel ist stumpf?",
+              "options": [
+                {
+                  "text": "30°",
+                  "correct": false,
+                  "feedback": "30° ist spitz."
+                },
+                {
+                  "text": "90°",
+                  "correct": false,
+                  "feedback": "90° ist recht."
+                },
+                {
+                  "text": "135°",
+                  "correct": true,
+                  "feedback": "Richtig: 135° ist größer als 90° und kleiner als 180°."
+                },
+                {
+                  "text": "180°",
+                  "correct": false,
+                  "feedback": "180° ist gestreckt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L4",
+          "title": "Geometrische Zusammenhänge untersuchen",
+          "duration": 22,
+          "goals": [
+            "Du beschreibst Körper, Dreiecke und Winkel.",
+            "Du verwendest Koordinaten und Gitternetze.",
+            "Du erkennst Symmetrie und Körpernetze."
+          ],
+          "explanation": [
+            "Körper beschreibst du mit ihren Flächen, Kanten und Ecken. Prismen, Pyramiden, Kegel und Zylinder haben unterschiedliche Merkmale.",
+            "Bei Winkeln an geschnittenen Geraden entstehen Beziehungen wie Scheitelwinkel und Nebenwinkel. Koordinaten helfen, Punkte und Lagebeziehungen in einem Gitternetz genau anzugeben."
+          ],
+          "example": {
+            "title": "Beispiel: Scheitelwinkel",
+            "steps": [
+              "Zwei Geraden schneiden sich.",
+              "Die gegenüberliegenden Winkel heißen Scheitelwinkel.",
+              "Scheitelwinkel sind gleich groß."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Aussage über Scheitelwinkel stimmt?",
+              "options": [
+                {
+                  "text": "Sie sind immer verschieden groß.",
+                  "correct": false,
+                  "feedback": "Scheitelwinkel sind nicht verschieden groß."
+                },
+                {
+                  "text": "Sie sind gleich groß.",
+                  "correct": true,
+                  "feedback": "Richtig: Gegenüberliegende Winkel an zwei sich schneidenden Geraden sind gleich groß."
+                },
+                {
+                  "text": "Sie ergeben zusammen immer 90°.",
+                  "correct": false,
+                  "feedback": "Ein Scheitelwinkelpaar muss nicht 90° ergeben."
+                },
+                {
+                  "text": "Sie kommen nur in Dreiecken vor.",
+                  "correct": false,
+                  "feedback": "Scheitelwinkel entstehen beim Schnitt zweier Geraden."
+                }
+              ]
+            },
+            {
+              "question": "Welche Form hat ein Prisma?",
+              "options": [
+                {
+                  "text": "Nur eine kreisförmige Fläche und eine Spitze",
+                  "correct": false,
+                  "feedback": "Das ist keine Beschreibung eines Prismas."
+                },
+                {
+                  "text": "Zwei zueinander parallele, deckungsgleiche Grundflächen",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Prisma besitzt zwei parallele, kongruente Grundflächen und Seitenflächen."
+                },
+                {
+                  "text": "Nur eine gekrümmte Oberfläche",
+                  "correct": false,
+                  "feedback": "Das passt eher zu einer Kugel oder einem gekrümmten Körper."
+                },
+                {
+                  "text": "Vier gleich lange Kanten und keine Fläche",
+                  "correct": false,
+                  "feedback": "Ein Körper benötigt Flächen; die Beschreibung passt nicht zu einem Prisma."
+                }
+              ]
+            },
+            {
+              "question": "Welche Koordinate steht im Punkt (4|2) an erster Stelle?",
+              "options": [
+                {
+                  "text": "Die y-Koordinate 2",
+                  "correct": false,
+                  "feedback": "In einem Koordinatenpaar (x|y) steht y an zweiter Stelle."
+                },
+                {
+                  "text": "Die x-Koordinate 4",
+                  "correct": true,
+                  "feedback": "Richtig: Zuerst kommt die x-Koordinate 4."
+                },
+                {
+                  "text": "Der Abstand zum Ursprung",
+                  "correct": false,
+                  "feedback": "Der Abstand ist keine Koordinate."
+                },
+                {
+                  "text": "Der Winkel zum Ursprung",
+                  "correct": false,
+                  "feedback": "Der Punkt enthält keinen Winkel als erste Koordinate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L5",
+          "title": "Terme, Gleichungen und direkte Proportionalität",
+          "duration": 21,
+          "goals": [
+            "Du stellst Sachverhalte mit Termen dar.",
+            "Du löst einfache Gleichungen mit einem Platzhalter.",
+            "Du untersuchst proportionale Zuordnungen."
+          ],
+          "explanation": [
+            "Ein Term fasst eine Rechenvorschrift zusammen. Eine Variable oder ein Platzhalter kann eine unbekannte Zahl darstellen.",
+            "Bei einer einfachen Gleichung kannst du die Umkehroperation nutzen. Bei proportionalen Zuordnungen bleibt der Quotient der zugeordneten Werte gleich."
+          ],
+          "example": {
+            "title": "Beispiel: x + 7 = 19",
+            "steps": [
+              "Gesucht ist die Zahl, die zusammen mit 7 gleich 19 ergibt.",
+              "Ziehe 7 auf beiden Seiten ab: x = 19 − 7.",
+              "Die Lösung ist x = 12."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl erfüllt x + 8 = 21?",
+              "options": [
+                {
+                  "text": "11",
+                  "correct": false,
+                  "feedback": "11 + 8 = 19."
+                },
+                {
+                  "text": "12",
+                  "correct": false,
+                  "feedback": "12 + 8 = 20."
+                },
+                {
+                  "text": "13",
+                  "correct": true,
+                  "feedback": "Richtig: 13 + 8 = 21."
+                },
+                {
+                  "text": "14",
+                  "correct": false,
+                  "feedback": "14 + 8 = 22."
+                }
+              ]
+            },
+            {
+              "question": "Ein Ticket kostet 4 €. Wie viel kosten 6 gleiche Tickets?",
+              "options": [
+                {
+                  "text": "10 €",
+                  "correct": false,
+                  "feedback": "10 € ist keine sechsfache Summe von 4 €."
+                },
+                {
+                  "text": "20 €",
+                  "correct": false,
+                  "feedback": "20 € wären fünf Tickets."
+                },
+                {
+                  "text": "24 €",
+                  "correct": true,
+                  "feedback": "Richtig: 6 · 4 € = 24 €."
+                },
+                {
+                  "text": "28 €",
+                  "correct": false,
+                  "feedback": "28 € wären sieben Tickets."
+                }
+              ]
+            },
+            {
+              "question": "Welche Schreibweise kann die Anzahl n von Paketen mit jeweils 3 Flaschen beschreiben?",
+              "options": [
+                {
+                  "text": "n + 3",
+                  "correct": false,
+                  "feedback": "n + 3 addiert 3 statt die Anzahl zu vervielfachen."
+                },
+                {
+                  "text": "n − 3",
+                  "correct": false,
+                  "feedback": "n − 3 zieht etwas ab."
+                },
+                {
+                  "text": "3n",
+                  "correct": true,
+                  "feedback": "Richtig: 3n steht für 3 Flaschen je Paket mal n Pakete."
+                },
+                {
+                  "text": "3 : n",
+                  "correct": false,
+                  "feedback": "3 : n teilt 3 durch die Paketanzahl."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L6",
+          "title": "Daten auswerten und Ergebnisse beurteilen",
+          "duration": 19,
+          "goals": [
+            "Du stellst Messwerte in Tabellen und Diagrammen dar.",
+            "Du bestimmst Minimum, Maximum und Spannweite.",
+            "Du vergleichst Datensätze im Sachzusammenhang."
+          ],
+          "explanation": [
+            "Daten werden zunächst erfasst und dann übersichtlich dargestellt. Ein Diagramm muss zur Fragestellung passen; Skala und Beschriftung sind entscheidend.",
+            "Minimum ist der kleinste Wert, Maximum der größte. Die Spannweite ist die Differenz zwischen Maximum und Minimum."
+          ],
+          "example": {
+            "title": "Beispiel: Spannweite",
+            "steps": [
+              "Werte: 4, 6, 8, 9, 12.",
+              "Maximum ist 12, Minimum ist 4.",
+              "Spannweite: 12 − 4 = 8."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was ist die Spannweite der Werte 3, 5, 8, 10?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "3 ist das Minimum."
+                },
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "5 ist einer der mittleren Werte."
+                },
+                {
+                  "text": "7",
+                  "correct": true,
+                  "feedback": "Richtig: 10 − 3 = 7."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 ist das Maximum."
+                }
+              ]
+            },
+            {
+              "question": "Welche Angabe sollte ein Diagramm unbedingt enthalten?",
+              "options": [
+                {
+                  "text": "Eine passende Skala und Beschriftung",
+                  "correct": true,
+                  "feedback": "Richtig: Ohne Skala und Beschriftung sind Werte und Kategorien kaum interpretierbar."
+                },
+                {
+                  "text": "Nur eine Dekorationsfarbe",
+                  "correct": false,
+                  "feedback": "Eine Farbe ersetzt keine Achseninformation."
+                },
+                {
+                  "text": "Ein Bild ohne Titel",
+                  "correct": false,
+                  "feedback": "Ein unbeschriftetes Bild ist keine ausreichende Datendarstellung."
+                },
+                {
+                  "text": "Eine zufällige Reihenfolge ohne Kategorien",
+                  "correct": false,
+                  "feedback": "Die Kategorien müssen zur Fragestellung passen."
+                }
+              ]
+            },
+            {
+              "question": "Warum kann eine Achse, die erst bei 90 beginnt, täuschen?",
+              "options": [
+                {
+                  "text": "Sie kann kleine Unterschiede optisch stark vergrößern.",
+                  "correct": true,
+                  "feedback": "Richtig: Der verkürzte Achsenabschnitt kann Unterschiede größer erscheinen lassen."
+                },
+                {
+                  "text": "Sie löscht automatisch alle Daten.",
+                  "correct": false,
+                  "feedback": "Die Achse löscht die Daten nicht."
+                },
+                {
+                  "text": "Sie ändert den Mittelwert der Originaldaten.",
+                  "correct": false,
+                  "feedback": "Eine Darstellungsachse ändert die originalen Daten nicht."
+                },
+                {
+                  "text": "Sie macht alle Werte negativ.",
+                  "correct": false,
+                  "feedback": "Die Werte werden durch die Achse nicht negativ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BE-GS-6-MA-L7",
+          "title": "Vertiefung: Prozentangaben und negative Zahlen (Niveau E)",
+          "duration": 18,
+          "goals": [
+            "Du deutest einfache Prozentangaben als Anteile.",
+            "Du erkennst negative Zahlen in Alltagssituationen.",
+            "Du ordnest positive und negative Zahlen."
+          ],
+          "explanation": [
+            "Prozente sind eine andere Schreibweise für Anteile: 25 % bedeutet 25 von 100, also ein Viertel.",
+            "Negative Zahlen beschreiben Werte unterhalb eines festgelegten Nullpunkts, etwa Temperaturen unter 0 °C. Auf der Zahlengeraden liegen kleinere Zahlen weiter links."
+          ],
+          "example": {
+            "title": "Beispiel: 25 % als Bruch",
+            "steps": [
+              "25 % bedeutet 25/100.",
+              "Kürze Zähler und Nenner durch 25.",
+              "25 % = 1/4."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Bruch entspricht 25 %?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false,
+                  "feedback": "1/2 sind 50 %."
+                },
+                {
+                  "text": "1/3",
+                  "correct": false,
+                  "feedback": "1/3 sind etwa 33,3 %."
+                },
+                {
+                  "text": "1/4",
+                  "correct": true,
+                  "feedback": "Richtig: 25/100 lässt sich zu 1/4 kürzen."
+                },
+                {
+                  "text": "1/5",
+                  "correct": false,
+                  "feedback": "1/5 sind 20 %."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist kleiner?",
+              "options": [
+                {
+                  "text": "−3",
+                  "correct": true,
+                  "feedback": "Richtig: −3 liegt links von −1, 0 und 2."
+                },
+                {
+                  "text": "−1",
+                  "correct": false,
+                  "feedback": "−1 ist größer als −3."
+                },
+                {
+                  "text": "0",
+                  "correct": false,
+                  "feedback": "0 ist größer als jede negative Zahl."
+                },
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "2 ist positiv und größer als −3."
+                }
+              ]
+            },
+            {
+              "question": "Die Temperatur steigt von −2 °C um 5 °C. Welche Temperatur wird erreicht?",
+              "options": [
+                {
+                  "text": "−7 °C",
+                  "correct": false,
+                  "feedback": "Ein Anstieg geht auf der Zahlengeraden nach rechts."
+                },
+                {
+                  "text": "−3 °C",
+                  "correct": false,
+                  "feedback": "Von −2 aus fünf Schritte nach rechts enden nicht bei −3."
+                },
+                {
+                  "text": "3 °C",
+                  "correct": true,
+                  "feedback": "Richtig: −2 + 5 = 3."
+                },
+                {
+                  "text": "7 °C",
+                  "correct": false,
+                  "feedback": "7 °C würde einen Anstieg um 9 Grad bedeuten."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BB-GS-5-6-MA",
+      "state": "Brandenburg",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeLabel": "Jahrgangsstufen 5–6",
+      "title": "Brandenburg · Grundschule · Jahrgangsstufen 5–6 · Mathematik",
+      "officialUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
+      "sourceName": "Rahmenlehrplan Teil C Mathematik · amtliche Fassung 2023 (Berlin/Brandenburg)",
+      "status": "official_shared_primary_plan_reviewed_grade_level_with_lernwelt_units",
+      "sourceYear": "2023",
+      "niveaustufe": "Niveaustufe D · Jahrgänge 5–6",
+      "summary": "Brandenburg weist für die Grundschule bzw. Primarstufen in Jahrgangsstufen 5–6 die Niveaustufe D aus. LernWelt hält den amtlichen Doppeljahrgang 5/6 zusammen und bildet die fünf Leitideen in sechs Übungseinheiten ab.",
+      "domains": [
+        {
+          "title": "1 · Zahlen und Operationen",
+          "topics": [
+            "Natürliche und gebrochene Zahlen darstellen, ordnen und vergleichen",
+            "Rechenoperationen verstehen und Zahlbeziehungen nutzen",
+            "Teilbarkeitsregeln und Zahlmuster anwenden",
+            "Mit Brüchen, Dezimalzahlen und je nach Niveau Prozentdarstellungen arbeiten"
+          ]
+        },
+        {
+          "title": "2 · Größen und Messen",
+          "topics": [
+            "Längen, Zeit, Geld, Masse und Hohlmaße vergleichen und umrechnen",
+            "Größen messen, schätzen und in Sachaufgaben nutzen",
+            "Flächeninhalte, Volumina und Winkelgrößen erfassen",
+            "Umfang und Größenangaben sachgerecht bestimmen"
+          ]
+        },
+        {
+          "title": "3 · Raum und Form",
+          "topics": [
+            "Geometrische Figuren und Körper erkennen und beschreiben",
+            "Lagebeziehungen, Winkel und Symmetrien untersuchen",
+            "Figuren zeichnen und Koordinaten verwenden",
+            "Körpermodelle, Ansichten und Netze untersuchen"
+          ]
+        },
+        {
+          "title": "4 · Gleichungen und Funktionen",
+          "topics": [
+            "Zahlenterme und einfache Gleichungen zu Sachverhalten bilden",
+            "Platzhalter bzw. Variablen verwenden und Lösungen prüfen",
+            "Arithmetische und geometrische Muster beschreiben",
+            "Direkt proportionale Zuordnungen in Alltagssituationen erkennen und darstellen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Daten erfassen, ordnen und in Tabellen oder Diagrammen darstellen",
+            "Häufigkeiten vergleichen und Aussagen aus Daten ableiten",
+            "Kombinatorische Möglichkeiten systematisch zählen",
+            "Zufallsereignisse untersuchen und beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BB-GS-5-6-MA-L1",
+          "title": "Zahlen und Brüche darstellen",
+          "duration": 22,
+          "goals": [
+            "Du stellst natürliche und gebrochene Zahlen dar.",
+            "Du vergleichst Brüche und Dezimalzahlen.",
+            "Du kürzt und erweiterst Brüche."
+          ],
+          "explanation": [
+            "Niveaustufe D arbeitet mit gemeinen Brüchen und Dezimalzahlen. Du kannst Anteile als Brüche darstellen und zwischen Bild, Wort und Symbol wechseln.",
+            "Brüche kannst du erweitern oder kürzen, ohne ihren Wert zu verändern. Dezimalzahlen ordnest du stellenweise oder am Zahlenstrahl."
+          ],
+          "example": {
+            "title": "Beispiel: 3/4 als Dezimalzahl",
+            "steps": [
+              "1/4 = 0,25.",
+              "3/4 = 3 · 0,25.",
+              "3/4 = 0,75."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Bruch entspricht 0,5?",
+              "options": [
+                {
+                  "text": "1/4",
+                  "correct": false,
+                  "feedback": "1/4 = 0,25."
+                },
+                {
+                  "text": "1/2",
+                  "correct": true,
+                  "feedback": "Richtig: 1/2 entspricht 0,5."
+                },
+                {
+                  "text": "3/4",
+                  "correct": false,
+                  "feedback": "3/4 = 0,75."
+                },
+                {
+                  "text": "1/5",
+                  "correct": false,
+                  "feedback": "1/5 = 0,2."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Bruch ist gleich 2/3?",
+              "options": [
+                {
+                  "text": "3/6",
+                  "correct": false,
+                  "feedback": "3/6 entspricht 1/2."
+                },
+                {
+                  "text": "4/6",
+                  "correct": true,
+                  "feedback": "Richtig: 4/6 lässt sich durch 2 kürzen und wird zu 2/3."
+                },
+                {
+                  "text": "3/5",
+                  "correct": false,
+                  "feedback": "3/5 ist ein anderer Anteil."
+                },
+                {
+                  "text": "2/5",
+                  "correct": false,
+                  "feedback": "2/5 ist ein anderer Anteil."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist größer?",
+              "options": [
+                {
+                  "text": "0,7",
+                  "correct": true,
+                  "feedback": "Richtig: 0,70 ist größer als 0,65."
+                },
+                {
+                  "text": "0,65",
+                  "correct": false,
+                  "feedback": "0,65 ist kleiner als 0,70."
+                },
+                {
+                  "text": "Beide sind gleich",
+                  "correct": false,
+                  "feedback": "Die Zahlen haben unterschiedliche Werte."
+                },
+                {
+                  "text": "Das ist ohne Bruchrechnung nicht vergleichbar",
+                  "correct": false,
+                  "feedback": "Dezimalzahlen lassen sich stellenweise vergleichen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-GS-5-6-MA-L2",
+          "title": "Rechnen und Teilbarkeit",
+          "duration": 22,
+          "goals": [
+            "Du rechnest mit natürlichen Zahlen.",
+            "Du wendest Teilbarkeitsregeln an.",
+            "Du erkennst Primzahlen und gemeinsame Teiler."
+          ],
+          "explanation": [
+            "Rechengesetze helfen dir beim vorteilhaften Rechnen. Bei mehreren Rechenschritten beachtest du Punkt-vor-Strich und Klammern.",
+            "Teilbarkeitsregeln helfen beim Prüfen. In Niveaustufe D kommen unter anderem die Teiler 3, 4, 6, 9, 25 und 50 zu bekannten Regeln hinzu. Primzahlen haben genau zwei positive Teiler."
+          ],
+          "example": {
+            "title": "Beispiel: Teilbarkeit durch 4",
+            "steps": [
+              "Betrachte die letzten beiden Ziffern von 1 316: 16.",
+              "16 ist durch 4 teilbar.",
+              "Darum ist 1 316 durch 4 teilbar."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl ist durch 6 teilbar?",
+              "options": [
+                {
+                  "text": "21",
+                  "correct": false,
+                  "feedback": "21 ist nicht gerade und deshalb nicht durch 6 teilbar."
+                },
+                {
+                  "text": "24",
+                  "correct": true,
+                  "feedback": "Richtig: 24 ist gerade und durch 3 teilbar."
+                },
+                {
+                  "text": "25",
+                  "correct": false,
+                  "feedback": "25 ist nicht gerade."
+                },
+                {
+                  "text": "35",
+                  "correct": false,
+                  "feedback": "35 ist nicht gerade."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist eine Primzahl?",
+              "options": [
+                {
+                  "text": "27",
+                  "correct": false,
+                  "feedback": "27 ist durch 3 teilbar."
+                },
+                {
+                  "text": "29",
+                  "correct": true,
+                  "feedback": "Richtig: 29 hat nur 1 und 29 als positive Teiler."
+                },
+                {
+                  "text": "33",
+                  "correct": false,
+                  "feedback": "33 ist durch 3 und 11 teilbar."
+                },
+                {
+                  "text": "39",
+                  "correct": false,
+                  "feedback": "39 ist durch 3 und 13 teilbar."
+                }
+              ]
+            },
+            {
+              "question": "Welcher gemeinsame Teiler ist der größte für 18 und 24?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "3 ist ein gemeinsamer Teiler, aber nicht der größte."
+                },
+                {
+                  "text": "6",
+                  "correct": true,
+                  "feedback": "Richtig: 6 ist der größte gemeinsame Teiler."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "9 teilt 24 nicht ohne Rest."
+                },
+                {
+                  "text": "12",
+                  "correct": false,
+                  "feedback": "12 teilt 18 nicht ohne Rest."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-GS-5-6-MA-L3",
+          "title": "Größen und Messen",
+          "duration": 19,
+          "goals": [
+            "Du rechnest mit Größen und unterschiedlichen Einheiten.",
+            "Du bestimmst Flächen- und Volumeneinheiten.",
+            "Du schätzt und prüfst Messergebnisse."
+          ],
+          "explanation": [
+            "Die Niveaustufe D umfasst neben Länge, Zeit, Geld, Masse und Hohlmaßen auch Flächeninhalt, Volumen und Winkelgrößen. Verschiedene Einheiten kannst du umwandeln und ordnen.",
+            "Beim Umrechnen solltest du wissen, ob die neue Einheit kleiner oder größer wird. Prüfe, ob das Ergebnis in der Situation sinnvoll ist."
+          ],
+          "example": {
+            "title": "Beispiel: 2,5 m in Zentimeter",
+            "steps": [
+              "1 m = 100 cm.",
+              "2,5 · 100 = 250.",
+              "2,5 m = 250 cm."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Zentimeter sind 2,5 m?",
+              "options": [
+                {
+                  "text": "25 cm",
+                  "correct": false,
+                  "feedback": "25 cm sind 0,25 m."
+                },
+                {
+                  "text": "250 cm",
+                  "correct": true,
+                  "feedback": "Richtig: 2,5 · 100 = 250 cm."
+                },
+                {
+                  "text": "2 500 cm",
+                  "correct": false,
+                  "feedback": "2 500 cm sind 25 m."
+                },
+                {
+                  "text": "2,05 cm",
+                  "correct": false,
+                  "feedback": "2,05 cm sind nicht 2,5 m."
+                }
+              ]
+            },
+            {
+              "question": "Welche Einheit passt zum Volumen?",
+              "options": [
+                {
+                  "text": "cm",
+                  "correct": false,
+                  "feedback": "cm misst eine Länge."
+                },
+                {
+                  "text": "cm²",
+                  "correct": false,
+                  "feedback": "cm² misst eine Fläche."
+                },
+                {
+                  "text": "cm³",
+                  "correct": true,
+                  "feedback": "Richtig: cm³ ist eine Volumeneinheit."
+                },
+                {
+                  "text": "kg",
+                  "correct": false,
+                  "feedback": "kg misst Masse."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 90 Minuten in Stunden und Minuten?",
+              "options": [
+                {
+                  "text": "1 h 20 min",
+                  "correct": false,
+                  "feedback": "1 h 20 min sind 80 Minuten."
+                },
+                {
+                  "text": "1 h 30 min",
+                  "correct": true,
+                  "feedback": "Richtig: 90 Minuten sind 60 + 30 Minuten."
+                },
+                {
+                  "text": "1 h 40 min",
+                  "correct": false,
+                  "feedback": "1 h 40 min sind 100 Minuten."
+                },
+                {
+                  "text": "2 h 30 min",
+                  "correct": false,
+                  "feedback": "2 h 30 min sind 150 Minuten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-GS-5-6-MA-L4",
+          "title": "Raum und Form: Körper, Dreiecke und Winkel",
+          "duration": 22,
+          "goals": [
+            "Du beschreibst geometrische Körper und ihre Merkmale.",
+            "Du erkennst Winkel- und Dreieckseigenschaften.",
+            "Du nutzt Gitternetze, Koordinaten und Netze."
+          ],
+          "explanation": [
+            "Du beschreibst Körper wie Zylinder, Prisma, Kegel und Pyramide anhand wesentlicher Merkmale. Bei Dreiecken untersuchst du Seiten und Winkel.",
+            "Gitternetze und Koordinaten helfen dir, Lagebeziehungen zu beschreiben. Körpernetze zeigen, welche Flächen zu einem Körper gehören."
+          ],
+          "example": {
+            "title": "Beispiel: Koordinaten lesen",
+            "steps": [
+              "Zuerst liest du die waagerechte x-Koordinate.",
+              "Danach liest du die senkrechte y-Koordinate.",
+              "P(3|2) bedeutet 3 nach rechts und 2 nach oben."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Körper hat zwei parallele, deckungsgleiche Grundflächen?",
+              "options": [
+                {
+                  "text": "Prisma",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Prisma hat zwei parallele, deckungsgleiche Grundflächen."
+                },
+                {
+                  "text": "Kegel",
+                  "correct": false,
+                  "feedback": "Ein Kegel besitzt eine Grundfläche und eine Spitze."
+                },
+                {
+                  "text": "Kugel",
+                  "correct": false,
+                  "feedback": "Eine Kugel hat keine ebenen Grundflächen."
+                },
+                {
+                  "text": "Pyramide",
+                  "correct": false,
+                  "feedback": "Eine Pyramide hat eine Grundfläche und Seitenflächen, die in einer Spitze zusammentreffen."
+                }
+              ]
+            },
+            {
+              "question": "Wie groß ist ein rechter Winkel?",
+              "options": [
+                {
+                  "text": "45°",
+                  "correct": false,
+                  "feedback": "45° ist spitz."
+                },
+                {
+                  "text": "90°",
+                  "correct": true,
+                  "feedback": "Richtig: 90° ist ein rechter Winkel."
+                },
+                {
+                  "text": "135°",
+                  "correct": false,
+                  "feedback": "135° ist stumpf."
+                },
+                {
+                  "text": "180°",
+                  "correct": false,
+                  "feedback": "180° ist gestreckt."
+                }
+              ]
+            },
+            {
+              "question": "Welche Koordinate kommt bei (3|2) zuerst?",
+              "options": [
+                {
+                  "text": "y = 2",
+                  "correct": false,
+                  "feedback": "y steht an zweiter Stelle."
+                },
+                {
+                  "text": "x = 3",
+                  "correct": true,
+                  "feedback": "Richtig: Im Paar (x|y) steht x zuerst."
+                },
+                {
+                  "text": "der Abstand zum Ursprung",
+                  "correct": false,
+                  "feedback": "Der Abstand ist keine Koordinate."
+                },
+                {
+                  "text": "der Winkel",
+                  "correct": false,
+                  "feedback": "Der Winkel ist keine Koordinate des Punkts."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-GS-5-6-MA-L5",
+          "title": "Terme, Gleichungen und Muster",
+          "duration": 21,
+          "goals": [
+            "Du beschreibst Muster mit Regeln.",
+            "Du nutzt Variablen als Platzhalter.",
+            "Du löst einfache Gleichungen und Zuordnungen."
+          ],
+          "explanation": [
+            "Ein Term kann eine Rechenvorschrift beschreiben. Eine Variable steht als Platzhalter für eine Zahl. Einfache Gleichungen löst du beispielsweise durch die passende Umkehroperation.",
+            "Direkte Proportionalität liegt vor, wenn eine Größe mit demselben Faktor wächst wie die andere. Tabellen machen Wertepaare sichtbar."
+          ],
+          "example": {
+            "title": "Beispiel: x · 4 = 28",
+            "steps": [
+              "Teile beide Seiten durch 4.",
+              "x = 28 : 4.",
+              "x = 7."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zahl erfüllt x + 9 = 16?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false,
+                  "feedback": "5 + 9 = 14."
+                },
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 + 9 = 15."
+                },
+                {
+                  "text": "7",
+                  "correct": true,
+                  "feedback": "Richtig: 7 + 9 = 16."
+                },
+                {
+                  "text": "8",
+                  "correct": false,
+                  "feedback": "8 + 9 = 17."
+                }
+              ]
+            },
+            {
+              "question": "Ein Getränk kostet 2 €. Was kosten 8 gleiche Getränke?",
+              "options": [
+                {
+                  "text": "10 €",
+                  "correct": false,
+                  "feedback": "10 € sind nicht das Achtfache von 2 €."
+                },
+                {
+                  "text": "14 €",
+                  "correct": false,
+                  "feedback": "14 € wären sieben Getränke."
+                },
+                {
+                  "text": "16 €",
+                  "correct": true,
+                  "feedback": "Richtig: 8 · 2 € = 16 €."
+                },
+                {
+                  "text": "18 €",
+                  "correct": false,
+                  "feedback": "18 € wären neun Getränke."
+                }
+              ]
+            },
+            {
+              "question": "Welche Folge wächst jeweils um 6?",
+              "options": [
+                {
+                  "text": "3, 9, 15, 21",
+                  "correct": true,
+                  "feedback": "Richtig: Jede Zahl ist um 6 größer als die vorherige."
+                },
+                {
+                  "text": "3, 8, 15, 24",
+                  "correct": false,
+                  "feedback": "Die Abstände sind 5, 7 und 9."
+                },
+                {
+                  "text": "2, 4, 8, 16",
+                  "correct": false,
+                  "feedback": "Die Folge verdoppelt sich."
+                },
+                {
+                  "text": "10, 15, 21, 28",
+                  "correct": false,
+                  "feedback": "Die Abstände sind nicht konstant."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-GS-5-6-MA-L6",
+          "title": "Daten und Zufall",
+          "duration": 18,
+          "goals": [
+            "Du erfasst Messwerte und stellst sie in Tabellen oder Diagrammen dar.",
+            "Du berechnest Minimum, Maximum und Spannweite.",
+            "Du untersuchst einfache Zufallssituationen."
+          ],
+          "explanation": [
+            "Messwerte kannst du in Tabellen und Diagrammen präsentieren. Zur Auswertung vergleichst du Kennwerte wie Minimum, Maximum und Spannweite.",
+            "Kombinatorische Aufgaben löst du durch systematisches Zählen. Bei Zufallsexperimenten beschreibst du mögliche Ergebnisse und unterscheidest sichere, mögliche und unmögliche Ereignisse."
+          ],
+          "example": {
+            "title": "Beispiel: Spannweite",
+            "steps": [
+              "Werte: 5, 7, 8, 11.",
+              "Minimum ist 5, Maximum ist 11.",
+              "Spannweite: 11 − 5 = 6."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Angabe ist das Minimum der Werte 4, 7, 2, 9?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": true,
+                  "feedback": "Richtig: 2 ist der kleinste Wert."
+                },
+                {
+                  "text": "4",
+                  "correct": false,
+                  "feedback": "4 ist größer als 2."
+                },
+                {
+                  "text": "7",
+                  "correct": false,
+                  "feedback": "7 ist größer als 2."
+                },
+                {
+                  "text": "9",
+                  "correct": false,
+                  "feedback": "9 ist der größte Wert."
+                }
+              ]
+            },
+            {
+              "question": "Ein normaler Würfel hat die Seiten 1 bis 6. Welche Aussage passt zu einer 6?",
+              "options": [
+                {
+                  "text": "Unmöglich",
+                  "correct": false,
+                  "feedback": "Eine 6 ist auf dem Würfel vorhanden."
+                },
+                {
+                  "text": "Sicher",
+                  "correct": false,
+                  "feedback": "Eine 6 tritt nicht bei jedem Wurf auf."
+                },
+                {
+                  "text": "Möglich",
+                  "correct": true,
+                  "feedback": "Richtig: Eine 6 kann auftreten, ist aber nicht sicher."
+                },
+                {
+                  "text": "Es gibt keine Zahl 6 auf dem Würfel",
+                  "correct": false,
+                  "feedback": "Die Zahl 6 ist eine Würfelseite."
+                }
+              ]
+            },
+            {
+              "question": "Was ist die Spannweite der Daten 2, 4, 8, 10?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "2 ist die kleinste Zahl."
+                },
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "6 ist nicht die Differenz aus größtem und kleinstem Wert."
+                },
+                {
+                  "text": "8",
+                  "correct": true,
+                  "feedback": "Richtig: 10 − 2 = 8."
+                },
+                {
+                  "text": "10",
+                  "correct": false,
+                  "feedback": "10 ist das Maximum, nicht die Spannweite."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gradeFrom": 5,
+      "gradeTo": 6
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 6,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik",
-    "profilesWithInteractiveLernWeltLessons": 3,
-    "totalInteractiveLessons": 24,
+    "officialSchoolSpecificProfiles": 9,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik",
+    "profilesWithInteractiveLernWeltLessons": 6,
+    "totalInteractiveLessons": 43,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
     "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
   }
