@@ -23,14 +23,25 @@
     "documentsWithTopicOutline": 9,
     "documentsWithFullLessonModuleMapping": 0,
     "profilesWithInteractiveLernWeltLessons": 1,
-    "note": "Dokumentenfund und Themenoutline sind nicht gleichbedeutend mit einer vollständigen amtlichen Zuordnung aller Lektionen. Nur die in school-curricula.json beschriebenen Profile schalten passgenaue Lernmodule frei."
+    "note": "Dokumentenfund und Themenoutline sind nicht gleichbedeutend mit einer vollständigen amtlichen Zuordnung aller Lektionen. Nur die in school-curricula.json beschriebenen Profile schalten passgenaue Lernmodule frei.",
+    "statesWithPortalInInventory": 16,
+    "statesWithoutIndividualDocumentEntry": 5,
+    "statesPendingIndividualDocumentResearch": [
+      "Berlin",
+      "Brandenburg",
+      "Rheinland-Pfalz",
+      "Sachsen-Anhalt",
+      "Thüringen"
+    ]
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
     "Jahrgangsübergreifende Vorgaben und Doppeljahrgangsstufen nicht künstlich auf einzelne Klassen aufteilen.",
     "Schulform, Bildungsgang, Kursniveau und Anforderungsniveau sind getrennte Zuordnungsschlüssel.",
     "Eine PDF-Fundstelle allein bedeutet nicht, dass die Inhalte vollständig extrahiert sind.",
-    "Nur Lernmodule, deren Thema und Niveau mit dem Originaldokument abgeglichen wurden, dürfen als curricular verifiziert angezeigt werden."
+    "Nur Lernmodule, deren Thema und Niveau mit dem Originaldokument abgeglichen wurden, dürfen als curricular verifiziert angezeigt werden.",
+    "Die offiziellen Portale aller 16 Länder sind im separaten Quelleninventar erfasst. Ein Land wird in coverageSummary.statesCovered erst aufgeführt, wenn mindestens ein konkretes Fachplan-/Dokumentobjekt in dieser Datei registriert ist.",
+    "Dokumente, deren Inhalte noch nicht extrahiert wurden, dürfen keine konkreten Themen- oder Lektionenlisten vortäuschen."
   ],
   "documents": [
     {
@@ -724,6 +735,38 @@
         "turn654178view1",
         "turn768438search2"
       ]
+    }
+  ],
+  "pendingStateResearch": [
+    {
+      "state": "Berlin",
+      "officialPortalUrl": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/",
+      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
+      "nextStep": "Rahmenlehrplan 1–10 und gesonderte Oberstufenpläne; konkrete Fach- und Schulformdokumente noch einzeln zu importieren."
+    },
+    {
+      "state": "Brandenburg",
+      "officialPortalUrl": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/",
+      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
+      "nextStep": "Gemeinsamer Rahmenlehrplan 1–10, dazu landesspezifische Umsetzung und Oberstufencurricula; konkrete Fachseiten noch einzeln zu importieren."
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "officialPortalUrl": "https://bildung.rlp.de/lehrplaene",
+      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
+      "nextStep": "Lehrplandatenbank; Fach-, Schulform- und Gültigkeitsfilter noch systematisch auszuwerten."
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "officialPortalUrl": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien",
+      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
+      "nextStep": "Nur aktuell gültige Fassungen übernehmen; Entwürfe und Erprobungsfassungen getrennt halten."
+    },
+    {
+      "state": "Thüringen",
+      "officialPortalUrl": "https://www.schulportal-thueringen.de/lehrplaene",
+      "status": "official_portal_in_16_state_inventory_individual_documents_pending",
+      "nextStep": "Landesportal vorhanden; konkrete aktuelle Fach- und Schulformdokumente noch einzeln zu erfassen."
     }
   ]
 }
