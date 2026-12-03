@@ -106,7 +106,7 @@ Render-Konfiguration für eine Static Site:
 
 ## Geprüfte Original-Lehrplandokumente
 
-Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Dokumentenbestand mit Original-PDFs/HTML-Seiten, Gültigkeitsständen, Schulformen, Jahrgangsbändern und extrahierten Inhaltsbereichen. Der aktuelle Stand umfasst 11 Dokumenteinträge aus Bremen, Sachsen und Hamburg. Die Einträge sind absichtlich unterschiedlich detailliert: Inhalte werden nur dann als extrahiert markiert, wenn die Originalquelle tatsächlich geprüft wurde. Die Sammlung ist noch nicht vollständig für alle 16 Länder.
+Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Dokumentenbestand mit Original-PDFs/HTML-Seiten, Gültigkeitsständen, Schulformen, Jahrgangsbändern und extrahierten Inhaltsbereichen. Der aktuelle Stand umfasst 27 Dokument- und Begleitmaterialeinträge aus 16 Bundesländern, darunter auch ein offiziell gekennzeichnetes Begleitmaterial für Thüringen. Die Einträge sind absichtlich unterschiedlich detailliert: Inhalte werden nur dann als extrahiert markiert, wenn die Originalquelle tatsächlich geprüft wurde. Die Sammlung ist noch nicht vollständig für alle 16 Länder.
 
 
 ## Schulartspezifische Lernmodule – Stand 03.12.2026
@@ -114,10 +114,19 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - Das exakte Profil **Bayern · Realschule · Klasse 5 · Mathematik** ist ergänzt. Es folgt den sechs offiziellen Lernbereichen des LehrplanPLUS-Fachlehrplans und enthält sieben interaktive Lernmodule mit Lernzielen, Erklärungen, Schritt-für-Schritt-Beispielen und je drei Aufgaben mit direktem Feedback.
 - Die Aufgabenfortschritte werden lokal gespeichert. Das Profil erscheint nur bei exakt passender Auswahl von Bayern, Realschule, Klasse 5 und Mathematik.
 - Das Quellenregister wurde um konkrete Fachlehrplan-Fundstellen aus Baden-Württemberg, Bayern, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Saarland und Schleswig-Holstein erweitert. Die bisherigen Einträge aus Bremen, Hamburg und Sachsen bleiben erhalten.
-- **Abdeckung:** Das Dokumentenregister enthält jetzt 25 geprüfte Originaldokument-/Fachplan-Einträge aus 14 Bundesländern. Die offiziellen Portale aller 16 Länder sind registriert; für Sachsen-Anhalt und Thüringen fehlen noch Primär-Fachplan-Datensätze. Berlin, Brandenburg und Rheinland-Pfalz sind nun mit konkreten Mathematik-Fachplanquellen erfasst. Bei mehreren Einträgen wurde bislang nur die offizielle Dokumentseite und ihre Gültigkeits-/Stufeninformation geprüft; sie sind noch keine vollständig extrahierten Lernmodule.
+- **Abdeckung:** Das Dokumentenregister enthält jetzt 27 Dokument- und Begleitmaterialeinträge aus 16 Bundesländern. Die offiziellen Portale aller 16 Länder sind registriert; für Thüringen ist eine amtliche Handreichung zum Lehrplan registriert, der Primärplan muss noch separat importiert werden. Sachsen-Anhalt hat nun den gültigen Grundschul-Fachlehrplan Mathematik (Stand 01.08.2026); weitere Schulformen bleiben offen. Bei mehreren Einträgen wurde bislang nur die offizielle Dokumentseite und ihre Gültigkeits-/Stufeninformation geprüft; sie sind noch keine vollständig extrahierten Lernmodule.
 - Die vollständige Zuordnung aller Klassen, Schulformen und Fächer aller 16 Länder ist weiterhin nicht abgeschlossen. Ungeprüfte Inhalte werden nicht als amtlich passgenau ausgegeben. Die restlichen Länder und Profile werden erst nach Prüfung ihrer eigenen Originalpläne ergänzt.
 - Die strukturierten Profile liegen in `school-curricula.json`; `school-curricula.js` stellt sie der statischen Website bereit.
 
 
 - Ergänzt: Fachteil C Mathematik (2023) für Berlin und Brandenburg mit getrennten Einführungsdaten je Land sowie Teilrahmenplan Mathematik (Grundschule 1–4) für Rheinland-Pfalz.
-- Sachsen-Anhalt und Thüringen werden als offene Primärdokument-Recherchepunkte geführt; in Sachsen-Anhalt wird eine Erprobungsfassung nicht als geltender Plan verwendet, und die Thüringer Präsentation wird nicht als verbindlicher Fachplan ausgegeben.
+- Sachsen-Anhalt: gültiger Grundschul-Fachlehrplan Mathematik ab 01.08.2026 ist erfasst; andere Schulformen bleiben offen. Thüringen: amtliche Handreichung 5/6 ist als Begleitmaterial registriert, nicht als Primär-Fachplan.
+
+
+### Weitere Primärpläne und Lernmodule (Recherche-Stand 03.12.2026)
+
+- **Sachsen-Anhalt · Grundschule · Mathematik · Schuljahrgänge 3/4:** Der gültige Fachlehrplan mit Stand 01.08.2026 ist als offizielles PDF hinterlegt. Die amtliche Struktur mit fünf Inhaltsbereichen und dem Doppeljahrgang 3/4 bleibt erhalten. Dazu gibt es sechs selbst verfasste Lernmodule mit Erklärungen, Schritt-für-Schritt-Beispielen und 18 Aufgaben mit direktem Feedback.
+- Die Website unterstützt jetzt echte **Jahrgangsbänder**: Ein Profil für Schuljahrgänge 3/4 kann nach Auswahl von Klasse 3 oder 4 erscheinen, ohne einen gemeinsamen Lehrplan künstlich in zwei verschiedene offizielle Pläne aufzuteilen.
+- **Thüringen:** Eine offizielle Handreichung zum neuen Mathematik-Lehrplan für 5/6 (Stand 19.09.2025) ist aufgenommen. Sie ist ausdrücklich Begleitmaterial/Stoffverteilungsplan, kein Ersatz für den vollständigen Primär-Fachplan.
+- **Nordrhein-Westfalen:** Der ältere Realschul-Mathematiklink aus 2004 wurde entfernt. Der aktuelle Erlass Heft 3302 ist über BASS belegt und gilt seit 01.08.2022 beginnend mit Klasse 5; der direkte PDF-Link des vollständigen Mathematikplans bleibt noch offen. Deshalb wurden aus der alten Version keine Lernmodule übernommen.
+- Die 16 Länderportale sind vollständig als Recherche-Einstieg erfasst. Eine vollständige Zuordnung aller Schulformen, Jahrgänge und Fächer ist noch nicht abgeschlossen.
