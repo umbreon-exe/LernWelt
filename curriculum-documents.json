@@ -5,15 +5,25 @@
   "title": "Verifizierte amtliche Lehrplandokumente – Recherchebestand LernWelt",
   "purpose": "Dokumentenregister mit Originalquellen, Schulformen, Fächern, Jahrgangs-/Stufenbändern, Gültigkeit und extrahierten Inhaltsbereichen. Ein Eintrag bedeutet nicht automatisch, dass jeder Themenpunkt bereits in ein LernWelt-Lernmodul umgewandelt wurde.",
   "coverageSummary": {
-    "officialDocumentsFound": 11,
+    "officialDocumentsFound": 22,
     "statesCovered": [
       "Sachsen",
       "Bremen",
-      "Hamburg"
+      "Hamburg",
+      "Bayern",
+      "Baden-Württemberg",
+      "Mecklenburg-Vorpommern",
+      "Niedersachsen",
+      "Nordrhein-Westfalen",
+      "Hessen",
+      "Saarland",
+      "Schleswig-Holstein"
     ],
-    "statesCoveredCount": 3,
-    "documentsWithTopicOutline": 7,
-    "documentsWithFullLessonModuleMapping": 0
+    "statesCoveredCount": 11,
+    "documentsWithTopicOutline": 9,
+    "documentsWithFullLessonModuleMapping": 0,
+    "profilesWithInteractiveLernWeltLessons": 1,
+    "note": "Dokumentenfund und Themenoutline sind nicht gleichbedeutend mit einer vollständigen amtlichen Zuordnung aller Lektionen. Nur die in school-curricula.json beschriebenen Profile schalten passgenaue Lernmodule frei."
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -404,6 +414,315 @@
       "sourceEvidence": "Official Hamburg portal identifies current plans and effective dates by school type and stage.",
       "citations": [
         "turn169323view5"
+      ]
+    },
+    {
+      "id": "DE-BY-RS-MA-5",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5"
+      ],
+      "documentTitle": "Fachlehrplan Mathematik – Realschule Jahrgangsstufe 5",
+      "documentType": "Fachlehrplan",
+      "version": "LehrplanPLUS – aktuelle Onlinefassung",
+      "officialHtmlUrl": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/mathematik",
+      "sourceChecked": "2026-12-03",
+      "status": "official_html_reviewed_topics_extracted",
+      "organization": "Sechs originale Lernbereiche; LernWelt setzt diese in sieben Übungseinheiten um, ohne die amtliche Gliederung zu verändern.",
+      "learningAreas": [
+        "Natürliche Zahlen",
+        "Ganze Zahlen",
+        "Geometrische Grundvorstellungen und Grundbegriffe",
+        "Größen",
+        "Umfang und Flächeninhalt ebener Figuren",
+        "Auswertung von Daten"
+      ],
+      "extractedExamples": [
+        "Stellenwertsystem, Zahlenstrahl, Runden und andere Zahlensysteme",
+        "Rechengesetze, Potenzen, Teilbarkeit, Primfaktoren, ggT/kgV und Kombinatorik",
+        "Vorzeichen, Betrag und Rechenregeln ganzer Zahlen",
+        "Geometrische Begriffe, Winkel, Koordinaten, Körper, Netze und Schrägbilder",
+        "Umrechnen von Größen, Maßstab und Dreisatz",
+        "Umfang, Flächeninhalt und Diagramme kritisch auswerten"
+      ],
+      "sourceEvidence": "Offizielle LehrplanPLUS-Fachlehrplanseite mit den sechs Lernbereichen und jahrgangsspezifischen Kompetenzerwartungen.",
+      "sourceRefs": [
+        "turn126918view0"
+      ]
+    },
+    {
+      "id": "DE-BW-GS-MA-2024",
+      "state": "Baden-Württemberg",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1/2",
+        "3/4"
+      ],
+      "documentTitle": "Bildungsplan 2016 – Mathematik Grundschule (Fachplan V2)",
+      "documentType": "Fachplan",
+      "version": "V2, 29.02.2024",
+      "effectiveFrom": "2024-02-29",
+      "officialHtmlUrl": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GS_M",
+      "sourceChecked": "2026-12-03",
+      "status": "official_page_reviewed_grade_bands_and_learning_areas",
+      "organization": "Die offizielle Seite gliedert die Kompetenzbereiche nach den Jahrgangsbändern 1/2 und 3/4. Einzelne Klassen dürfen nicht als getrennte amtliche Stofflisten ausgegeben werden.",
+      "learningAreas": [
+        "Zahlen und Operationen",
+        "Raum und Form",
+        "Größen und Messen",
+        "Daten, Häufigkeit und Wahrscheinlichkeit"
+      ],
+      "extractedExamples": [
+        "Zahlvorstellungen und Rechenoperationen",
+        "Geometrische Formen und räumliche Orientierung",
+        "Größen vergleichen und messen",
+        "Daten sammeln, darstellen und Zufallssituationen beschreiben"
+      ],
+      "sourceEvidence": "Offizielle Bildungsplanseite mit getrennten Themen-/Kompetenzbereichen für 1/2 und 3/4.",
+      "sourceRefs": [
+        "turn593528view1",
+        "turn995361search8"
+      ]
+    },
+    {
+      "id": "DE-MV-GS-MA-2024",
+      "state": "Mecklenburg-Vorpommern",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-4"
+      ],
+      "documentTitle": "Rahmenplan Mathematik – Grundschule",
+      "documentType": "Rahmenplan",
+      "version": "Rahmenplan mit Gültigkeit ab 01.08.2024, aufwachsend",
+      "effectiveFrom": "2024-08-01",
+      "officialHtmlUrl": "https://www.bildung-mv.de/unterricht/rahmenplaene/rahmenplaene-fuer-die-allgemein-bildenden-faecher/mathematik/",
+      "sourceChecked": "2026-12-03",
+      "status": "official_subject_page_and_validity_reviewed",
+      "organization": "Jahrgangsstufen 1–4; Geltung erfolgt aufwachsend. Die genaue Zuordnung von Themen zu Klassen ist im Originalrahmenplan nachzuschlagen.",
+      "learningAreas": [
+        "Mathematik – Primarstufe"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Fachseite des Bildungsministeriums weist den Grundschulrahmenplan und das Inkrafttreten ab 01.08.2024 aufwachsend aus.",
+      "sourceRefs": [
+        "turn593528view0",
+        "turn995361search0"
+      ]
+    },
+    {
+      "id": "DE-MV-OS-MA-2026",
+      "state": "Mecklenburg-Vorpommern",
+      "schoolType": "Schulartunabhängige Orientierungsstufe",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-6"
+      ],
+      "documentTitle": "Rahmenplan Mathematik – schulartunabhängige Orientierungsstufe",
+      "documentType": "Rahmenplan",
+      "version": "2026",
+      "effectiveFrom": "2026-08-01",
+      "officialHtmlUrl": "https://www.bildung-mv.de/unterricht/rahmenplaene/rahmenplaene-fuer-die-allgemein-bildenden-faecher/mathematik/",
+      "sourceChecked": "2026-12-03",
+      "status": "official_subject_page_and_validity_reviewed",
+      "organization": "Verbindlicher Stufenbereich 5–6; nicht als getrennte Jahrgangslisten darstellen, sofern der Originalplan das nicht ausweist.",
+      "learningAreas": [
+        "Mathematik – Orientierungsstufe"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Mathematik-Fachseite nennt den Rahmenplan für die schulartunabhängige Orientierungsstufe mit Gültigkeit ab 01.08.2026.",
+      "sourceRefs": [
+        "turn593528view0",
+        "turn995361search0"
+      ]
+    },
+    {
+      "id": "DE-NI-GS-MA-2025",
+      "state": "Niedersachsen",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-4"
+      ],
+      "documentTitle": "Kerncurriculum Mathematik für die Grundschule",
+      "documentType": "Kerncurriculum",
+      "version": "Neue Fassung",
+      "effectiveFrom": "2025-08-01",
+      "officialHtmlUrl": "https://bildungsportal-niedersachsen.de/allgemeinbildung/unterrichtsfaecher/mathematische-und-technische-faecher/mathematik-primarbereich",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_index_and_effective_date_reviewed",
+      "organization": "Das Kerncurriculum gilt für die Primarstufe; für konkrete Kompetenzverteilung ist die gültige CuVo-Fassung maßgeblich.",
+      "learningAreas": [
+        "Mathematik – Primarbereich"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Fachseite erklärt das Inkrafttreten des neuen Kerncurriculums zum 01.08.2025 und verlinkt auf die CuVo-Dokumente.",
+      "sourceRefs": [
+        "turn753904search5",
+        "turn650662search6"
+      ]
+    },
+    {
+      "id": "DE-NRW-RS-MA-2022",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-10"
+      ],
+      "documentTitle": "Kernlehrplan Mathematik – Realschule",
+      "documentType": "Kernlehrplan",
+      "version": "2022",
+      "effectiveFrom": "2022-08-01",
+      "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_mathematik_0.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_found_validity_reviewed",
+      "organization": "Einführung ab Jahrgang 5 zum Schuljahr 2022/23 aufwachsend; für die endgültige Klassen-/Kompetenzzuordnung die Kapitel und Stufenregelungen des Originaldokuments verwenden.",
+      "learningAreas": [
+        "Mathematik – Realschule Sekundarstufe I"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizieller Lehrplannavigator stellt das Realschul-Kernlehrplandokument bereit; Inkrafttreten zum 01.08.2022 und beginnende Jahrgangsstufe 5 sind im amtlichen Einführungstext ausgewiesen.",
+      "sourceRefs": [
+        "turn753904search38",
+        "turn753904search41"
+      ]
+    },
+    {
+      "id": "DE-NRW-RS-DE-2022",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "subject": "Deutsch",
+      "gradeCoverage": [
+        "5-10"
+      ],
+      "documentTitle": "Kernlehrplan Deutsch – Realschule",
+      "documentType": "Kernlehrplan",
+      "version": "2022",
+      "effectiveFrom": "2022-08-01",
+      "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_found_validity_reviewed",
+      "organization": "Einführung ab Jahrgang 5 zum Schuljahr 2022/23 aufwachsend; Kompetenzbereiche und Stufenabfolge müssen aus dem Originaldokument übernommen werden.",
+      "learningAreas": [
+        "Sprechen und Zuhören",
+        "Schreiben",
+        "Lesen – Umgang mit Texten und Medien",
+        "Sprache"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielles Kernlehrplandokument und Einführungshinweis mit Inkrafttreten 01.08.2022.",
+      "sourceRefs": [
+        "turn753904search38"
+      ]
+    },
+    {
+      "id": "DE-HE-GY-MA-SEK1",
+      "state": "Hessen",
+      "schoolType": "Gymnasium",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "Sekundarstufe I"
+      ],
+      "documentTitle": "Kerncurriculum Mathematik – Gymnasium",
+      "documentType": "Kerncurriculum",
+      "version": "Offizielle Onlinefassung",
+      "officialPdfUrl": "https://www.fortbildung.kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_mathematik_gymnasium.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_link_found_not_yet_extracted",
+      "organization": "Das Land unterscheidet Kerncurriculum, Fachlehrplan und schulinterne Curricula. G8/G9 und die schulinterne Umsetzung müssen bei der Verwendung geprüft werden.",
+      "learningAreas": [
+        "Mathematik – Gymnasium Sekundarstufe I"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle hessische Seite verlinkt das gymnasiale Kerncurriculum Mathematik; Detailinhalte und aktuelle Übergangsregelung noch nicht extrahiert.",
+      "sourceRefs": [
+        "turn753904search0",
+        "turn753904search40"
+      ]
+    },
+    {
+      "id": "DE-SL-GY-MA-5-6",
+      "state": "Saarland",
+      "schoolType": "Gymnasium (G9)",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "5-6"
+      ],
+      "documentTitle": "Lehrplan Mathematik – Gymnasium G9, Klassenstufen 5 und 6",
+      "documentType": "Fachlehrplan",
+      "version": "Juli 2023",
+      "officialPdfUrl": "https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Lehrplaene/Lehrplaene_Gymnasium_neunjaehriges_23/Mathe/LP_MA_gym9_5und6_2023.pdf?__blob=publicationFile&v=4",
+      "officialHtmlUrl": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_link_and_grade_band_found_not_extracted",
+      "organization": "Originaldokument gilt gemeinsam für Klassenstufen 5 und 6; keine künstliche Aufteilung auf einzelne Klassen. PDF-Inhalte sind noch nicht extrahiert.",
+      "learningAreas": [
+        "Mathematik – Gymnasium G9, Klassenstufen 5/6"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle Lehrplanübersicht listet das 63-seitige Dokument für G9 Klassenstufen 5 und 6.",
+      "sourceRefs": [
+        "turn654178view0",
+        "turn509044view0"
+      ]
+    },
+    {
+      "id": "DE-SH-GS-MA-2024",
+      "state": "Schleswig-Holstein",
+      "schoolType": "Grundschule",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "1-4"
+      ],
+      "documentTitle": "Fachanforderungen Mathematik – Primarstufe",
+      "documentType": "Fachanforderungen",
+      "version": "2024",
+      "effectiveFrom": "2024-08-01",
+      "officialHtmlUrl": "https://fachportal.lernnetz.de/index.php/sh/faecher/mathematik/fachanforderungen.html",
+      "officialPdfUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/index.php/sh/fachanforderungen/mathematik.html?cid=16989&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FPrimarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Primarstufe+%282024%2C+barrierearm%29.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_and_validity_reviewed",
+      "organization": "Die Fachanforderungen 2024 werden seit 2024/25 aufwachsend eingeführt; frühere Fachanforderungen werden jahrgangsweise abgelöst.",
+      "learningAreas": [
+        "Mathematik – Primarstufe"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle IQSH-Fachseite nennt Fachanforderungen 2024 und den aufwachsenden Geltungsbeginn ab Schuljahr 2024/25.",
+      "sourceRefs": [
+        "turn654178view1",
+        "turn768438search2"
+      ]
+    },
+    {
+      "id": "DE-SH-SEK-MA-2024",
+      "state": "Schleswig-Holstein",
+      "schoolType": "Sekundarstufe I/II",
+      "subject": "Mathematik",
+      "gradeCoverage": [
+        "Sekundarstufe I",
+        "Sekundarstufe II"
+      ],
+      "documentTitle": "Fachanforderungen Mathematik – Sekundarstufe",
+      "documentType": "Fachanforderungen",
+      "version": "2024",
+      "effectiveFrom": "2024-08-01",
+      "officialHtmlUrl": "https://fachportal.lernnetz.de/index.php/sh/faecher/mathematik/fachanforderungen.html",
+      "officialPdfUrl": "https://fachportal.lernnetz.de/index.php/sh/fachanforderungen/index.php/sh/fachanforderungen/mathematik.html?cid=16990&file=files%2FFachanforderungen+und+Leitf%C3%A4den%2FSekundarstufe%2FFachanforderungen%2FFachanforderungen+Mathematik+Sekundarstufe+%282024%29%2C+barrierearm.pdf",
+      "sourceChecked": "2026-12-03",
+      "status": "official_document_and_validity_reviewed",
+      "organization": "Aufwachsende Einführung ab Schuljahr 2024/25; für Sek I und Sek II gelten unterschiedliche Ablösezeitpunkte älterer Fachanforderungen. Klassen- und Kurszuordnung muss anhand der Originalunterlagen erfolgen.",
+      "learningAreas": [
+        "Mathematik – Sekundarstufe"
+      ],
+      "extractedExamples": [],
+      "sourceEvidence": "Offizielle IQSH-Fachseite nennt getrennte Fachanforderungen 2024 für Primarstufe und Sekundarstufe sowie ihre Geltungs-/Übergangsregelungen.",
+      "sourceRefs": [
+        "turn654178view1",
+        "turn768438search2"
       ]
     }
   ]
