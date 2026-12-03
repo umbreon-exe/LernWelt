@@ -10263,14 +10263,2431 @@
           ]
         }
       ]
+    },
+    {
+      "id": "NW-RS-7-8-MA",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "gradeFrom": 7,
+      "gradeTo": 8,
+      "gradeLabel": "Doppeljahrgangsstufe 7/8",
+      "subject": "Mathematik",
+      "title": "Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 7/8 · Mathematik",
+      "officialUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
+      "sourceName": "Kernlehrplan Mathematik Realschule NRW · Heft 3302 · 2022",
+      "status": "official_primary_plan_gradeband_7_8_reviewed_with_lernwelt_lessons",
+      "summary": "Der NRW-Kernlehrplan weist für das Ende der Doppeljahrgangsstufe 7/8 verbindliche Kompetenzerwartungen in Arithmetik/Algebra, Funktionen, Geometrie und Stochastik aus.",
+      "organizationNote": "Der Lehrplan definiert einen gemeinsamen Erwartungshorizont bis zum Ende von 7/8. Die LernWelt-Übungen sind eigene Lernhilfen und keine amtlich festgelegte Unterrichtsreihenfolge.",
+      "domains": [
+        {
+          "title": "1 · Arithmetik und Algebra",
+          "topics": [
+            "Multiplikation und Division von Brüchen",
+            "Rationale Zahlen ordnen und mit Vorzeichen rechnen",
+            "Variablen, Terme und Termumformungen",
+            "Binomische Formeln",
+            "Lineare Gleichungen"
+          ]
+        },
+        {
+          "title": "2 · Funktionen",
+          "topics": [
+            "Proportionale und antiproportionale Zuordnungen",
+            "Lineare Zuordnungen als Term, Tabelle und Graph",
+            "Prozent- und Zinsrechnung",
+            "Prozentuale Veränderung und Wachstumsfaktor"
+          ]
+        },
+        {
+          "title": "3 · Geometrie",
+          "topics": [
+            "Dreiecke und Vierecke untersuchen",
+            "Flächeninhalt und Umfang zusammengesetzter Figuren",
+            "Oberflächeninhalt und Volumen einfacher Prismen",
+            "Kongruenzsätze und Satz des Thales"
+          ]
+        },
+        {
+          "title": "4 · Stochastik",
+          "topics": [
+            "Laplace-Wahrscheinlichkeit und Zufallsexperimente",
+            "Empirisches Gesetz der großen Zahlen",
+            "Quartile und Boxplots"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NW-RS-7-8-MA-L1",
+          "title": "Brüche und rationale Zahlen sicher rechnen",
+          "duration": 21,
+          "goals": [
+            "Du multiplizierst und dividierst Brüche.",
+            "Du ordnest rationale Zahlen und beachtest Vorzeichenregeln."
+          ],
+          "explanation": [
+            "Beim Multiplizieren von Brüchen multiplizierst du Zähler mit Zähler und Nenner mit Nenner. Beim Dividieren multiplizierst du mit dem Kehrwert des zweiten Bruchs.",
+            "Rationale Zahlen umfassen positive und negative Zahlen sowie Brüche. Auf dem Zahlenstrahl liegen kleinere Zahlen weiter links."
+          ],
+          "example": {
+            "title": "Beispiel: 3/4 · 2/5",
+            "steps": [
+              "Zähler: 3 · 2 = 6.",
+              "Nenner: 4 · 5 = 20.",
+              "Kürze 6/20 mit 2: 3/10."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 2/3 · 3/5?",
+              "options": [
+                {
+                  "text": "2/5",
+                  "correct": true,
+                  "feedback": "2/3 · 3/5 = 6/15 = 2/5."
+                },
+                {
+                  "text": "5/8",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "6/8",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "1/5",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist am größten?",
+              "options": [
+                {
+                  "text": "−1,5",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "−0,5",
+                  "correct": true,
+                  "feedback": "Bei negativen Zahlen liegt die Zahl näher an null weiter rechts. −0,5 ist am größten."
+                },
+                {
+                  "text": "−2",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "−3",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-7-8-MA-L2",
+          "title": "Terme, binomische Formeln und lineare Gleichungen",
+          "duration": 22,
+          "goals": [
+            "Du formst Terme mit Variablen um.",
+            "Du nutzt binomische Formeln.",
+            "Du löst lineare Gleichungen nachvollziehbar."
+          ],
+          "explanation": [
+            "Ein Term beschreibt eine Rechenvorschrift. Gleichartige Terme darfst du zusammenfassen, zum Beispiel 3x + 2x = 5x.",
+            "Die binomischen Formeln sind Rechenregeln zum Ausmultiplizieren. Eine lineare Gleichung löst du, indem du auf beiden Seiten dieselben Umformungen ausführst."
+          ],
+          "example": {
+            "title": "Beispiel: (x + 4)²",
+            "steps": [
+              "Nutze (a + b)² = a² + 2ab + b².",
+              "Setze a = x und b = 4 ein.",
+              "Ergebnis: x² + 8x + 16."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Form ist gleich (x + 3)²?",
+              "options": [
+                {
+                  "text": "x² + 9",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "x² + 6x + 9",
+                  "correct": true,
+                  "feedback": "(x + 3)² = x² + 2·x·3 + 9 = x² + 6x + 9."
+                },
+                {
+                  "text": "x² + 3x + 9",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "2x + 9",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Löse 3x − 5 = 16.",
+              "options": [
+                {
+                  "text": "x = 5",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "x = 6",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "x = 7",
+                  "correct": true,
+                  "feedback": "Addiere 5: 3x = 21. Teile durch 3: x = 7."
+                },
+                {
+                  "text": "x = 11",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-7-8-MA-L3",
+          "title": "Proportionalität, Prozent und Zinsen",
+          "duration": 20,
+          "goals": [
+            "Du unterscheidest proportionale und antiproportionale Zuordnungen.",
+            "Du berechnest Prozentwerte und prozentuale Veränderungen."
+          ],
+          "explanation": [
+            "Bei einer proportionalen Zuordnung ist der Quotient gleich. Bei einer antiproportionalen Zuordnung bleibt das Produkt gleich.",
+            "Für Prozentrechnung gilt: Prozentwert = Grundwert · Prozentsatz. Ein Wachstumsfaktor beschreibt die Veränderung eines Wertes."
+          ],
+          "example": {
+            "title": "Beispiel: 15 % Rabatt auf 80 €",
+            "steps": [
+              "0,15 · 80 € = 12 € Rabatt.",
+              "Ziehe 12 € vom Grundwert ab.",
+              "Der neue Preis beträgt 68 €."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel sind 12 % von 150 €?",
+              "options": [
+                {
+                  "text": "12 €",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "15 €",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "18 €",
+                  "correct": true,
+                  "feedback": "0,12 · 150 € = 18 €."
+                },
+                {
+                  "text": "20 €",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Verdoppelt sich bei einer proportionalen Zuordnung x, dann …",
+              "options": [
+                {
+                  "text": "halbiert sich y",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "verdoppelt sich y",
+                  "correct": true,
+                  "feedback": "Bei einer proportionalen Zuordnung wird y mit demselben Faktor vervielfacht."
+                },
+                {
+                  "text": "bleibt y gleich",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "wird y um 1 größer",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03",
+      "effectiveFrom": "2022-08-01"
+    },
+    {
+      "id": "NW-RS-9-10-MA",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "gradeFrom": 9,
+      "gradeTo": 10,
+      "gradeLabel": "Doppeljahrgangsstufe 9/10",
+      "subject": "Mathematik",
+      "title": "Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 9/10 · Mathematik",
+      "officialUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
+      "sourceName": "Kernlehrplan Mathematik Realschule NRW · Heft 3302 · 2022",
+      "status": "official_primary_plan_gradeband_9_10_reviewed_with_lernwelt_lessons",
+      "summary": "Das Abschlussband 9/10 enthält reelle Zahlen, Potenzen und Wurzeln, quadratische Gleichungen, lineare Gleichungssysteme, verschiedene Funktionstypen, Trigonometrie und Stochastik.",
+      "organizationNote": "Die Kompetenzen sind bis zum Ende der Doppeljahrgangsstufe 9/10 verbindlich. Die konkrete Verteilung innerhalb der Klassenstufen wird schulintern festgelegt.",
+      "domains": [
+        {
+          "title": "1 · Arithmetik und Algebra",
+          "topics": [
+            "Reelle und irrationale Zahlen unterscheiden",
+            "Potenzen, Wurzeln und Potenzgesetze anwenden",
+            "Quadratwurzeln näherungsweise bestimmen",
+            "Lineare Gleichungssysteme lösen",
+            "Quadratische Gleichungen mit geeigneten Verfahren lösen",
+            "Einfache Exponentialgleichungen bearbeiten"
+          ]
+        },
+        {
+          "title": "2 · Funktionen",
+          "topics": [
+            "Lineare, quadratische und exponentielle Funktionen darstellen",
+            "Terme, Wertetabellen und Graphen verbinden",
+            "Wachstumsformen unterscheiden",
+            "Parameter und Auswirkungen auf Funktionsgraphen interpretieren"
+          ]
+        },
+        {
+          "title": "3 · Geometrie",
+          "topics": [
+            "Trigonometrische Beziehungen in Dreiecken nutzen",
+            "Längen, Winkel, Flächen und Volumen in Sachkontexten bestimmen"
+          ]
+        },
+        {
+          "title": "4 · Stochastik",
+          "topics": [
+            "Mehrstufige Zufallsexperimente und Baumdiagramme",
+            "Pfadregeln und Wahrscheinlichkeiten",
+            "Statistische Daten auswerten"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NW-RS-9-10-MA-L1",
+          "title": "Potenzen, Wurzeln und reelle Zahlen",
+          "duration": 20,
+          "goals": [
+            "Du nutzt Potenzgesetze.",
+            "Du unterscheidest rationale und irrationale Zahlen.",
+            "Du berechnest und überschlägst Quadratwurzeln."
+          ],
+          "explanation": [
+            "Eine Potenz fasst wiederholte Multiplikation zusammen. Potenzgesetze helfen beim Vereinfachen von Termen mit gleicher Basis.",
+            "Die Quadratwurzel ist die Umkehroperation des Quadrierens. √2 ist zum Beispiel irrational."
+          ],
+          "example": {
+            "title": "Beispiel: √144 und 2³ · 2²",
+            "steps": [
+              "√144 = 12, denn 12² = 144.",
+              "Bei gleicher Basis werden Exponenten beim Multiplizieren addiert: 2³ · 2² = 2⁵.",
+              "2⁵ = 32."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 3² · 3³?",
+              "options": [
+                {
+                  "text": "3⁵",
+                  "correct": true,
+                  "feedback": "Bei gleicher Basis werden die Exponenten addiert: 3² · 3³ = 3⁵."
+                },
+                {
+                  "text": "3⁶",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "3⁹",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "3¹",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist irrational?",
+              "options": [
+                {
+                  "text": "0,5",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "√2",
+                  "correct": true,
+                  "feedback": "√2 lässt sich nicht als Bruch zweier ganzer Zahlen darstellen."
+                },
+                {
+                  "text": "3/4",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "−7",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-9-10-MA-L2",
+          "title": "Quadratische Gleichungen und lineare Gleichungssysteme",
+          "duration": 23,
+          "goals": [
+            "Du löst quadratische Gleichungen.",
+            "Du wählst geeignete Lösungsverfahren.",
+            "Du interpretierst Lösungen im Sachkontext."
+          ],
+          "explanation": [
+            "Eine quadratische Gleichung enthält eine Variable in der zweiten Potenz. Je nach Form kannst du ausklammern, Wurzelziehen, quadratisch ergänzen oder die p-q-Formel verwenden.",
+            "Ein lineares Gleichungssystem besteht aus mehreren linearen Gleichungen. Seine Lösung erfüllt alle Gleichungen gleichzeitig."
+          ],
+          "example": {
+            "title": "Beispiel: x² − 5x + 6 = 0",
+            "steps": [
+              "Suche zwei Zahlen mit Produkt 6 und Summe 5: 2 und 3.",
+              "Faktorisieren: (x − 2)(x − 3) = 0.",
+              "Lösungen: x = 2 oder x = 3."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Lösungen hat x² − 9 = 0?",
+              "options": [
+                {
+                  "text": "x = 3",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "x = −3",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "x = −3 oder x = 3",
+                  "correct": true,
+                  "feedback": "x² = 9 hat die beiden Lösungen 3 und −3."
+                },
+                {
+                  "text": "keine reelle Lösung",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was bedeutet die Lösung eines linearen Gleichungssystems grafisch?",
+              "options": [
+                {
+                  "text": "Schnittpunkt der Geraden",
+                  "correct": true,
+                  "feedback": "Ein gemeinsames Lösungspaar liegt auf beiden Geraden und ist ihr Schnittpunkt."
+                },
+                {
+                  "text": "Höchster Punkt einer Parabel",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Steigung einer Geraden",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Nullstelle einer einzelnen Funktion",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-9-10-MA-L3",
+          "title": "Funktionen, Trigonometrie und Wahrscheinlichkeit",
+          "duration": 22,
+          "goals": [
+            "Du unterscheidest lineare, quadratische und exponentielle Funktionen.",
+            "Du nutzt trigonometrische Beziehungen.",
+            "Du berechnest Pfadwahrscheinlichkeiten."
+          ],
+          "explanation": [
+            "Eine lineare Funktion hat einen konstanten Zuwachs, eine quadratische Funktion einen Parabelgraphen und exponentielles Wachstum einen konstanten Multiplikationsfaktor.",
+            "In rechtwinkligen Dreiecken verknüpfen Sinus, Kosinus und Tangens Seiten und Winkel. Bei mehrstufigen Zufallsexperimenten helfen Baumdiagramm und Pfadregeln."
+          ],
+          "example": {
+            "title": "Beispiel: Tangens",
+            "steps": [
+              "tan(α) = Gegenkathete / Ankathete.",
+              "Bei 6 cm und 8 cm ist tan(α) = 0,75.",
+              "Der Winkel beträgt ungefähr 36,9°."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Funktionstyp beschreibt eine Verdopplung in gleichen Zeitabständen?",
+              "options": [
+                {
+                  "text": "Lineare Funktion",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Quadratische Funktion",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Exponentielle Funktion",
+                  "correct": true,
+                  "feedback": "Eine wiederholte Multiplikation mit demselben Faktor ist exponentiell."
+                },
+                {
+                  "text": "Konstante Funktion",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Zwei unabhängige Ereignisse haben jeweils Wahrscheinlichkeit 1/2. Wie groß ist die Wahrscheinlichkeit, dass beide eintreten?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "1/3",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "1/4",
+                  "correct": true,
+                  "feedback": "Bei unabhängigen Ereignissen multiplizierst du: 1/2 · 1/2 = 1/4."
+                },
+                {
+                  "text": "1",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03",
+      "effectiveFrom": "2022-08-01"
+    },
+    {
+      "id": "NW-RS-7-8-DE",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "gradeFrom": 7,
+      "gradeTo": 8,
+      "gradeLabel": "Doppeljahrgangsstufe 7/8",
+      "subject": "Deutsch",
+      "title": "Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 7/8 · Deutsch",
+      "officialUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
+      "sourceName": "Kernlehrplan Deutsch Realschule NRW · Heft 3315 · 2022",
+      "status": "official_primary_plan_gradeband_7_8_reviewed_with_lernwelt_lessons",
+      "summary": "Das Profil deckt die NRW-Kompetenzbereiche Sprache, Texte, Kommunikation und Medien für die Doppeljahrgangsstufe 7/8 ab.",
+      "organizationNote": "Die Quellenstruktur nennt 7/8 als gemeinsamen Erwartungshorizont. Die LernWelt-Übungen sind redaktionelle Lernhilfen.",
+      "domains": [
+        {
+          "title": "1 · Sprache",
+          "topics": [
+            "Wortarten, Wortbildung und Wortbedeutung",
+            "Satzglieder und komplexe Satzstrukturen",
+            "Kohärenz, Textaufbau und sprachliche Mittel",
+            "Alltags-, Standard-, Bildungs- und Jugendsprache",
+            "Rechtschreibstrategien und Zeichensetzung"
+          ]
+        },
+        {
+          "title": "2 · Texte",
+          "topics": [
+            "Epische Ganzschriften, kurze Prosa, Balladen und Dramenauszüge",
+            "Gedichte und bildliche Ausdrucksformen",
+            "Kontinuierliche und diskontinuierliche Sachtexte",
+            "Mehrdeutigkeit und Lebensweltbezüge literarischer Texte",
+            "Texte planen, verfassen und überarbeiten"
+          ]
+        },
+        {
+          "title": "3 · Kommunikation",
+          "topics": [
+            "Gesprächsregeln und adressatengerechtes Sprechen",
+            "Präsentationen und begründete eigene Urteile",
+            "Wirkung von Sprache und Gesprächsbeiträgen"
+          ]
+        },
+        {
+          "title": "4 · Medien",
+          "topics": [
+            "Print-, Hör-, audiovisuelle und interaktive Medien",
+            "Informationen recherchieren und Quellen beurteilen",
+            "Medienprodukte analysieren und gestalten"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NW-RS-7-8-DE-L1",
+          "title": "Komplexe Sätze und Zeichensetzung",
+          "duration": 20,
+          "goals": [
+            "Du untersuchst Haupt- und Nebensätze.",
+            "Du erkennst Satzglieder und Satzgefüge.",
+            "Du setzt Kommas in komplexen Sätzen."
+          ],
+          "explanation": [
+            "Ein Satzgefüge besteht aus einem Hauptsatz und mindestens einem Nebensatz. Nebensätze können durch weil, obwohl oder dass eingeleitet werden.",
+            "Ein Relativsatz ergänzt ein Nomen und wird durch Kommas abgetrennt."
+          ],
+          "example": {
+            "title": "Beispiel: Relativsatz",
+            "steps": [
+              "Grundsatz: Der Film war spannend.",
+              "Ergänzung: den wir gestern gesehen haben.",
+              "Zusammen: Der Film, den wir gestern gesehen haben, war spannend."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Satz ist korrekt?",
+              "options": [
+                {
+                  "text": "Ich glaube dass, du recht hast.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Ich glaube, dass du recht hast.",
+                  "correct": true,
+                  "feedback": "Der Nebensatz mit dass wird durch ein Komma vom Hauptsatz getrennt."
+                },
+                {
+                  "text": "Ich glaube dass du, recht hast.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Ich, glaube dass du recht hast.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Welche Wortart ist „obwohl“ in „Obwohl es regnet, gehen wir raus“?",
+              "options": [
+                {
+                  "text": "Nomen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Adjektiv",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Unterordnende Konjunktion",
+                  "correct": true,
+                  "feedback": "Obwohl leitet einen Nebensatz ein und ist eine unterordnende Konjunktion."
+                },
+                {
+                  "text": "Präposition",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-7-8-DE-L2",
+          "title": "Literarische Texte analysieren",
+          "duration": 21,
+          "goals": [
+            "Du untersuchst Figuren, Handlung und Erzählperspektive.",
+            "Du belegst Aussagen mit Textstellen.",
+            "Du erklärst die Wirkung sprachlicher Mittel."
+          ],
+          "explanation": [
+            "Bei einer Textanalyse untersuchst du, wie ein Text gestaltet ist. Achte auf Erzählperspektive, Figurenverhalten, Konflikt und sprachliche Mittel.",
+            "Eine Deutung wird überzeugender, wenn du sie mit passenden Textbelegen begründest und die Wirkung erklärst."
+          ],
+          "example": {
+            "title": "Beispiel: Aussage mit Textbeleg",
+            "steps": [
+              "Deutung: Die Figur wirkt unsicher.",
+              "Beleg: Sie vermeidet Blickkontakt und spricht nur leise.",
+              "Erklärung: Das Verhalten deutet auf Unsicherheit hin."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was gehört zu einer gut belegten Textanalyse?",
+              "options": [
+                {
+                  "text": "Nur die eigene Meinung",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Eine Aussage mit passendem Textbeleg und Erklärung",
+                  "correct": true,
+                  "feedback": "Eine Deutung wird durch Textbelege und deren Erklärung nachvollziehbar."
+                },
+                {
+                  "text": "Eine Inhaltsangabe ohne Analyse",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Nur die Namen der Figuren",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was beschreibt die Erzählperspektive?",
+              "options": [
+                {
+                  "text": "Wer erzählt und aus welcher Sicht",
+                  "correct": true,
+                  "feedback": "Die Erzählperspektive beschreibt die Erzählinstanz und den Blick auf das Geschehen."
+                },
+                {
+                  "text": "Wie lang ein Buch ist",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Welche Schriftart genutzt wird",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Wie viele Kapitel es gibt",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-7-8-DE-L3",
+          "title": "Argumentieren und Medien kritisch prüfen",
+          "duration": 20,
+          "goals": [
+            "Du entwickelst eine klare Behauptung und begründest sie.",
+            "Du erkennst Absicht und Wirkung medialer Botschaften.",
+            "Du recherchierst und bewertest Quellen."
+          ],
+          "explanation": [
+            "Eine überzeugende Argumentation besteht aus Behauptung, Begründung und einem passenden Beispiel oder Beleg.",
+            "Bei Medien untersuchst du, wer eine Botschaft veröffentlicht, welche Absicht dahinterstehen könnte und ob die Aussagen durch zuverlässige Quellen gestützt werden."
+          ],
+          "example": {
+            "title": "Beispiel: Argument",
+            "steps": [
+              "Behauptung: Schulbibliotheken sollten länger geöffnet sein.",
+              "Begründung: Dann können mehr Schülerinnen und Schüler dort arbeiten.",
+              "Beispiel: Buswartezeiten können sinnvoll zum Lernen genutzt werden."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Aufbau ist für ein Argument besonders hilfreich?",
+              "options": [
+                {
+                  "text": "Behauptung – Begründung – Beispiel",
+                  "correct": true,
+                  "feedback": "Ein Argument wird durch Begründung und Beispiel nachvollziehbar."
+                },
+                {
+                  "text": "Überschrift – Reim – Schluss",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Frage – Antwort – Wortliste",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Bild – Farbe – Zahl",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was ist ein sinnvoller erster Schritt bei einer unbekannten Online-Quelle?",
+              "options": [
+                {
+                  "text": "Die Überschrift sofort glauben",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Autor, Herausgeber und Belege prüfen",
+                  "correct": true,
+                  "feedback": "Prüfe Urheberschaft, Herausgeber, Datum und Belege."
+                },
+                {
+                  "text": "Nur die Kommentare lesen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Seite ohne Prüfung weiterleiten",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03",
+      "effectiveFrom": "2022-08-01"
+    },
+    {
+      "id": "NW-RS-9-10-DE",
+      "state": "Nordrhein-Westfalen",
+      "schoolType": "Realschule",
+      "gradeFrom": 9,
+      "gradeTo": 10,
+      "gradeLabel": "Doppeljahrgangsstufe 9/10",
+      "subject": "Deutsch",
+      "title": "Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 9/10 · Deutsch",
+      "officialUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
+      "sourceName": "Kernlehrplan Deutsch Realschule NRW · Heft 3315 · 2022",
+      "status": "official_primary_plan_gradeband_9_10_reviewed_with_lernwelt_lessons",
+      "summary": "Das Abschlussband 9/10 vertieft Sprachreflexion, Textanalyse, Argumentation und Medienkompetenz; dazu gehören Sprachwandel, rhetorische Figuren und Mehrsprachigkeit.",
+      "organizationNote": "Der Lehrplan benennt 9/10 als gemeinsamen Erwartungshorizont am Ende der Sekundarstufe I. Die LernWelt-Aufgaben sind selbst verfasst.",
+      "domains": [
+        {
+          "title": "1 · Sprache",
+          "topics": [
+            "Textkohärenz, Textaufbau und sprachliche Mittel",
+            "Sprachvarietäten und Sprachstile",
+            "Sprachwandel und Sprachgeschichte",
+            "Mehrsprachigkeit und sprachliche Zuschreibungen",
+            "Rhetorische Figuren und sprachliche Beeinflussung"
+          ]
+        },
+        {
+          "title": "2 · Texte",
+          "topics": [
+            "Romane, Erzählungen, Dramen und kurze epische Texte",
+            "Gedichte und literarische Sprache",
+            "Kontinuierliche und diskontinuierliche Sachtexte",
+            "Textübergreifende Zusammenhänge und Entstehungskontexte",
+            "Analyse, Deutung und Erörterung anspruchsvoller Texte"
+          ]
+        },
+        {
+          "title": "3 · Kommunikation",
+          "topics": [
+            "Adressaten- und situationsgerechtes Argumentieren",
+            "Komplexe Gespräche und Diskussionen",
+            "Positionen sprachlich präzise begründen und beurteilen"
+          ]
+        },
+        {
+          "title": "4 · Medien",
+          "topics": [
+            "Intention und Wirkung von Medienprodukten untersuchen",
+            "Informationen aus unterschiedlichen Quellen bewerten",
+            "Digitale und nicht-digitale Texte gestalten und präsentieren"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "NW-RS-9-10-DE-L1",
+          "title": "Rhetorische Mittel und Sprachwirkung",
+          "duration": 20,
+          "goals": [
+            "Du erkennst rhetorische Figuren.",
+            "Du erklärst ihre Wirkung im Textzusammenhang.",
+            "Du unterscheidest Sprachstil und Sprachvarietät."
+          ],
+          "explanation": [
+            "Eine Metapher überträgt eine Bedeutung, ein Vergleich stellt eine Beziehung mit wie oder als her, und eine Anapher wiederholt Satzanfänge.",
+            "In einer Analyse benennst du ein sprachliches Mittel, zitierst eine kurze Textstelle und erklärst, wie es die Aussage beeinflusst."
+          ],
+          "example": {
+            "title": "Beispiel: Anapher",
+            "steps": [
+              "„Wir wollen lernen. Wir wollen gestalten. Wir wollen verändern.“",
+              "Der gleiche Satzanfang ist eine Anapher.",
+              "Die Wiederholung verstärkt den Eindruck von Nachdruck und Zusammenhalt."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welches Stilmittel liegt bei „Das Meer aus Lichtern“ vor?",
+              "options": [
+                {
+                  "text": "Metapher",
+                  "correct": true,
+                  "feedback": "„Meer aus Lichtern“ ist eine bildhafte Übertragung und damit eine Metapher."
+                },
+                {
+                  "text": "Wörtliche Definition",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Alliteration",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Aufzählung",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was gehört in eine Wirkungsanalyse?",
+              "options": [
+                {
+                  "text": "Nur das Stilmittel nennen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Stilmittel, Textbeleg und Wirkung im Kontext",
+                  "correct": true,
+                  "feedback": "Die Wirkung muss am Textzusammenhang erklärt werden."
+                },
+                {
+                  "text": "Den Text vollständig abschreiben",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Nur die Überschrift interpretieren",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-9-10-DE-L2",
+          "title": "Literatur und Sachtexte vertieft analysieren",
+          "duration": 21,
+          "goals": [
+            "Du untersuchst Erzählstruktur und Figurenentwicklung.",
+            "Du beziehst Kontextinformationen ein.",
+            "Du belegst Deutungen mit Zitaten."
+          ],
+          "explanation": [
+            "Bei längeren literarischen Texten untersuchst du Handlungsführung, Figurenkonstellation, Perspektive und sprachliche Gestaltung.",
+            "Bei Sachtexten prüfst du These, Argumentationsgang, Belege und mögliche Interessen der Verfassenden."
+          ],
+          "example": {
+            "title": "Beispiel: Analyse einer Textthese",
+            "steps": [
+              "Formuliere die zentrale These in eigenen Worten.",
+              "Ordne die wichtigsten Argumente und Belege.",
+              "Beurteile, ob die Begründungen überzeugend und nachvollziehbar sind."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Woran erkennst du eine tragfähige Textdeutung?",
+              "options": [
+                {
+                  "text": "Sie stützt sich auf Textstellen und erklärt diese",
+                  "correct": true,
+                  "feedback": "Textbelege machen die Interpretation nachvollziehbar."
+                },
+                {
+                  "text": "Sie wiederholt nur die Inhaltsangabe",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Sie enthält möglichst viele Fachwörter",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Sie verzichtet auf Belege",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was prüfst du bei einem argumentierenden Sachtext?",
+              "options": [
+                {
+                  "text": "Nur die Seitenzahl",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "These, Argumente und Belege",
+                  "correct": true,
+                  "feedback": "These, Argumentationsgang und Belege sind zentrale Analysepunkte."
+                },
+                {
+                  "text": "Nur die Schriftgröße",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Nur die Anzahl der Absätze",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NW-RS-9-10-DE-L3",
+          "title": "Erörtern, zitieren und Texte überarbeiten",
+          "duration": 22,
+          "goals": [
+            "Du entwickelst eine differenzierte Argumentation.",
+            "Du zitierst und paraphrasierst korrekt.",
+            "Du überarbeitest Texte auf Kohärenz und Stil."
+          ],
+          "explanation": [
+            "Eine Erörterung stellt eine Frage oder These in den Mittelpunkt und entwickelt geordnete Pro- und Contra-Argumente.",
+            "Beim Zitieren kennzeichnest du übernommene Formulierungen. Beim Paraphrasieren gibst du Inhalte sinngemäß in eigenen Worten wieder und nennst die Quelle."
+          ],
+          "example": {
+            "title": "Beispiel: Ein Argument abwägen",
+            "steps": [
+              "Nenne ein Pro-Argument mit Beleg.",
+              "Nenne ein Contra-Argument mit Beleg.",
+              "Gewichte beide Seiten und formuliere ein begründetes Urteil."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was ist beim direkten Zitat erforderlich?",
+              "options": [
+                {
+                  "text": "Anführungszeichen und Quellenangabe",
+                  "correct": true,
+                  "feedback": "Ein direktes Zitat muss als wörtliche Übernahme erkennbar sein und eine Quelle haben."
+                },
+                {
+                  "text": "Nur die Schriftfarbe ändern",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Quelle weglassen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Den Wortlaut verändern, ohne es zu markieren",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was bedeutet Textkohärenz?",
+              "options": [
+                {
+                  "text": "Ein sinnvoller inhaltlicher Zusammenhang im Text",
+                  "correct": true,
+                  "feedback": "Kohärenz beschreibt den sinnvollen Zusammenhang der Aussagen."
+                },
+                {
+                  "text": "Eine besonders große Schrift",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Eine bestimmte Reimform",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Länge des Textes",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03",
+      "effectiveFrom": "2022-08-01"
+    },
+    {
+      "id": "BY-RS-10-MA",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Mathematik",
+      "title": "Bayern · Realschule · Klasse 10 · Mathematik",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Mathematik",
+      "status": "official_year_profile_reviewed_with_track_specific_lernwelt_lessons",
+      "summary": "Das Jahrgangsstufenprofil unterscheidet Mathematik nach Wahlpflichtfächergruppe I und II/III. Die LernWelt-Themen bewahren diese unterschiedlichen Anforderungsprofile.",
+      "organizationNote": "Wpfg. I und Wpfg. II/III sind getrennt ausgewiesen. Die Wahlpflichtfächergruppe muss beim Lernen beachtet werden; die Inhalte werden nicht als einheitlicher Pflichtstoff für alle Gruppen ausgegeben.",
+      "domains": [
+        {
+          "title": "Wahlpflichtfächergruppe I",
+          "topics": [
+            "Geradensteigung m = tan α und Schnittwinkel",
+            "Sinus- und Kosinussatz in allgemeinen Dreiecken",
+            "Skalarprodukt und Orthogonalität von Vektoren",
+            "Potenzen mit rationalen Exponenten und Potenzfunktionen",
+            "Logarithmen, Exponential- und Logarithmusfunktionen",
+            "Wachstums- und Abklingprozesse",
+            "Mehrstufige Zufallsexperimente und Pfadregeln"
+          ]
+        },
+        {
+          "title": "Wahlpflichtfächergruppen II/III",
+          "topics": [
+            "Geradensteigung und trigonometrische Beziehungen",
+            "Sinus- und Kosinussatz",
+            "Oberflächeninhalt und Volumen von Körpern",
+            "Einfache Exponentialfunktionen und Gleichungen",
+            "Quadratische Funktionen und Extremwertprobleme",
+            "Quadratische Gleichungen und Gleichungssysteme",
+            "Mehrstufige Zufallsexperimente und Pfadregeln"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-MA-L1",
+          "title": "Trigonometrie in Dreiecken und Geraden",
+          "duration": 21,
+          "goals": [
+            "Du nutzt Tangens, Sinus und Kosinus.",
+            "Du berechnest Seiten und Winkel.",
+            "Du erkennst die Unterschiede der Wahlpflichtfächergruppen."
+          ],
+          "explanation": [
+            "Im rechtwinkligen Dreieck verknüpft der Tangens einen Winkel mit Gegenkathete und Ankathete. Sinus und Kosinus setzen Seitenlängen ins Verhältnis zur Hypotenuse.",
+            "Das Jahrgangsstufenprofil fordert auch Sinus- und Kosinussatz in allgemeinen Dreiecken. In Wpfg. I kommen unter anderem Geradenwinkel und Skalarprodukt hinzu."
+          ],
+          "example": {
+            "title": "Beispiel: sin(α)",
+            "steps": [
+              "Gegenkathete: 3 cm, Hypotenuse: 5 cm.",
+              "sin(α) = 3/5 = 0,6.",
+              "Der Winkel α beträgt ungefähr 36,9°."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Beziehung beschreibt den Tangens im rechtwinkligen Dreieck?",
+              "options": [
+                {
+                  "text": "Gegenkathete / Ankathete",
+                  "correct": true,
+                  "feedback": "tan(α) = Gegenkathete / Ankathete."
+                },
+                {
+                  "text": "Ankathete / Hypotenuse",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Gegenkathete / Hypotenuse",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Hypotenuse / Gegenkathete",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Welches Werkzeug kann Orthogonalität zweier Vektoren prüfen?",
+              "options": [
+                {
+                  "text": "Skalarprodukt",
+                  "correct": true,
+                  "feedback": "Ein Skalarprodukt von 0 zeigt Orthogonalität an."
+                },
+                {
+                  "text": "Mittelwert",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Prozentwert",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Baumdiagramm",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-MA-L2",
+          "title": "Quadratische Funktionen und Wachstum",
+          "duration": 22,
+          "goals": [
+            "Du erkennst quadratische und exponentielle Zusammenhänge.",
+            "Du bestimmst Eigenschaften von Parabeln.",
+            "Du löst passende Gleichungen."
+          ],
+          "explanation": [
+            "Eine quadratische Funktion hat einen Parabelgraphen. Ihre Parameter beeinflussen Öffnung, Streckung und Lage.",
+            "Exponentielle Funktionen beschreiben Prozesse, bei denen ein Wert in gleichen Zeitabständen mit einem Faktor multipliziert wird. In Wpfg. I kommen auch Logarithmen und Potenzen mit rationalen Exponenten hinzu."
+          ],
+          "example": {
+            "title": "Beispiel: f(x) = (x − 2)² + 1",
+            "steps": [
+              "Die Scheitelpunktform zeigt den Scheitel S(2|1).",
+              "Die Parabel ist nach oben geöffnet.",
+              "Der kleinste Funktionswert ist 1."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wo liegt der Scheitelpunkt von f(x) = (x − 3)² + 2?",
+              "options": [
+                {
+                  "text": "(−3|2)",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "(3|2)",
+                  "correct": true,
+                  "feedback": "In der Scheitelpunktform f(x) = (x−d)²+e liegt S(d|e)."
+                },
+                {
+                  "text": "(3|−2)",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "(2|3)",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was beschreibt exponentielles Wachstum?",
+              "options": [
+                {
+                  "text": "In jedem Schritt kommt immer derselbe Betrag hinzu",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "In jedem Schritt wird mit demselben Faktor multipliziert",
+                  "correct": true,
+                  "feedback": "Exponentielles Wachstum bedeutet Multiplikation mit demselben Faktor in gleichen Zeitabständen."
+                },
+                {
+                  "text": "Der Wert bleibt immer gleich",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Der Wert wird zufällig gewählt",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-MA-L3",
+          "title": "Mehrstufige Zufallsexperimente",
+          "duration": 19,
+          "goals": [
+            "Du stellst mehrstufige Experimente als Baumdiagramm dar.",
+            "Du nutzt Pfadregeln.",
+            "Du bestimmst Ereigniswahrscheinlichkeiten."
+          ],
+          "explanation": [
+            "Ein Baumdiagramm zeigt mögliche Ergebnisse Schritt für Schritt.",
+            "Für einen vollständigen Pfad multiplizierst du die Wahrscheinlichkeiten. Wenn mehrere Pfade zum Ereignis gehören, addierst du ihre Pfadwahrscheinlichkeiten."
+          ],
+          "example": {
+            "title": "Beispiel: zweimal eine faire Münze werfen",
+            "steps": [
+              "Für Kopf und Zahl gilt jeweils 1/2.",
+              "Der Pfad Kopf–Kopf hat die Wahrscheinlichkeit 1/2 · 1/2 = 1/4.",
+              "Die Wahrscheinlichkeit für genau einmal Kopf beträgt 1/4 + 1/4 = 1/2."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist die Wahrscheinlichkeit für zweimal Kopf bei zwei fairen Münzwürfen?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "1/4",
+                  "correct": true,
+                  "feedback": "Der Pfad Kopf–Kopf hat die Wahrscheinlichkeit 1/2 · 1/2 = 1/4."
+                },
+                {
+                  "text": "3/4",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "1",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was machst du, wenn mehrere verschiedene Pfade zum Ereignis gehören?",
+              "options": [
+                {
+                  "text": "Pfadwahrscheinlichkeiten addieren",
+                  "correct": true,
+                  "feedback": "Die Wahrscheinlichkeiten der passenden Pfade werden addiert."
+                },
+                {
+                  "text": "Alle Wahrscheinlichkeiten voneinander abziehen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Nur den ersten Pfad beachten",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Ergebnisse sortieren",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
+    },
+    {
+      "id": "BY-RS-10-DE",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Deutsch",
+      "title": "Bayern · Realschule · Klasse 10 · Deutsch",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Deutsch",
+      "status": "official_year_profile_reviewed_with_lernwelt_lessons",
+      "summary": "Das bayerische Profil verlangt eigenständige Redebeiträge, differenzierte Textanalyse, begründete Deutungen sowie formal sichere Texte und reflektierte Mediennutzung.",
+      "organizationNote": "Das Profil beschreibt grundlegende Kompetenzen zum Ende der Jahrgangsstufe 10. LernWelt ergänzt selbst verfasste Übungen.",
+      "domains": [
+        {
+          "title": "1 · Sprechen und Zuhören",
+          "topics": [
+            "Redebeiträge für Vorträge und Diskussionen selbständig planen",
+            "Gespräche im privaten, öffentlichen und beruflichen Rahmen führen",
+            "Längere Hörtexte und Filme auswerten und Stellung beziehen"
+          ]
+        },
+        {
+          "title": "2 · Lesen und Textanalyse",
+          "topics": [
+            "Literarische und pragmatische Texte erschließen",
+            "Inhalt, Aufbau, Gestaltung und Intention untersuchen",
+            "Deutungen mit Fachbegriffen und Textbelegen begründen"
+          ]
+        },
+        {
+          "title": "3 · Schreiben und Sprache",
+          "topics": [
+            "Erzählen, Informieren und Argumentieren sicher einsetzen",
+            "Texte kohärent gliedern und selbständig überarbeiten",
+            "Standard-, Umgangs- und Fachsprache situationsgerecht verwenden"
+          ]
+        },
+        {
+          "title": "4 · Medien und Methoden",
+          "topics": [
+            "Medienbotschaften und ihre Wirkungen beurteilen",
+            "Informationen gezielt recherchieren und auswählen",
+            "Geeignete Präsentations- und Arbeitstechniken anwenden"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-DE-L1",
+          "title": "Eine überzeugende Erörterung schreiben",
+          "duration": 20,
+          "goals": [
+            "Du entwickelst eine klare These.",
+            "Du ordnest Argumente logisch.",
+            "Du formulierst einen begründeten Schluss."
+          ],
+          "explanation": [
+            "Eine Erörterung untersucht eine Streitfrage aus mehreren Perspektiven. Ein Argument besteht aus Behauptung, Begründung und Beispiel oder Beleg.",
+            "Eine gute Gliederung führt vom Einstieg über geordnete Argumente zu einer Schlussfolgerung."
+          ],
+          "example": {
+            "title": "Beispiel: Argument für längere Bibliothekszeiten",
+            "steps": [
+              "Behauptung: Die Schulbibliothek sollte länger geöffnet sein.",
+              "Begründung: Mehr Lernende könnten dort arbeiten.",
+              "Beispiel: Buswartezeiten können zum Lernen genutzt werden."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Reihenfolge ist für ein Argument sinnvoll?",
+              "options": [
+                {
+                  "text": "Behauptung – Begründung – Beispiel",
+                  "correct": true,
+                  "feedback": "Eine Behauptung wird durch Begründung und Beispiel nachvollziehbar."
+                },
+                {
+                  "text": "Beispiel – Schluss – Überschrift",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Zitat – Überschrift – Frage",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Einleitung – Reim – Schluss",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was sollte der Schluss einer Erörterung leisten?",
+              "options": [
+                {
+                  "text": "Die Leitfrage begründet beantworten",
+                  "correct": true,
+                  "feedback": "Der Schluss bündelt die Abwägung und beantwortet die Leitfrage."
+                },
+                {
+                  "text": "Ein neues Hauptargument beginnen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Einleitung wortgleich wiederholen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Gegenargumente verschweigen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-DE-L2",
+          "title": "Literarische Texte und Medien analysieren",
+          "duration": 21,
+          "goals": [
+            "Du untersuchst Inhalt, Aufbau und Gestaltung.",
+            "Du belegst Deutungen mit Textstellen.",
+            "Du nutzt passende Fachbegriffe."
+          ],
+          "explanation": [
+            "Bei literarischen Texten untersuchst du Figuren, Handlung, Perspektive, Sprache und Wirkung. Bei Sachtexten stehen These, Argumentation, Informationsauswahl und Absicht im Mittelpunkt.",
+            "Zitate und genaue Verweise helfen, deine Deutung zu belegen. Fachbegriffe sollen präzise verwendet werden."
+          ],
+          "example": {
+            "title": "Beispiel: Eine Textstelle deuten",
+            "steps": [
+              "Beobachtung: Die Figur antwortet nur mit kurzen Sätzen.",
+              "Beleg: Wörtliche Rede aus der Textstelle.",
+              "Deutung: Die knappen Antworten können Distanz oder Unsicherheit zeigen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was ist ein Textbeleg?",
+              "options": [
+                {
+                  "text": "Eine passende Stelle aus dem Text, die eine Aussage stützt",
+                  "correct": true,
+                  "feedback": "Ein Textbeleg zeigt, worauf eine Deutung gestützt wird."
+                },
+                {
+                  "text": "Eine frei erfundene Behauptung",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Seitenzahl des ganzen Buchs",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Ein Eindruck ohne Textbezug",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Welche Frage hilft bei der Analyse eines Sachtextes?",
+              "options": [
+                {
+                  "text": "Welche These wird vertreten und wie wird sie begründet?",
+                  "correct": true,
+                  "feedback": "These, Argumentation und Belege sind zentrale Analysepunkte."
+                },
+                {
+                  "text": "Wie viele Buchstaben hat die Überschrift?",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Welche Farbe hat das Papier?",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Wie schnell kann man abschreiben?",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
+    },
+    {
+      "id": "BY-RS-10-EN",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Englisch",
+      "title": "Bayern · Realschule · Klasse 10 · Englisch",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Englisch",
+      "status": "official_year_profile_reviewed_with_lernwelt_lessons",
+      "summary": "Das bayerische Profil beschreibt Englisch-Kompetenzen auf Niveau B1+ des GER: anspruchsvollere Hör- und Lesetexte, Diskussionen, Präsentationen, längere Texte, Sprachmittlung und interkulturelle Kompetenz.",
+      "organizationNote": "Die Anforderungen gelten zum Ende der Jahrgangsstufe 10. LernWelt-Einheiten sind selbst formulierte Übungsangebote.",
+      "domains": [
+        {
+          "title": "1 · Hör- und Leseverstehen",
+          "topics": [
+            "Längere Hör- und Hörsehtexte zu breiteren Themen verstehen",
+            "Sachtexte, Zeitungskommentare und formelle Briefe erschließen",
+            "Literarische Texte in Inhalt und Struktur erfassen"
+          ]
+        },
+        {
+          "title": "2 · Sprechen und Schreiben",
+          "topics": [
+            "Alltägliche und berufliche Gespräche führen",
+            "Freie, adressatenbezogene Präsentationen halten",
+            "Beschwerdebriefe, E-Mails, Blogeinträge und Rezensionen verfassen",
+            "Standpunkte mit Pro- und Contra-Gründen ausdrücken"
+          ]
+        },
+        {
+          "title": "3 · Sprachmittlung und Interkulturalität",
+          "topics": [
+            "Aussagen sinngemäß zwischen Deutsch und Englisch übertragen",
+            "Wichtige Passagen zusammenfassen",
+            "Kulturelle Kommunikationsmuster respektvoll berücksichtigen"
+          ]
+        },
+        {
+          "title": "4 · Medien und Lernstrategien",
+          "topics": [
+            "Bilder und Medienbeiträge detailliert kommentieren",
+            "Informationen selbständig recherchieren",
+            "Typische Fehler analysieren und Feedback nutzen"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-EN-L1",
+          "title": "Complex reading and listening",
+          "duration": 19,
+          "goals": [
+            "You identify main ideas and important details.",
+            "You understand the structure of demanding texts.",
+            "You use context to infer unfamiliar words."
+          ],
+          "explanation": [
+            "For longer texts, identify the topic and the writer's purpose. Then look for the main idea of each paragraph and supporting details.",
+            "You do not need to translate every word. Context and linking words often help you understand unfamiliar vocabulary."
+          ],
+          "example": {
+            "title": "Example: identifying the writer's view",
+            "steps": [
+              "Read the introduction to identify the topic.",
+              "Find phrases that show the writer's opinion.",
+              "Check which examples or facts support the opinion."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Which strategy is most useful when reading a complex article?",
+              "options": [
+                {
+                  "text": "Translate every word immediately",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Identify the main idea and supporting details",
+                  "correct": true,
+                  "feedback": "The main idea and supporting details help you understand the text as a whole."
+                },
+                {
+                  "text": "Read only the headline",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Ignore linking words",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "What does „however“ usually signal?",
+              "options": [
+                {
+                  "text": "A contrast",
+                  "correct": true,
+                  "feedback": "However introduces a contrast."
+                },
+                {
+                  "text": "A reason",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "A time sequence",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "A result",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-EN-L2",
+          "title": "Formal writing: complaint letters and reviews",
+          "duration": 20,
+          "goals": [
+            "You write clear, well-structured texts.",
+            "You adapt tone and vocabulary to the reader.",
+            "You support opinions with reasons and examples."
+          ],
+          "explanation": [
+            "Formal writing uses a suitable greeting, a clear purpose, precise information and a polite closing. A complaint letter explains the problem and states what solution is expected.",
+            "A review describes the subject, evaluates important aspects and supports the judgement with examples."
+          ],
+          "example": {
+            "title": "Example: a short formal complaint",
+            "steps": [
+              "State when and where the problem occurred.",
+              "Explain the problem clearly and factually.",
+              "Ask politely for a reasonable solution."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Which sentence is most appropriate in a formal complaint?",
+              "options": [
+                {
+                  "text": "Give me my money back now!",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "I would appreciate a replacement or a refund.",
+                  "correct": true,
+                  "feedback": "The sentence is polite, clear and appropriate for a formal letter."
+                },
+                {
+                  "text": "This is totally rubbish.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Hey, fix it.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "What should a review include?",
+              "options": [
+                {
+                  "text": "A description, an evaluation and supporting reasons",
+                  "correct": true,
+                  "feedback": "A review combines description and justified evaluation."
+                },
+                {
+                  "text": "Only the title",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Only a list of names",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Unrelated personal information",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-EN-L3",
+          "title": "Discussion, mediation and intercultural communication",
+          "duration": 19,
+          "goals": [
+            "You take part in longer discussions.",
+            "You summarise key information when mediating.",
+            "You respond respectfully in intercultural situations."
+          ],
+          "explanation": [
+            "In a discussion, listen carefully, respond to other views and explain your position with reasons.",
+            "Mediation means transferring the important meaning, not translating every word. Select key points and express them clearly."
+          ],
+          "example": {
+            "title": "Example: summarising information",
+            "steps": [
+              "Identify the main message.",
+              "Select the details relevant to the listener.",
+              "Explain them naturally in the other language."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "What is the main aim of mediation?",
+              "options": [
+                {
+                  "text": "Word-for-word translation",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Transfer the relevant meaning for another person",
+                  "correct": true,
+                  "feedback": "Mediation transfers relevant meaning in a way that fits the listener."
+                },
+                {
+                  "text": "Change the original opinion",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Leave out all key information",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Which phrase helps you disagree politely?",
+              "options": [
+                {
+                  "text": "You're completely wrong.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "I understand your point; however, I see it differently.",
+                  "correct": true,
+                  "feedback": "The phrase acknowledges the other view and states disagreement respectfully."
+                },
+                {
+                  "text": "Be quiet.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "That's stupid.",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
+    },
+    {
+      "id": "BY-RS-10-BIO",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Biologie",
+      "title": "Bayern · Realschule · Klasse 10 · Biologie",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Biologie",
+      "status": "official_year_profile_reviewed_with_lernwelt_lessons",
+      "summary": "Das bayerische Jahrgangsstufenprofil setzt Schwerpunkte auf selbständige biologische Untersuchungen, Genetik, molekulare und zelluläre Grundlagen sowie die sachliche Diskussion ethischer Fragen.",
+      "organizationNote": "Die Themen sind Kompetenzen zum Ende der Jahrgangsstufe 10. Die LernWelt-Inhalte sind redaktionelle Lernhilfen.",
+      "domains": [
+        {
+          "title": "1 · Erkenntnisgewinnung",
+          "topics": [
+            "Biologische Untersuchungen selbständig planen und durchführen",
+            "Beobachtungen strukturiert dokumentieren und auswerten",
+            "Fachsprache und Medien zur Darstellung nutzen"
+          ]
+        },
+        {
+          "title": "2 · Genetik und Zellbiologie",
+          "topics": [
+            "Molekulare und zelluläre Strukturen beschreiben",
+            "Grundlagen der Genetik erklären",
+            "Biotechnologische Anwendungen sachlich beurteilen"
+          ]
+        },
+        {
+          "title": "3 · Verantwortung und Bewertung",
+          "topics": [
+            "Ethische Fragen der Gentechnik anhand von Kriterien diskutieren",
+            "Unterschiedliche Perspektiven und Folgen berücksichtigen",
+            "Begründete Handlungsoptionen entwickeln"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-BIO-L1",
+          "title": "DNA, Gene und Chromosomen",
+          "duration": 20,
+          "goals": [
+            "Du unterscheidest DNA, Gene und Chromosomen.",
+            "Du erklärst, wie genetische Information organisiert ist."
+          ],
+          "explanation": [
+            "Die DNA enthält Erbinformation. Ein Gen ist ein Abschnitt der DNA, der eine bestimmte Information trägt.",
+            "DNA ist im Zellkern in Chromosomen organisiert. Gene beeinflussen Merkmale, wirken aber häufig zusammen mit Umweltbedingungen."
+          ],
+          "example": {
+            "title": "Beispiel: vom Gen zum Merkmal",
+            "steps": [
+              "Die DNA enthält die genetische Information.",
+              "Ein Gen ist ein bestimmter DNA-Abschnitt.",
+              "Die Information kann zur Herstellung eines Proteins beitragen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Was ist ein Gen?",
+              "options": [
+                {
+                  "text": "Ein Abschnitt der DNA mit Erbinformation",
+                  "correct": true,
+                  "feedback": "Ein Gen ist ein Abschnitt der DNA."
+                },
+                {
+                  "text": "Ein vollständiges Organ",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Eine Zellmembran",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Ein einzelnes Chromosom",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Wo ist DNA in einer menschlichen Körperzelle hauptsächlich organisiert?",
+              "options": [
+                {
+                  "text": "Im Zellkern in Chromosomen",
+                  "correct": true,
+                  "feedback": "Die Erbinformation liegt größtenteils im Zellkern und ist in Chromosomen organisiert."
+                },
+                {
+                  "text": "In der Zellwand",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "In den Ribosomen allein",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Im Blutplasma frei verteilt",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-BIO-L2",
+          "title": "Zellen und Proteine",
+          "duration": 20,
+          "goals": [
+            "Du beschreibst wichtige Zellbestandteile.",
+            "Du erklärst, wie Proteine biologische Funktionen erfüllen."
+          ],
+          "explanation": [
+            "Der Zellkern enthält Erbinformation, Ribosomen stellen Proteine her und die Zellmembran regelt den Stoffaustausch.",
+            "Proteine bestehen aus Aminosäuren und übernehmen viele Funktionen, zum Beispiel als Enzyme oder Baustoffe."
+          ],
+          "example": {
+            "title": "Beispiel: Proteinherstellung",
+            "steps": [
+              "Die Information eines Gens wird in eine RNA-Kopie übertragen.",
+              "Ribosomen lesen die Information.",
+              "Eine Aminosäurekette entsteht und faltet sich zu einem Protein."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Zellstruktur stellt Proteine her?",
+              "options": [
+                {
+                  "text": "Ribosom",
+                  "correct": true,
+                  "feedback": "Ribosomen sind der Ort der Proteinherstellung."
+                },
+                {
+                  "text": "Zellwand",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Vakuole",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Zellmembran",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Aus welchen Grundbausteinen bestehen Proteine?",
+              "options": [
+                {
+                  "text": "Aminosäuren",
+                  "correct": true,
+                  "feedback": "Proteine bestehen aus Aminosäuren."
+                },
+                {
+                  "text": "Fettsäuren",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Glucosemolekülen allein",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Mineralsalzen",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
+    },
+    {
+      "id": "BY-RS-10-CHE",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Chemie",
+      "title": "Bayern · Realschule · Klasse 10 · Chemie",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Chemie",
+      "status": "official_year_profile_reviewed_with_track_specific_lernwelt_lessons",
+      "summary": "Das bayerische Jahrgangsstufenprofil unterscheidet Chemie nach Wahlpflichtfächergruppe. Zentrale Themen sind Säure-Base-Konzepte, Kohlenstoff und organische Verbindungen sowie fachlich begründete Bewertungen.",
+      "organizationNote": "Wpfg. I und Wpfg. II/III sind im Original getrennt. Das LernWelt-Profil zeigt die Teilbereiche getrennt, ohne die Wahlpflichtfächergruppen gleichzusetzen.",
+      "domains": [
+        {
+          "title": "Wahlpflichtfächergruppe I",
+          "topics": [
+            "Säuren und alkalische Lösungen bewerten",
+            "Kohlenstoff als Grundbaustein organischer Verbindungen",
+            "Fotosynthese und organische Stoffe",
+            "Grundlegende Reaktionstypen organischer Moleküle",
+            "Biomoleküle, Kunststoffe und Silikone"
+          ]
+        },
+        {
+          "title": "Wahlpflichtfächergruppen II/III",
+          "topics": [
+            "Naturwissenschaftliche Fragestellungen entwickeln",
+            "Stoffeigenschaften und chemische Bindungen untersuchen",
+            "Beobachtungen fachsprachlich dokumentieren",
+            "Chemische Reaktivität anhand von Modellen erklären"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-CHE-L1",
+          "title": "Säuren, Basen und pH-Wert",
+          "duration": 20,
+          "goals": [
+            "Du unterscheidest saure und alkalische Lösungen.",
+            "Du beschreibst das Donator-Akzeptor-Konzept nach Brønsted.",
+            "Du deutest den pH-Wert."
+          ],
+          "explanation": [
+            "Nach Brønsted geben Säuren Protonen ab und Basen nehmen Protonen auf. Bei einer Säure-Base-Reaktion wird ein Proton übertragen.",
+            "Der pH-Wert beschreibt, wie sauer oder alkalisch eine wässrige Lösung ist."
+          ],
+          "example": {
+            "title": "Beispiel: Protonenübertragung",
+            "steps": [
+              "Eine Säure gibt ein Proton ab.",
+              "Eine Base nimmt dieses Proton auf.",
+              "Es entstehen die zugehörigen Teilchen."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie verhält sich eine Brønsted-Säure?",
+              "options": [
+                {
+                  "text": "Sie gibt ein Proton ab",
+                  "correct": true,
+                  "feedback": "Eine Brønsted-Säure ist ein Protonendonator."
+                },
+                {
+                  "text": "Sie nimmt immer Elektronen auf",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Sie gibt Neutronen ab",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Sie bleibt unverändert",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was zeigt der pH-Wert an?",
+              "options": [
+                {
+                  "text": "Den Säure- oder Basencharakter einer wässrigen Lösung",
+                  "correct": true,
+                  "feedback": "Der pH-Wert ordnet wässrige Lösungen nach ihrem Säure- bzw. Basencharakter ein."
+                },
+                {
+                  "text": "Die Masse eines Stoffes",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Temperatur allein",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Die Dichte eines Festkörpers",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-CHE-L2",
+          "title": "Kohlenstoff und organische Verbindungen",
+          "duration": 20,
+          "goals": [
+            "Du beschreibst Kohlenstoff als Grundbaustein organischer Verbindungen.",
+            "Du kennst Beispiele für Biomoleküle."
+          ],
+          "explanation": [
+            "Kohlenstoff kann stabile Bindungen mit sich selbst und anderen Elementen eingehen. Deshalb gibt es sehr viele organische Verbindungen.",
+            "Kohlenhydrate, Fette und Proteine sind wichtige Biomoleküle. Ihre Bausteine und Eigenschaften unterscheiden sich."
+          ],
+          "example": {
+            "title": "Beispiel: Biomoleküle",
+            "steps": [
+              "Kohlenhydrate bestehen aus Zuckerbausteinen.",
+              "Proteine bestehen aus Aminosäuren.",
+              "Fette enthalten unter anderem Glycerin und Fettsäuren."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welcher Stoff gehört zu den Proteinen?",
+              "options": [
+                {
+                  "text": "Ein Enzym",
+                  "correct": true,
+                  "feedback": "Enzyme sind Proteine, die biologische Reaktionen katalysieren."
+                },
+                {
+                  "text": "Wasser",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Kochsalz",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Sauerstoff",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was ist ein typischer Grundbaustein von Proteinen?",
+              "options": [
+                {
+                  "text": "Aminosäure",
+                  "correct": true,
+                  "feedback": "Proteine sind aus Aminosäuren aufgebaut."
+                },
+                {
+                  "text": "Glucose",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Glycerin allein",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Kohlenstoffdioxid",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
+    },
+    {
+      "id": "BY-RS-10-PHY",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "gradeFrom": 10,
+      "gradeTo": 10,
+      "gradeLabel": "Jahrgangsstufe 10",
+      "subject": "Physik",
+      "title": "Bayern · Realschule · Klasse 10 · Physik",
+      "officialUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "sourceName": "LehrplanPLUS Bayern – Jahrgangsstufenprofil Realschule 10 · Physik",
+      "status": "official_year_profile_reviewed_with_track_specific_lernwelt_lessons",
+      "summary": "Das Jahrgangsstufenprofil behandelt selbständige Experimente, Mechanik, Elektrizitätslehre, Energie, Atom- und Kernphysik; die Anforderungen unterscheiden sich nach Wahlpflichtfächergruppe.",
+      "organizationNote": "Wpfg. I und Wpfg. II/III sind eigenständige Anforderungsprofile. Die Zusammenfassung hält differenzierte Schwerpunkte sichtbar.",
+      "domains": [
+        {
+          "title": "Wahlpflichtfächergruppe I",
+          "topics": [
+            "Experimente zu Mechanik und Elektrizitätslehre planen und auswerten",
+            "Größengleichungen zu Bewegungen und Stromkreisen nutzen",
+            "Messgenauigkeit und Ausgleichskurven berücksichtigen",
+            "Atom- und Kernmodelle zur Erklärung physikalischer Phänomene nutzen",
+            "Energieformen und Auswirkungen von Energieträgern beurteilen"
+          ]
+        },
+        {
+          "title": "Wahlpflichtfächergruppen II/III",
+          "topics": [
+            "Experimente zu Mechanik und Elektrizitätslehre planen",
+            "Messwerte numerisch und grafisch auswerten",
+            "Versuchsqualität und Messgenauigkeit beurteilen",
+            "Energie und physikalische Modelle fachsprachlich erklären"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "BY-RS-10-PHY-L1",
+          "title": "Mechanik: Bewegung und Messwerte",
+          "duration": 20,
+          "goals": [
+            "Du beschreibst Bewegungen mit physikalischen Größen.",
+            "Du wertest Messwerte aus.",
+            "Du beurteilst die Genauigkeit von Ergebnissen."
+          ],
+          "explanation": [
+            "Eine Bewegung lässt sich mit Strecke, Zeit und Geschwindigkeit beschreiben. Bei gleichförmiger Bewegung gilt v = s/t.",
+            "Messwerte haben eine begrenzte Genauigkeit. Wiederholte Messungen und grafische Darstellungen helfen, zuverlässige Aussagen zu gewinnen."
+          ],
+          "example": {
+            "title": "Beispiel: Durchschnittsgeschwindigkeit",
+            "steps": [
+              "Eine Strecke beträgt 120 m.",
+              "Die benötigte Zeit beträgt 20 s.",
+              "v = 120 m / 20 s = 6 m/s."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Ein Körper legt 100 m in 20 s zurück. Wie groß ist seine Durchschnittsgeschwindigkeit?",
+              "options": [
+                {
+                  "text": "2 m/s",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "5 m/s",
+                  "correct": true,
+                  "feedback": "v = s/t = 100/20 = 5 m/s."
+                },
+                {
+                  "text": "20 m/s",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "100 m/s",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Warum wiederholt man Messungen?",
+              "options": [
+                {
+                  "text": "Um Zufallsschwankungen besser einschätzen zu können",
+                  "correct": true,
+                  "feedback": "Wiederholte Messungen helfen, Streuung und Messunsicherheit einzuschätzen."
+                },
+                {
+                  "text": "Damit alle Werte gleich werden",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Damit man Einheiten weglassen kann",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Damit die Messung länger dauert",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BY-RS-10-PHY-L2",
+          "title": "Elektrizität und Energie",
+          "duration": 21,
+          "goals": [
+            "Du beschreibst Stromkreise mit physikalischen Größen.",
+            "Du nutzt Zusammenhänge zwischen Spannung, Stromstärke und Widerstand.",
+            "Du deutest Energieumwandlungen."
+          ],
+          "explanation": [
+            "Für einen ohmschen Widerstand gilt U = R · I.",
+            "Energie kann übertragen und umgewandelt werden. Ein Energiekonzept hilft, technische Anwendungen und ihre Folgen für Umwelt und Gesellschaft zu beurteilen."
+          ],
+          "example": {
+            "title": "Beispiel: Ohmsches Gesetz",
+            "steps": [
+              "Der Widerstand beträgt 4 Ω.",
+              "Die Stromstärke beträgt 2 A.",
+              "U = R · I = 4 · 2 = 8 V."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Beziehung beschreibt das Ohmsche Gesetz?",
+              "options": [
+                {
+                  "text": "U = R · I",
+                  "correct": true,
+                  "feedback": "Für einen ohmschen Widerstand gilt U = R · I."
+                },
+                {
+                  "text": "U = R + I",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "U = R / I²",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "U = I − R",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            },
+            {
+              "question": "Was bedeutet Energieerhaltung?",
+              "options": [
+                {
+                  "text": "Energie wird umgewandelt oder übertragen, aber nicht aus dem Nichts erzeugt",
+                  "correct": true,
+                  "feedback": "Die Gesamtenergie bleibt erhalten; sie kann ihre Form oder ihren Ort ändern."
+                },
+                {
+                  "text": "Energie verschwindet immer vollständig",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Energie entsteht bei jeder Messung neu",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                },
+                {
+                  "text": "Energie ist dasselbe wie Masse",
+                  "correct": false,
+                  "feedback": "Prüfe die Regel und den Rechenweg noch einmal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceChecked": "2026-12-03"
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 23,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik; Sachsen · Grundschule · Klasse 3 · Mathematik; Bremen · Oberschule · Mathematik · verbindliche Standards am Ende der Jahrgangsstufe 6; zusätzlich: Baden-Württemberg · Grundschule · Mathematik · Klassen 1/2 und 3/4; Mecklenburg-Vorpommern · Grundschule · Mathematik · Schuleingangsphase und Jahrgangsstufen 3 und 4; Schleswig-Holstein · Grundschule · Mathematik · Eingangsphase und Jahrgangsstufen 3/4; Rheinland-Pfalz · Grundschule · Mathematik · Erwartungshorizonte Ende Schuljahr 2 und 4; Niedersachsen · Grundschule · Mathematik · Klassen 1–4.",
-    "profilesWithInteractiveLernWeltLessons": 20,
-    "totalInteractiveLessons": 98,
+    "officialSchoolSpecificProfiles": 33,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik; Saarland · Gymnasium G9 · Klassenstufen 5–6 · Mathematik; Berlin · Grundschule · Klasse 5 (C–D) und Klasse 6 (D, teilweise E) · Mathematik; Brandenburg · Grundschule · Jahrgangsstufen 5–6 (D) · Mathematik; Nordrhein-Westfalen · Realschule · Doppeljahrgangsstufe 5–6 · Mathematik; Schleswig-Holstein · Gymnasium · Klassenstufen 5–6 · Mathematik; Sachsen · Grundschule · Klasse 3 · Mathematik; Bremen · Oberschule · Mathematik · verbindliche Standards am Ende der Jahrgangsstufe 6; zusätzlich: Baden-Württemberg · Grundschule · Mathematik · Klassen 1/2 und 3/4; Mecklenburg-Vorpommern · Grundschule · Mathematik · Schuleingangsphase und Jahrgangsstufen 3 und 4; Schleswig-Holstein · Grundschule · Mathematik · Eingangsphase und Jahrgangsstufen 3/4; Rheinland-Pfalz · Grundschule · Mathematik · Erwartungshorizonte Ende Schuljahr 2 und 4; Niedersachsen · Grundschule · Mathematik · Klassen 1–4.; Schwerpunkt-Ausbau: Nordrhein-Westfalen · Realschule · Mathematik und Deutsch · Doppeljahrgangsstufen 7/8 und 9/10; Bayern · Realschule · Klasse 10 · Mathematik, Deutsch, Englisch, Biologie, Chemie und Physik.",
+    "profilesWithInteractiveLernWeltLessons": 30,
+    "totalInteractiveLessons": 124,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
-    "rule": "Nur die exakt dokumentierte Schulform, Stufe und das ausgewiesene Jahrgangsband anzeigen. Gemeinsame Bänder, Stufen und Erwartungshorizonte nicht künstlich auf Einzelklassen aufteilen. Keine Inhalte anderer Schulformen als Ersatz verwenden."
+    "rule": "Gemeinsame Doppeljahrgangsstufen als solche bewahren. Wahlpflichtfächergruppen getrennt sichtbar halten. Nur die exakt dokumentierte Schulform, Stufe und das ausgewiesene Jahrgangsband anzeigen; keine Inhalte anderer Schulformen als Ersatz verwenden."
   }
 }
