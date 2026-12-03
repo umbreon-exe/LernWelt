@@ -172,3 +172,10 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - **Aktueller Fachlehrplan Mathematik 2025:** Der aktualisierte sächsische Plan berücksichtigt die KMK-Bildungsstandards 2022 und trat am 01.08.2025 in Kraft. Er weist die Klassenstufe 3 separat aus; die Schuleingangsphase 1/2 ist ein gemeinsames Jahrgangsband.
 - Das Klasse-3-Profil enthält sechs Lernmodule mit insgesamt 18 Aufgaben: Zahlen bis 1 000, Addition/Subtraktion und Multiplikation/Division, Geometrie und Körper, Geld/Länge/Zeit/Masse sowie Diagramme, Kombinatorik und Zufall.
 - Die Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ wird laut Lehrplan in alle Lernbereiche integriert und nicht als eigenständiger Lernbereich behandelt. LernWelt übernimmt das so.
+
+
+## Bremen – Oberschule Mathematik (Stand 03.12.2026)
+
+- **Bildungsplan Mathematik Oberschule 5–10, Stand August 2026:** Verbindliche Standards werden am Ende der Klassenstufen 6, 8 und 10 ausgewiesen. Am Ende der Klasse 6 gibt es ein gemeinsames Anforderungsniveau; G-/E-Niveaus werden erst für die Endpunkte 8 und 10 beschrieben.
+- Das LernWelt-Profil bildet ausschließlich das Ende der Jahrgangsstufe 6 ab. Es umfasst sieben Module: natürliche Zahlen/Teilbarkeit, Brüche, Dezimalzahlen, Größen/Maßstab, Figuren/Körper/Winkel, Flächen/Quader und Daten/Zufall.
+- Die genaue Unterrichtsreihenfolge innerhalb des Doppeljahrgangs 5/6 bleibt dem schulinternen Curriculum überlassen. Die Lernmodule sind daher als Übungsfolge und nicht als amtlich festgelegte Reihenfolge gekennzeichnet.
