@@ -157,3 +157,11 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - Der Lehrplan formuliert Kompetenzerwartungen ausdrücklich bis zum Ende der Doppeljahrgangsstufe **5/6** und unterscheidet vier Inhaltsfelder: Arithmetik/Algebra, Funktionen, Geometrie und Stochastik.
 - LernWelt hat dazu ein eigenes Profil für **Nordrhein-Westfalen · Realschule · Mathematik · Klassen 5–6** mit sieben interaktiven Modulen und jeweils drei Aufgaben angelegt.
 - Das Profil bleibt ein gemeinsames Jahrgangsband 5/6. Es behauptet nicht, dass alle Inhalte genau in Klasse 5 oder genau in Klasse 6 behandelt werden müssen.
+
+
+## Schleswig-Holstein – Gymnasium Mathematik (Stand 03.12.2026)
+
+- **Fachanforderungen Mathematik Sekundarstufe I/II, 2. überarbeitete Auflage Juni 2024:** gilt für Gemeinschaftsschulen und Gymnasien; ab Schuljahr 2024/25 aufwachsend.
+- Für Jahrgang 5/6 sind natürliche Zahlen, positive Bruchzahlen und Dezimalzahlen, Grundgrößen, Rechteckflächen, Quader-Volumen, einfache Zuordnungen, Grundgeometrie, Symmetrie, Konstruktionen, statistische Erhebungen, einfache kombinatorische Fragen und einstufige Zufallsexperimente ausgewiesen.
+- Das genaue Timing und die Reihenfolge innerhalb des Jahrgangsbandes werden durch das schulinterne Fachcurriculum festgelegt. LernWelt zeigt daher bewusst das gemeinsame Band 5/6 und behauptet nicht, die Inhalte auf Klasse 5 oder Klasse 6 zu verteilen.
+- Fünf interaktive Lernmodule mit Lernzielen, Erklärungen, Beispielen und je drei Übungsaufgaben sind ergänzt.
