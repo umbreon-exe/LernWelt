@@ -1,0 +1,555 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-03",
+  "academicYear": "2026/27",
+  "title": "Offizielles Lehrplan- und Bildungsplan-Quellenregister Deutschland",
+  "purpose": "Zentrale Recherchegrundlage für LernWelt. Das Register weist die offiziellen Landesportale, geprüfte Fach-/Stufen-Einstiegsseiten, Schulformen und aktuelle Gültigkeitshinweise aus.",
+  "scopeAndLimitations": [
+    "Alle 16 Bundesländer besitzen einen offiziellen Einstieg zu ihren Lehrplänen, Bildungsplänen, Rahmenplänen, Fachanforderungen oder curricularen Vorgaben.",
+    "Die Einträge sind ein Quellen- und Dokumentenregister. Sie bedeuten nicht, dass bereits jedes einzelne PDF vollständig ausgewertet oder jedes LernWelt-Thema einem Fachlehrplan zugeordnet wurde.",
+    "Die Lehrpläne sind je nach Land unterschiedlich organisiert: nach Schulform, Fach, Jahrgang, Doppeljahrgang, Niveaustufe, Kurs, Bildungsgang oder Kompetenzstufe.",
+    "Bei neueren und älteren Fassungen sind Inkrafttreten, Übergangsregelungen und Eintrittsjahrgänge einzeln zu prüfen. Entwürfe und historische Fassungen sind nicht als geltende Pläne zu verwenden.",
+    "Berufliche Bildung, Förderschulen, zweite Bildungswege und besondere Bildungsgänge werden erfasst, soweit die offiziellen Portale dazu eigene curriculare Dokumente bereitstellen."
+  ],
+  "kmkOverview": {
+    "title": "KMK – Übersicht Bildungs-/Lehrpläne der Länder",
+    "url": "https://www.kmk.org/downloads-dokumente/rechtsvorschriften-/-lehrplaene/uebersicht-lehrplaene.html",
+    "stand": "Oktober 2026",
+    "role": "Offizieller Wegweiser zu den Landesportalen; ersetzt keinen einzelnen Landeslehrplan."
+  },
+  "states": [
+    {
+      "state": "Baden-Württemberg",
+      "portalName": "Bildungspläne BW",
+      "officialPortalUrl": "https://www.bildungsplaene-bw.de/,Lde/Startseite",
+      "schoolForms": [
+        "Grundschule",
+        "Werkrealschule",
+        "Hauptschule",
+        "Realschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Sonderpädagogisches Bildungs- und Beratungszentrum",
+        "Berufliche Schule"
+      ],
+      "frameworkStructure": "Grundschule Klassen 1–4; weiterführende allgemeinbildende Schulen Klassen 5–13; die Zuordnung innerhalb Sek I hängt vom jeweiligen gemeinsamen bzw. schulartspezifischen Fachplan ab.",
+      "schoolYear2026_27": "Für einzelne V3.0-Fachpläne (z. B. Physik und AES) gilt: Inkrafttreten 01.08.2026; erstmalige Anwendung auf bestimmte Eintrittsjahrgänge 2026/27. Vor Nutzung Fach und Eintrittsjahr prüfen.",
+      "overviewNote": "Bildungspläne 2016 für Grundschule und weiterführende Schulen; mehrere Fachpläne V3.0 gelten seit 01.08.2026 mit Übergangsregeln für bestimmte Jahrgänge.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Ministerium: Bildungspläne & Geltung",
+          "url": "https://km.baden-wuerttemberg.de/de/schule/allgemeine-informationen-1/bildungsplaene"
+        },
+        {
+          "label": "Gemeinsamer Bildungsplan Sek I – Fachpläne",
+          "url": "https://www.bildungsplaene-bw.de/,Lde/Startseite/BP2016BW_ALLG/32179355"
+        },
+        {
+          "label": "Inkrafttreten & Übergangsregeln",
+          "url": "https://www.bildungsplaene-bw.de/,Lde/32504781"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Bayern",
+      "portalName": "ISB / LehrplanPLUS",
+      "officialPortalUrl": "https://www.isb.bayern.de/lehrplan/lehrplan/",
+      "schoolForms": [
+        "Grundschule",
+        "Mittelschule",
+        "Realschule",
+        "Gymnasium",
+        "Wirtschaftsschule",
+        "Förderschule",
+        "Berufsschule",
+        "Berufsfachschule",
+        "Fachoberschule",
+        "Berufsoberschule"
+      ],
+      "frameworkStructure": "Die Datenbank bietet u. a. Grundschule, Mittelschule, Förderschule, Realschule, Gymnasium, Wirtschaftsschule, Fachoberschule und Berufsoberschule.",
+      "schoolYear2026_27": "LehrplanPLUS wurde zum Schuljahr 2026/27 technisch/gestalterisch überarbeitet. Bei jedem Eintrag die ausgewählte Schulart, Jahrgangsstufe und Fachlehrplan-Version sichern.",
+      "overviewNote": "LehrplanPLUS bietet getrennte Fachlehrpläne nach Schulart, Fach und Jahrgangsstufe; berufliche Bildungsgänge sind ebenfalls zu berücksichtigen.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "LehrplanPLUS – Schularten & Fachlehrpläne",
+          "url": "https://www.lehrplanplus.bayern.de/schulart"
+        },
+        {
+          "label": "LehrplanPLUS – Fachlehrplan finden",
+          "url": "https://www.lehrplanplus.bayern.de/"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Berlin",
+      "portalName": "Rahmenlehrpläne Berlin",
+      "officialPortalUrl": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/",
+      "schoolForms": [
+        "Grundschule",
+        "Integrierte Sekundarschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufliche Schule / OSZ"
+      ],
+      "frameworkStructure": "Rahmenlehrpläne für Jahrgangsstufen 1–10 sowie gesonderte Vorgaben für die gymnasiale Oberstufe (in der Regel Jahrgänge 11–13, Bildungsgang beachten).",
+      "schoolYear2026_27": "Für die gemeinsame Oberstufe Berlin/Brandenburg wurden neue Fachteile Geografie, Geschichte, Philosophie und Politische Bildung ab Schuljahr 2026/27 beginnend mit der Einführungsphase eingeführt.",
+      "overviewNote": "Rahmenlehrplan 1–10 und gymnasiale Oberstufe getrennt. Schulform- und sonderpädagogische Sonderregelungen beachten.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Rahmenlehrplan 1–10 (Berlin/Brandenburg)",
+          "url": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/jahrgangsstufen-1-10/"
+        },
+        {
+          "label": "Gymnasiale Oberstufe – Rahmenlehrpläne",
+          "url": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Brandenburg",
+      "portalName": "Bildungsserver Berlin-Brandenburg",
+      "officialPortalUrl": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/",
+      "schoolForms": [
+        "Grundschule",
+        "Oberschule",
+        "Gesamtschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufliche Schule"
+      ],
+      "frameworkStructure": "Gemeinsamer Rahmenlehrplan 1–10; Oberstufe und berufliche Bildung besitzen zusätzliche bzw. landesspezifische Vorgaben.",
+      "schoolYear2026_27": "In der gymnasialen Oberstufe sind 2026/27 neue Fachteile für Geografie, Geschichte, Philosophie und Politische Bildung wirksam. Die Einführungs- und Qualifikationsphase getrennt abbilden.",
+      "overviewNote": "Gemeinsamer Rahmenlehrplan 1–10 mit Berlin; für Brandenburg gelten zusätzliche landesspezifische Umsetzungen und eigene Oberstufen-Curricula.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Rahmenlehrplan 1–10 (Berlin/Brandenburg)",
+          "url": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/jahrgangsstufen-1-10/"
+        },
+        {
+          "label": "Gymnasiale Oberstufe Brandenburg – gültige Curricula",
+          "url": "https://bildungsserver.berlin-brandenburg.de/curricula-gost-bb"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Bremen",
+      "portalName": "Landesinstitut für Schule Bremen",
+      "officialPortalUrl": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene-21942",
+      "schoolForms": [
+        "Grundschule",
+        "Oberschule",
+        "Gymnasium",
+        "Förderzentrum",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Primarstufe/Elementarbereich 0–10; Sek I nach Oberschule und Gymnasium; Sek II allgemeinbildend und berufsbildend.",
+      "schoolYear2026_27": "Ab 2025/26 gelten in der Primarstufe neue Bildungspläne 0–10 für mehrere Fächer. Neue 2026er Pläne sind in Primarstufe und Sek I veröffentlicht; Englisch Sek I war auf der geprüften Unterseite noch als in Überarbeitung gekennzeichnet. Entwurfsfassungen nicht als gültig behandeln.",
+      "overviewNote": "Bildungspläne sind kompetenzorientiert und nach Primarstufe, Sek I, allgemeinbildender und berufsbildender Sek II gegliedert.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Primarstufe / Elementarbereich",
+          "url": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene/primarstufe-elementarbereich-21952"
+        },
+        {
+          "label": "Sekundarstufe I – Oberschule & Gymnasium",
+          "url": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene/sekundarbereich-i-21953"
+        },
+        {
+          "label": "Sekundarstufe II – allgemeinbildend",
+          "url": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene/sekundarbereich-ii-allgemeinbildend-21954"
+        },
+        {
+          "label": "Sekundarstufe II – berufsbildend",
+          "url": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene/sekundarbereich-ii-berufsbildend-21955"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Hamburg",
+      "portalName": "Hamburger Bildungspläne",
+      "officialPortalUrl": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene",
+      "schoolForms": [
+        "Grundschule",
+        "Stadtteilschule",
+        "Gymnasium",
+        "Sonderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Grundschule; Stadtteilschule Jahrgangsstufen 5–11; Gymnasium Sekundarstufe I; Studienstufe für Stadtteilschule und Gymnasium.",
+      "schoolYear2026_27": "Grundschule und Studienstufe traten am 01.08.2023 in Kraft; Bildungspläne Stadtteilschule 5–11 und Gymnasium Sek I wurden 2023/24 gestaffelt eingeführt (weitere Rahmenpläne ab 01.08.2024).",
+      "overviewNote": "Geltende Bildungspläne für Grundschule, Stadtteilschule 5–11, Gymnasium Sek I und Studienstufe/Oberstufe.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Bildungsplan Grundschule",
+          "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-grundschule-122924"
+        },
+        {
+          "label": "Bildungsplan Stadtteilschule 5–11",
+          "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/stadtteilschule-2022-122976"
+        },
+        {
+          "label": "Bildungsplan Gymnasium Sek I",
+          "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942"
+        },
+        {
+          "label": "Bildungsplan gymnasiale Oberstufe / Studienstufe",
+          "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Hessen",
+      "portalName": "Hessen: Kerncurricula & Lehrpläne",
+      "officialPortalUrl": "https://kultus.hessen.de/schulsystem/bildungsstandards-kerncurricula-und-lehrplaene/lehrplaene",
+      "schoolForms": [
+        "Grundschule",
+        "Hauptschule",
+        "Realschule",
+        "Mittelstufenschule",
+        "Gesamtschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufliche Schule"
+      ],
+      "frameworkStructure": "Grundschule; Hauptschule; Realschule; Gymnasium G8/G9; Integrierte Gesamtschule; gymnasiale Oberstufe; berufliche Schulen.",
+      "schoolYear2026_27": "Das Land weist darauf hin, dass Primarstufe/Sek I-Fachlehrpläne dort greifen, wo kein schulisches Curriculum beschlossen ist; Kerncurricula und schulinterne Curricula sind zusätzlich maßgeblich. Gymnasium G8 und G9 getrennt erfassen, auch wenn bestimmte Fachlehrpläne gemeinsam gelten.",
+      "overviewNote": "Kerncurricula, Bildungsstandards, ältere Fachlehrpläne und schulinterne Curricula müssen gemeinsam berücksichtigt werden. Ein Plan von 2002 ist nicht automatisch alleinige Unterrichtsvorgabe.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Lehrpläne und Jahrgangs-/Schulformübersicht",
+          "url": "https://kultus.hessen.de/schulsystem/bildungsstandards-kerncurricula-und-lehrplaene/lehrplaene"
+        },
+        {
+          "label": "Lehrpläne Hauptschule – Fächer",
+          "url": "https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene/Lehrplaene/Hauptschule"
+        },
+        {
+          "label": "Lehrpläne Realschule – Fächer",
+          "url": "https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene/Lehrplaene/Realschule"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "portalName": "Rahmenpläne MV",
+      "officialPortalUrl": "https://www.bildung-mv.de/unterricht/rahmenplaene/",
+      "schoolForms": [
+        "Grundschule",
+        "Regionale Schule",
+        "Gesamtschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufliche Schule"
+      ],
+      "frameworkStructure": "Allgemeinbildende Fächer, berufliche Bildungsgänge und Förderschulen; Fachpläne beschreiben Inhalte und Kompetenzen je Klassenstufe.",
+      "schoolYear2026_27": "Das Land veröffentlicht eine Übersicht der geplanten/überarbeiteten Fachrahmenpläne für 2025/26, 2026/27 und 2027/28. Für jedes Fach ist der konkrete aktuelle Veröffentlichungsstand einzeln zu prüfen.",
+      "overviewNote": "Rahmenpläne liegen getrennt für allgemeinbildende Fächer, berufliche Bildungsgänge und Förderschulen vor. Überarbeitungsplan für mehrere Schuljahre beachten.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Rahmenpläne – Gesamtübersicht",
+          "url": "https://www.bildung-mv.de/unterricht/rahmenplaene/index.html"
+        },
+        {
+          "label": "Rahmenpläne allgemeinbildende Fächer",
+          "url": "https://bildung-mv.de/unterricht/rahmenplaene/rahmenplaene-fuer-die-allgemein-bildenden-faecher/"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Niedersachsen",
+      "portalName": "Niedersachsen: CuVo / Vorgaben",
+      "officialPortalUrl": "https://bildungsportal-niedersachsen.de/allgemeinbildung/vorgaben",
+      "schoolForms": [
+        "Grundschule",
+        "Hauptschule",
+        "Realschule",
+        "Oberschule",
+        "Gesamtschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Curriculare Vorgaben für allgemeinbildende Schulen; berufliche Schulformen besitzen eigene Regelungen und Datenbestände.",
+      "schoolYear2026_27": "Pro Fach, Schulform und Geltungsbereich die genehmigte Fassung sowie Hinweise zur Umsetzung prüfen; Zusatzmaterialien und Empfehlungen nicht mit verbindlichen Lehrplänen verwechseln.",
+      "overviewNote": "Die CuVo-Datenbank bündelt Kerncurricula, Rahmenrichtlinien und curriculare Vorgaben. Rechtsverbindlich sind laut Land die genehmigten Druckfassungen.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Vorgaben & Einstieg in die CuVo-Datenbank",
+          "url": "https://bildungsportal-niedersachsen.de/allgemeinbildung/vorgaben"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "portalName": "Lehrplannavigator NRW",
+      "officialPortalUrl": "https://lehrplannavigator.nrw.de/",
+      "schoolForms": [
+        "Grundschule",
+        "Hauptschule",
+        "Realschule",
+        "Sekundarschule",
+        "Gesamtschule",
+        "Gymnasium",
+        "PRIMUS-Schule",
+        "Förderschule",
+        "Berufskolleg"
+      ],
+      "frameworkStructure": "Grundschule, verschiedene Schulformen der Sek I, Gymnasium/Gesamtschule Sek II, Förderschule, Berufskolleg und Weiterbildungskolleg.",
+      "schoolYear2026_27": "Der Erlass vom 18.07.2024 setzt stufenübergreifende Richtlinien ab 01.08.2025 für Grundschule, Förderschule, Hauptschule, Realschule, Gesamtschule, Sekundarschule, Gymnasium, Weiterbildungskollegs und gymnasiale Oberstufe fest. Fachbezogene Lehrpläne separat zuordnen.",
+      "overviewNote": "Lehrpläne nach Primarstufe, Schulform, Fach und Stufe. Neue stufenübergreifende Richtlinien gelten seit 01.08.2025; Fachlehrpläne separat prüfen.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Lehrplannavigator – offizielle Lehrpläne",
+          "url": "https://lehrplannavigator.nrw.de/"
+        },
+        {
+          "label": "BASS – stufenübergreifende Richtlinien, Erlass 2024",
+          "url": "https://bass.schule.nrw/20085.htm"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "portalName": "Lehrpläne Rheinland-Pfalz",
+      "officialPortalUrl": "https://bildung.rlp.de/lehrplaene",
+      "schoolForms": [
+        "Grundschule",
+        "Realschule plus",
+        "Integrierte Gesamtschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Grundschule, Hauptschule/Arbeitslehre in einzelnen älteren Plänen, Realschule plus, IGS, Gymnasium, Förderschule und Sekundarstufe II.",
+      "schoolYear2026_27": "Bei einzelnen Dokumenten sind gestaffelte Startjahre und Neufassungen ab 01.08.2026 ausgewiesen. Für jedes Suchergebnis Status und Klassen-/Kursbereich prüfen.",
+      "overviewNote": "Offizielle Datenbank filterbar nach Stichwort, Schulart und Fach. Die Trefferliste enthält mehrere Fassungen und Gültigkeitsangaben; nicht pauschal jedes Dokument als aktuell übernehmen.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Lehrplan-Datenbank – 123 Einträge",
+          "url": "https://bildung.rlp.de/lehrplaene/"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Saarland",
+      "portalName": "Lehrpläne Saarland",
+      "officialPortalUrl": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene",
+      "schoolForms": [
+        "Grundschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufliche Schule"
+      ],
+      "frameworkStructure": "Grundschule, Förderschule, Gymnasium (G8/G9), Gemeinschaftsschule, GOS sowie weitere berufliche und besondere Bildungsgänge.",
+      "schoolYear2026_27": "Viele neue Lehrpläne der Gemeinschaftsschule sind als Fassungen 2025/2026 veröffentlicht; Grundschul-Lehrpläne für Deutsch, Mathematik und Sport enthalten Fassungen ab 01.08.2026. Beim Gymnasium G8/G9 getrennte Dokumentenpfade beachten.",
+      "overviewNote": "Sehr detaillierte Einzelseiten nach Schulform/Fach. G8 und G9, Kurs- und Niveaustufen sowie jahrgangsübergreifende Teile getrennt halten.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Alle Lehrpläne – Schulformen und Bildungsgänge",
+          "url": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene"
+        },
+        {
+          "label": "Grundschule – Fächer und Lehrplandokumente",
+          "url": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/grundschule.lehrplaene"
+        },
+        {
+          "label": "Gemeinschaftsschule – Lehrpläne Sek I",
+          "url": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gemeinschaftsschule.lehrplaene"
+        },
+        {
+          "label": "Gymnasium – Lehrpläne G8/G9",
+          "url": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Sachsen",
+      "portalName": "Sächsische Lehrplan-Datenbank",
+      "officialPortalUrl": "https://www.schulportal.sachsen.de/lplandb/",
+      "schoolForms": [
+        "Grundschule",
+        "Oberschule",
+        "Gymnasium",
+        "Gemeinschaftsschule",
+        "Förderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Allgemeinbildende Schulen und berufliche Schulen; Querschnittsmaterialien zusätzlich separat.",
+      "schoolYear2026_27": "In der Datenbank den Bereich Allgemeinbildende Schulen oder Berufsbildende Schulen und danach Schulart/Fach wählen. Lehrplan, Arbeitsmaterial, Stundentafel und nur intern sichtbare digitale Module nicht verwechseln.",
+      "overviewNote": "Dynamische Datenbank für allgemeinbildende Schulen sowie Lehrpläne, Arbeitsmaterialien und Stundentafeln beruflicher Schulen; digitale Module sind teils nur für Lehrkräfte zugänglich.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Lehrplan-Datenbank – Suche nach Schulart/Fach",
+          "url": "https://www.schulportal.sachsen.de/lplandb/"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "portalName": "LISA: Lehrpläne",
+      "officialPortalUrl": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien",
+      "schoolForms": [
+        "Grundschule",
+        "Sekundarschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Schulformbezogene Lehrplanpfade für Grundschule, Förderschule, Sekundarschule, Gemeinschaftsschule, Gymnasium und berufsbildende Schulen.",
+      "schoolYear2026_27": "Die Übersichtsseite verweist ausdrücklich auf aktuell gültige Dokumente und trennt Grundschule, Förderschule, Sekundarschule, Gemeinschaftsschule, Gymnasium und berufsbildenden Bereich.",
+      "overviewNote": "LISA verweist die aktuell gültigen Lehrpläne, Bildungsstandards und niveaubestimmenden Aufgaben schulformbezogen auf den Bildungsserver.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "LISA – offizielle Übersicht",
+          "url": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+        },
+        {
+          "label": "Grundschule – Lehrplan",
+          "url": "https://www.bildung-lsa.de/informationsportal/unterricht/grundschule/schulformbezogene_informationen/lehrplan.htm"
+        },
+        {
+          "label": "Sekundarschule – Lehrplan",
+          "url": "https://www.bildung-lsa.de/informationsportal/unterricht/sekundarschule/schulformbezogene_informationen/lehrplan.htm"
+        },
+        {
+          "label": "Gymnasium – Lehrplan",
+          "url": "https://www.bildung-lsa.de/informationsportal/unterricht/gymnasium/schulformbezogene_informationen/lehrplan.htm"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "portalName": "Fachanforderungen SH",
+      "officialPortalUrl": "https://fachportal.lernnetz.de/sh/fachanforderungen.html",
+      "schoolForms": [
+        "Grundschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Förderzentrum",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Grundschule sowie Sekundarstufe I/II an Gemeinschaftsschulen und Gymnasien; Förderunterricht mit eigenem Förderlehrplan; berufliche Fachanforderungen in eigenem Portal.",
+      "schoolYear2026_27": "Die Ergänzung Medienkompetenz, 2. Auflage 2024, gilt seit 01.08.2024 für alle Schulstufen. Die Seite kennzeichnet ältere Lehrpläne ausdrücklich als historisch; berufliche Bildung ist getrennt.",
+      "overviewNote": "Fachanforderungen und Leitfäden für allgemeinbildende Schulen; berufsbildende Schulen haben ein eigenes Lehrplanportal. Historische Lehrpläne im selben Webauftritt sind nicht als aktuell zu verwenden.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Fachanforderungen & Leitfäden – allgemeinbildende Schulen",
+          "url": "https://fachportal.lernnetz.de/sh/fachanforderungen.html"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    },
+    {
+      "state": "Thüringen",
+      "portalName": "Thüringer Lehrpläne",
+      "officialPortalUrl": "https://www.schulportal-thueringen.de/lehrplaene",
+      "schoolForms": [
+        "Grundschule",
+        "Regelschule",
+        "Gemeinschaftsschule",
+        "Gymnasium",
+        "Förderschule",
+        "Berufsbildende Schule"
+      ],
+      "frameworkStructure": "Grundschule, Regelschule, Gemeinschaftsschule, Gymnasium, Förderschule und berufsbildende Schulen; Fachlehrpläne können in Doppeljahrgangsstufen bzw. Bildungsgangniveaus organisiert sein.",
+      "schoolYear2026_27": "Die 2025/26-Übersicht dokumentiert gestaffelte Gültigkeit; einzelne neue Entwurfsfassungen und Doppeljahrgangsstufen sind erkennbar. Für das aktuelle Schuljahr 2026/27 muss die neueste Gültigkeitsübersicht erneut geprüft werden.",
+      "overviewNote": "Das Schulportal führt Lehrpläne nach Fach, Schulart und Geltungsbereich. Neue Lehrpläne wurden ab 2025/26 teilweise gestaffelt eingeführt; Doppeljahrgangsstufen beachten.",
+      "verifiedOfficialEntryPages": [
+        {
+          "label": "Thüringer Schulportal – Lehrpläne",
+          "url": "https://www.schulportal-thueringen.de/lehrplaene"
+        },
+        {
+          "label": "Übersicht verbindlicher Lehrplanvorgaben (2025/26)",
+          "url": "https://www.schulportal-thueringen.de/get-data/cb0fc796-40e8-4305-b4d6-fbae88bdefa4/Uebersicht_Gueltigkeit_Lehrplaene.pdf"
+        }
+      ],
+      "portalInventoryStatus": "official_portal_and_entry_pages_verified",
+      "individualDocumentExtractionStatus": "not_yet_exhaustive",
+      "lessonToCurriculumMappingStatus": "not_verified_for_all_subject_school_grade_combinations"
+    }
+  ],
+  "nationalReferences": [
+    {
+      "title": "KMK – Bildungsstandards Deutsch Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf",
+      "scope": "Länderübergreifende Standards für Ende Primarbereich; ergänzen Landeslehrpläne."
+    },
+    {
+      "title": "KMK – Bildungsstandards Deutsch ESA/MSA",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Deutsch.pdf",
+      "scope": "Länderübergreifende Standards für Abschlussniveaus; ersetzen keine Fachlehrpläne."
+    }
+  ],
+  "requiredDocumentRecordFields": [
+    "Bundesland",
+    "Schulform/Bildungsgang",
+    "Fach",
+    "Klassenstufe oder Stufenband",
+    "Niveau/Kurs/Zweig, soweit ausgewiesen",
+    "Originaltitel und Original-URL",
+    "Dokumenttyp (Lehrplan, Rahmenplan, Bildungsplan, Fachanforderung, Kerncurriculum)",
+    "Fassung/Version und Veröffentlichungsdatum",
+    "Inkrafttreten und Übergangsregelungen",
+    "Kompetenzbereich/Lernfeld und konkrete Inhaltsreferenz",
+    "Prüfdatum und Verifikationsstatus"
+  ],
+  "verificationStatuses": [
+    "portal_link_confirmed",
+    "document_found",
+    "subject_level_checked",
+    "school_type_and_grade_checked",
+    "verified",
+    "needs_review",
+    "outdated",
+    "draft_not_in_force"
+  ],
+  "noSubstitutionRule": "Keine Übernahme eines Themas aus einem anderen Bundesland, einer anderen Schulform, einem anderen Jahrgang oder einem anderen Kursniveau als Ersatz für einen fehlenden Originallehrplan."
+}
