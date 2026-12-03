@@ -1277,7 +1277,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   function updateGateStatus(){
     const state=gateState.value,school=gateSchool.value,grade=gateGrade.value;
     if(!state||!school||!grade){gateStatus.className='gate-status';gateStatus.textContent='Wähle alle drei Angaben. Danach prüft LernWelt, ob genau für diese Kombination bereits Lehrplanthemen eingepflegt sind.';return;}
-    const matches=profiles().filter(x=>x.state===state&&x.schoolType===canonicalSchool(school)&&x.grade===Number(grade));
+    const matches=profiles().filter(x=>x.state===state&&x.schoolType===canonicalSchool(school)&&profileMatchesGrade(x,grade));
     const subjects=[...new Set(matches.map(x=>x.subject))];
     if(matches.length){gateStatus.className='gate-status has-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind aktuell '+subjects.length+' Fach/Fächer mit geprüften Lehrplanthemen verfügbar: '+subjects.join(', ')+'.';}
     else{gateStatus.className='gate-status no-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind für das Schuljahr 2026/27 noch keine passenden Original-Lehrplanprofile eingepflegt. Allgemeine Lernmodule oder Themen anderer Klassen und Schulformen bleiben ausgeblendet.';}
