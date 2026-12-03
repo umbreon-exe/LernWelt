@@ -144,6 +144,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .curriculum-fold li{font-size:.87rem;color:#526b7e;line-height:1.45}
 
 /* Einstieg: erst passendes Schulprofil wählen */
+body:not(.profile-unlocked) .nav{display:none!important}
 .school-gate{max-width:1180px;margin:18px auto 28px;padding:26px 30px;background:linear-gradient(125deg,#fffefa,#f0fbff 60%,#effaf2);border:1px solid #dcebf0;border-radius:26px;box-shadow:0 14px 36px #37577816}
 .gate-head h1{font-size:clamp(1.7rem,3.8vw,2.7rem);line-height:1.08;letter-spacing:-.045em;margin:10px 0}
 .gate-head p{max-width:850px;margin:8px 0 18px;color:#5d7184}
@@ -811,6 +812,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   document.querySelectorAll('.side-nav a[href="#profil"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showGate();}));
   document.querySelectorAll('.side-nav a[href="#missionen"],.side-nav a[href="#lernplan"],.side-nav a[href="#werkzeuge"],.side-nav a[href="#lehrplan-kompass"],.side-nav a[href="#quellen"]').forEach(a=>a.classList.add('lw-profile-scoped-hidden'));
   document.querySelectorAll('.nav a[href="#lernplan"],.nav a[href="#quellen"]').forEach(a=>a.classList.add('lw-profile-scoped-hidden'));
+  document.querySelectorAll('.mobile-dock a[href="#lernplan"],.mobile-dock a[href="#lehrplan-kompass"],.mobile-dock a[href="#werkzeuge"]').forEach(a=>a.classList.add('lw-profile-scoped-hidden'));
   ['missionen','lernplan','werkzeuge','lehrplan-kompass','quellen'].forEach(id=>$(id)?.classList.add('lw-profile-scoped-hidden'));
 
   function renderSubjectsStrict(){
