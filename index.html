@@ -1164,10 +1164,15 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
 
   const SCHOOL_CURRICULA=Array.isArray(window.LW_SCHOOL_CURRICULA)?window.LW_SCHOOL_CURRICULA:[];
 
+  function profileMatchesGrade(item,grade){
+    const from=Number(item.gradeFrom??item.grade);
+    const to=Number(item.gradeTo??item.grade);
+    return Number.isFinite(from)&&Number.isFinite(to)&&Number(grade)>=from&&Number(grade)<=to;
+  }
   function curriculumProfileFor(subject){
     const p=app.profile||{};
     const school=p.school==='Mittelschule'?'Mittelschule (Regelklasse)':p.school;
-    return SCHOOL_CURRICULA.find(x=>x.state===p.state&&x.schoolType===school&&x.grade===Number(p.grade)&&x.subject===subject)||null;
+    return SCHOOL_CURRICULA.find(x=>x.state===p.state&&x.schoolType===school&&profileMatchesGrade(x,p.grade)&&x.subject===subject)||null;
   }
   function renderSchoolSpecificCurriculum(){
     if(!$('compassResult'))return;
@@ -1176,7 +1181,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     const school=selectedSchool==='Mittelschule'?'Mittelschule (Regelklasse)':selectedSchool;
     const grade=Number($('compassGrade').value);
     const subject=$('compassSubject').value;
-    const item=SCHOOL_CURRICULA.find(x=>x.state===state&&x.schoolType===school&&x.grade===grade&&x.subject===subject);
+    const item=SCHOOL_CURRICULA.find(x=>x.state===state&&x.schoolType===school&&profileMatchesGrade(x,grade)&&x.subject===subject);
     const count=SCHOOL_CURRICULA.length;
     if(!item){
       const st=STATE_DATA.find(x=>x.name===state);
@@ -1193,7 +1198,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     $('compassResult').innerHTML=
       '<div class="toolbar" style="justify-content:space-between;align-items:flex-start"><div><span class="tag">✅ Offizielle Quelle ausgewertet</span><h3 style="margin:8px 0 2px">'+safeText(item.title)+'</h3><p class="tiny muted">'+item.domains.reduce((n,d)=>n+d.topics.length,0)+' gegliederte Themenpunkte · Quelle: '+safeText(item.sourceName)+'</p></div><span class="status">Schulartspezifisch</span></div>'+
       '<p class="tiny">'+safeText(item.summary)+'</p>'+
-      '<div class="notice tiny" style="margin:12px 0">Diese Liste gehört nur zu <b>'+safeText(item.state)+' · '+safeText(item.schoolType)+' · Klasse '+item.grade+' · '+safeText(item.subject)+'</b>. Andere Schularten erhalten eine andere Liste. Die Inhalte sind knapp zusammengefasst, nicht wortgetreu kopiert.</div>'+
+      '<div class="notice tiny" style="margin:12px 0">Diese Liste gehört nur zu <b>'+safeText(item.state)+' · '+safeText(item.schoolType)+' · '+safeText(item.gradeLabel||('Klasse '+item.grade))+' · '+safeText(item.subject)+'</b>. Andere Schularten erhalten eine andere Liste. Die Inhalte sind knapp zusammengefasst, nicht wortgetreu kopiert.</div>'+
       '<input id="curriculumTopicSearch" class="searchbox" type="search" placeholder="Einzelthema suchen …" aria-label="Lehrplanthemen durchsuchen" style="margin:4px 0 12px">'+
       '<div id="curriculumDomainList">'+areas+'</div>'+
       '<p class="tiny muted" style="margin-top:12px">Quelle: <a href="'+item.officialUrl+'" target="_blank" rel="noopener">'+safeText(item.sourceName)+' ↗</a> · Stand der Auswertung: 02.12.2026</p>';
@@ -1259,7 +1264,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   const profiles=()=>Array.isArray(window.LW_SCHOOL_CURRICULA)?window.LW_SCHOOL_CURRICULA:[];
   const exactProfiles=()=>{
     const p=app.profile||{};
-    return profiles().filter(x=>x.state===p.state&&x.schoolType===canonicalSchool(p.school)&&x.grade===Number(p.grade));
+    return profiles().filter(x=>x.state===p.state&&x.schoolType===canonicalSchool(p.school)&&profileMatchesGrade(x,p.grade));
   };
   const statePortal=()=>STATE_DATA.find(x=>x.name===gateState.value);
   function fillGateSchools(selected){
@@ -1324,7 +1329,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     }
     $('subjectGrid').innerHTML=available.map(item=>{
       const points=item.domains.reduce((n,d)=>n+d.topics.length,0);
-      return '<article class="card subject-card"><div><div class="top"><span class="emoji">📘</span><span class="chip">Offizielle Quelle geprüft</span></div><h3>'+safeText(item.subject)+'</h3><p>'+safeText(item.summary)+'</p><div class="topic-meta"><span class="topic-stage">'+points+' Lehrplanthemen</span><span class="topic-stage">Klasse '+item.grade+'</span></div></div><button class="btn soft" data-verified-subject="'+safeText(item.subject)+'">Lehrplanthemen öffnen →</button></article>';
+      return '<article class="card subject-card"><div><div class="top"><span class="emoji">📘</span><span class="chip">Offizielle Quelle geprüft</span></div><h3>'+safeText(item.subject)+'</h3><p>'+safeText(item.summary)+'</p><div class="topic-meta"><span class="topic-stage">'+points+' Lehrplanthemen</span><span class="topic-stage">'+safeText(item.gradeLabel||('Klasse '+item.grade))+'</span></div></div><button class="btn soft" data-verified-subject="'+safeText(item.subject)+'">Lehrplanthemen öffnen →</button></article>';
     }).join('');
     document.querySelectorAll('[data-verified-subject]').forEach(button=>button.addEventListener('click',()=>openVerifiedSubject(button.dataset.verifiedSubject)));
   }
