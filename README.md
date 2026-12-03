@@ -179,3 +179,12 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - **Bildungsplan Mathematik Oberschule 5–10, Stand August 2026:** Verbindliche Standards werden am Ende der Klassenstufen 6, 8 und 10 ausgewiesen. Am Ende der Klasse 6 gibt es ein gemeinsames Anforderungsniveau; G-/E-Niveaus werden erst für die Endpunkte 8 und 10 beschrieben.
 - Das LernWelt-Profil bildet ausschließlich das Ende der Jahrgangsstufe 6 ab. Es umfasst sieben Module: natürliche Zahlen/Teilbarkeit, Brüche, Dezimalzahlen, Größen/Maßstab, Figuren/Körper/Winkel, Flächen/Quader und Daten/Zufall.
 - Die genaue Unterrichtsreihenfolge innerhalb des Doppeljahrgangs 5/6 bleibt dem schulinternen Curriculum überlassen. Die Lernmodule sind daher als Übungsfolge und nicht als amtlich festgelegte Reihenfolge gekennzeichnet.
+
+
+## Aktueller Ausbau – 03.12.2026
+
+- Die schulartspezifische Sammlung umfasst jetzt 23 Profile. Davon enthalten 20 Profile interaktive LernWelt-Module mit insgesamt 98 Lektionen.
+- Neu ausgewertet und ergänzt wurden Mathematik-Profile für Baden-Württemberg (Klassen 1/2 und 3/4), Mecklenburg-Vorpommern (Schuleingangsphase sowie Jahrgangsstufen 3 und 4), Schleswig-Holstein (Eingangsphase und Jahrgangsstufen 3/4), Rheinland-Pfalz (Kompetenzerwartungen am Ende des 2. und 4. Schuljahres) und Niedersachsen (Grundschulband 1–4).
+- Jahrgangsbänder, Schuleingangsphasen und Kompetenz-Erwartungshorizonte werden so angezeigt, wie sie im Originalplan organisiert sind. Die niedersächsische Übersichtsseite erläutert fünf Leitideen; LernWelt behauptet dort keine nicht belegte Verteilung auf Einzelklassen.
+- Erklärungen, Beispiele und Multiple-Choice-Übungen sind redaktionell von LernWelt verfasst. Die Lehrplan-Themen und Gültigkeitsinformationen verweisen auf die offiziellen Originalquellen.
+- **Noch nicht vollständig:** Das sind gezielte, geprüfte Erweiterungen – keine vollständige Abdeckung aller Kombinationen aus 16 Bundesländern, sämtlichen Schulformen, Fächern und Jahrgängen. Nicht eingepflegte Profile bleiben sichtbar als „Originalprüfung offen“ und erhalten keine Inhalte anderer Schularten als Ersatz.
