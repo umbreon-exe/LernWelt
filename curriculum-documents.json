@@ -27,7 +27,7 @@
     "statesCoveredCount": 16,
     "documentsWithTopicOutline": 17,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 9,
+    "profilesWithInteractiveLernWeltLessons": 10,
     "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 61
+    "totalInteractiveLessons": 68
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -293,31 +293,49 @@
         "7-8 G/E",
         "9-10 G/E"
       ],
-      "documentTitle": "Bildungsplan Mathematik – Oberschule 5–10",
+      "documentTitle": "Bildungsplan Mathematik Oberschule Bremen 5–10",
       "documentType": "Bildungsplan",
       "version": "Stand 08/2026",
       "effectiveFrom": "2026-08-01",
       "officialPdfUrl": "https://www.lis.bremen.de/sixcms/media.php/13/20260801_%20Mathematik%20BP%20OS_final_Druck.pdf",
       "pageCount": 47,
       "sourceChecked": "2026-12-03",
-      "status": "official_pdf_reviewed_topics_extracted",
-      "organization": "Modules are distributed across double-grade bands; G/E differentiation from grade 7/8. The official document describes end-of-grade standards at 6, 8 and 10.",
+      "status": "official_current_primary_plan_end_grade6_standards_reviewed_with_lernwelt_units",
+      "organization": "Bildungsplan für die Oberschule, gültig für Jahrgänge 5–10. Verbindliche Standards werden am Ende der Jahrgangsstufen 6, 8 und 10 überprüft; Ende Klasse 6 auf einem Niveau, Ende 8/10 auf G- und E-Niveau. Reihenfolge der Module ist schulintern festzulegen.",
       "learningAreas": [
         "Arithmetik/Algebra",
         "Geometrie",
-        "Stochastik",
-        "Funktionale Zusammenhänge"
+        "Funktionale Zusammenhänge",
+        "Stochastik"
       ],
       "extractedExamples": [
-        "Natürliche Zahlen, Brüche, Dezimalzahlen, Größen",
-        "Rationale Zahlen, Prozentrechnung, Terme und Gleichungen",
-        "Formen in Ebene und Raum, Winkel, geometrische Abbildungen",
-        "Daten, Zufall und funktionale Zusammenhänge"
+        "Natürliche Zahlen, Grundrechenarten, Rechenstrategien und Rechengesetze, Runden, Teilbarkeitsregeln 2/3/5/10/25 und Primzahlen",
+        "Brüche darstellen, gemischte Zahlen umwandeln, gleichwertige Brüche, vergleichen, addieren/subtrahieren und mit natürlichen Zahlen multiplizieren",
+        "Dezimalzahlen darstellen und addieren, subtrahieren, multiplizieren und durch natürliche Zahlen dividieren; Prozentdarstellungen mit Brüchen verbinden",
+        "Größen umwandeln und schätzen: Längen, Flächen, Volumina, Gewichte, Zeit und Geld",
+        "Trapez, Drachenviereck, Raute, Prisma, Pyramide, Zylinder, Kegel; Körpernetze; Winkel; Koordinatensystem, Verschieben und Spiegeln",
+        "Umfang/Fläche von Rechtecken und zusammengesetzten Figuren; Oberfläche und Volumen von Quadern",
+        "Maßstab und Zeit-Weg-Diagramme",
+        "Befragungen, Ur-/Strichlisten, Ranglisten, Häufigkeitstabellen und Säulen-/Balkendiagramme; Median, Spannweite, arithmetisches Mittel; Laplace-Wahrscheinlichkeiten"
       ],
-      "sourceEvidence": "Official PDF contents and module list; exact distribution by stage must be taken from the original module table.",
+      "sourceEvidence": "Offizielle 47-seitige PDF-Fassung, Stand 08/2026. Vorbemerkung weist verbindliche Standards am Ende der Jahrgangsstufen 6, 8 und 10 aus; Ende 6 ein Anspruchsniveau. Kapitel 3.2.1 auf Druckseiten 19–25 enthält die Kompetenzerwartungen für Ende Klasse 6.",
       "citations": [
         "turn212954view1",
         "turn398069view1"
+      ],
+      "officialHtmlUrl": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene/sekundarbereich-i-21953",
+      "sourceRefs": [
+        "turn370104view0",
+        "turn357225view0",
+        "turn954254view0",
+        "turn954254view1",
+        "turn808612view1",
+        "turn808612view2",
+        "turn954254view2",
+        "turn808612view3",
+        "turn808612view4",
+        "turn954254view3",
+        "turn954254view4"
       ]
     },
     {
