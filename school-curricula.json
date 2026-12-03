@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "generatedAt": "2026-12-03",
   "title": "Schulartspezifische Lehrplan-Datensätze",
-  "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile werden nur für ihre ausdrücklich ausgewiesene Kombination freigeschaltet.",
-  "caution": "Aktuell sind vier exakte Profile vorhanden: Bayern Englisch Klasse 5 (Mittelschule Regelklasse, Realschule, Gymnasium) sowie Bayern Mathematik Klasse 5 (Realschule). Alle übrigen Länder-, Schulart-, Fach- und Jahrgangskombinationen bleiben offen, bis ihre Originalquellen separat geprüft wurden.",
+  "description": "Exakte, schulart- und jahrgangsgebundene Lehrplanprofile aus geprüften offiziellen Landesquellen, ergänzt um selbst verfasste interaktive Lernmodule. Profile mit Doppeljahrgangsstufen bewahren das amtliche Jahrgangsband.",
+  "caution": "Aktuell existieren vier exakte Einzeljahrgang-Profile für Bayern Klasse 5 (Englisch: Mittelschule Regelklasse, Realschule, Gymnasium; Mathematik: Realschule) sowie ein Doppeljahrgangsprofil Sachsen-Anhalt Grundschule Schuljahrgänge 3–4 Mathematik. Andere Bundesländer, Schularten, Fächer und Klassen bleiben offen, bis ihre Originaldokumente individuell erfasst wurden.",
   "profiles": [
     {
       "id": "BY-GYM-5-ENG",
@@ -1116,14 +1116,690 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ST-GS-3-4-MA",
+      "state": "Sachsen-Anhalt",
+      "schoolType": "Grundschule",
+      "gradeFrom": 3,
+      "gradeTo": 4,
+      "gradeLabel": "Schuljahrgänge 3–4",
+      "subject": "Mathematik",
+      "title": "Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik",
+      "officialUrl": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Mathe_LT_01082026.pdf",
+      "sourceName": "Fachlehrplan Mathematik Grundschule Sachsen-Anhalt · Stand 01.08.2026",
+      "status": "official_primary_plan_reviewed_topics_extracted_with_lernwelt_units",
+      "summary": "Der gültige Fachlehrplan für die Schuljahrgänge 3/4 umfasst fünf Inhaltsbereiche. LernWelt bietet sechs aufeinander aufbauende Übungseinheiten mit Erklärungen, Beispielen und Aufgaben.",
+      "domains": [
+        {
+          "title": "1 · Zahl und Operation",
+          "topics": [
+            "Zahlen bis 1 000 000 lesen, schreiben, vergleichen und ordnen",
+            "Das Stellenwertsystem verstehen und Zahlen additiv oder multiplikativ zerlegen",
+            "Zahlbeziehungen, Teiler und Vielfache entdecken",
+            "Teilbarkeit mit 2, 3, 5, 10 und 100 sowie mithilfe der Quersumme untersuchen",
+            "Zahlen auf Zehner, Hunderter und größere Stellen runden",
+            "Zahlen in weiteren Systemen darstellen, etwa römisch oder binär",
+            "Grundrechenarten verstehen, ausführen und in Sachaufgaben nutzen"
+          ]
+        },
+        {
+          "title": "2 · Raum und Form",
+          "topics": [
+            "Räumliche Beziehungen mithilfe von Plänen und Ansichten erkennen",
+            "Baupläne, Körpernetze und verschiedene Ansichten untersuchen",
+            "Geometrische Figuren und Körper erkennen, benennen und zeichnen",
+            "Trapez, Parallelogramm, Zylinder, Pyramide und Kegel kennenlernen",
+            "Geraden, Strecken, parallele und senkrechte Geraden unterscheiden",
+            "Rechte Winkel, Umfang, Flächeninhalt und Rauminhalt beschreiben",
+            "Achsensymmetrie erkennen und Figuren spiegeln",
+            "Figuren maßstabsgerecht vergrößern und verkleinern"
+          ]
+        },
+        {
+          "title": "3 · Muster, Strukturen und funktionaler Zusammenhang",
+          "topics": [
+            "Arithmetische und geometrische Muster erkennen und entwickeln",
+            "Gesetzmäßigkeiten und Strukturen beschreiben und nutzen",
+            "Gleichheit mathematischer Ausdrücke prüfen",
+            "Einfache Algorithmen und altersgerechte Formen des Programmierens erkunden",
+            "Funktionale Beziehungen zwischen Größen erkennen und in Tabellen darstellen",
+            "Einfache Sachaufgaben zu proportionalen Zusammenhängen lösen"
+          ]
+        },
+        {
+          "title": "4 · Größen und Messen",
+          "topics": [
+            "Längen, Zeitspannen, Geldwerte und Massen vergleichen und ordnen",
+            "Einheiten für Längen, Zeit, Hohlmaße und Massen umrechnen",
+            "Flächeninhalte und Volumina vergleichen und bestimmen",
+            "Messvorgänge planen und Messgeräte sachgerecht nutzen",
+            "Größen schätzen und Ergebnisse auf Plausibilität prüfen",
+            "Sachaufgaben mit Größen auch unter Nutzung von Dezimalzahlen lösen"
+          ]
+        },
+        {
+          "title": "5 · Daten und Zufall",
+          "topics": [
+            "Daten sammeln, erfassen, ordnen und in Tabellen oder Diagrammen darstellen",
+            "Häufigkeiten bestimmen, vergleichen und interpretieren",
+            "Darstellungen kritisch prüfen und Aussagen mit Daten begründen",
+            "Kombinatorische Fragestellungen systematisch bearbeiten",
+            "Zufallsereignisse als sicher, möglich oder unmöglich beschreiben"
+          ]
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ST-GS-3-4-MA-L1",
+          "title": "Zahlen bis zur Million: Stellenwert-Detektive",
+          "duration": 20,
+          "goals": [
+            "Du liest und ordnest Zahlen bis 1 000 000.",
+            "Du zerlegst Zahlen nach Stellenwerten.",
+            "Du rundest Zahlen passend zur Aufgabe."
+          ],
+          "explanation": [
+            "Unser Zahlensystem ist ein Zehnersystem. Zehn Einer ergeben einen Zehner, zehn Zehner einen Hunderter und so weiter.",
+            "Eine Zahl lässt sich additiv zerlegen: 472 816 = 400 000 + 70 000 + 2 000 + 800 + 10 + 6. Beim Runden schaust du auf die Ziffer rechts neben der Zielstelle: 0 bis 4 bleibt, 5 bis 9 erhöht die Rundungsstelle um eins.",
+            "Du kannst Zahlen außerdem in anderen Zahlensystemen darstellen, etwa mit römischen Zeichen oder mit den Ziffern 0 und 1 im Binärsystem."
+          ],
+          "example": {
+            "title": "Beispiel: 368 450 auf Zehntausender runden",
+            "steps": [
+              "Die Zehntausenderstelle ist 6.",
+              "Rechts davon steht bei den Tausendern eine 8.",
+              "8 ist mindestens 5, also wird die 6 auf 7 erhöht.",
+              "Ergebnis: 370 000."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welchen Wert hat die Ziffer 7 in der Zahl 472 816?",
+              "options": [
+                {
+                  "text": "7 000",
+                  "correct": false,
+                  "feedback": "Die 7 steht an der Zehntausenderstelle, nicht an der Tausenderstelle."
+                },
+                {
+                  "text": "70 000",
+                  "correct": true,
+                  "feedback": "Richtig: Die 7 steht an der Zehntausenderstelle und ist 70 000 wert."
+                },
+                {
+                  "text": "700 000",
+                  "correct": false,
+                  "feedback": "Die Hunderttausenderstelle gehört hier der 4."
+                },
+                {
+                  "text": "700",
+                  "correct": false,
+                  "feedback": "Die Hunderterstelle gehört in dieser Zahl der 8."
+                }
+              ]
+            },
+            {
+              "question": "Wie wird 368 450 auf Zehntausender gerundet?",
+              "options": [
+                {
+                  "text": "360 000",
+                  "correct": false,
+                  "feedback": "Die Tausenderziffer ist 8. Deshalb wird die Zehntausenderstelle aufgerundet."
+                },
+                {
+                  "text": "368 000",
+                  "correct": false,
+                  "feedback": "Das ist keine Rundung auf Zehntausender."
+                },
+                {
+                  "text": "370 000",
+                  "correct": true,
+                  "feedback": "Richtig: Die Tausenderziffer 8 ist größer als 4, deshalb wird 360 000 zu 370 000."
+                },
+                {
+                  "text": "400 000",
+                  "correct": false,
+                  "feedback": "Das wäre eine Rundung auf Hunderttausender."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl passt zur Zerlegung 30 000 + 4 000 + 200 + 8?",
+              "options": [
+                {
+                  "text": "34 208",
+                  "correct": true,
+                  "feedback": "Richtig: 30 000 + 4 000 + 200 + 8 ergibt 34 208."
+                },
+                {
+                  "text": "34 028",
+                  "correct": false,
+                  "feedback": "Hier wäre die Hunderterstelle leer und die Zehnerstelle mit 2 belegt."
+                },
+                {
+                  "text": "30 428",
+                  "correct": false,
+                  "feedback": "Die 4 000 und die 200 stehen in dieser Antwort an anderen Stellen."
+                },
+                {
+                  "text": "34 280",
+                  "correct": false,
+                  "feedback": "Hier wären 80 statt 8 Einer/Zehner enthalten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ST-GS-3-4-MA-L2",
+          "title": "Rechenmeister: Rechenwege, Teiler und Vielfache",
+          "duration": 23,
+          "goals": [
+            "Du rechnest mit den vier Grundrechenarten.",
+            "Du nutzt Rechenstrategien und prüfst Ergebnisse.",
+            "Du untersuchst Teilbarkeit und Primzahlen."
+          ],
+          "explanation": [
+            "Bei den vier Grundrechenarten helfen Kopfrechnen, halbschriftliche Wege, schriftliche Verfahren und Skizzen. Eine Überschlagsrechnung oder Probe hilft, Fehler zu entdecken.",
+            "Ein Teiler geht ohne Rest in eine Zahl hinein. Vielfache entstehen, wenn du eine Zahl mit 1, 2, 3 und so weiter multiplizierst. Eine Primzahl hat genau zwei positive Teiler: 1 und sich selbst.",
+            "Teilbarkeitsregeln machen das Prüfen leichter: Durch 2 teilbare Zahlen sind gerade. Durch 5 teilbare Zahlen enden auf 0 oder 5, durch 10 teilbare auf 0. Bei der 3 hilft die Quersumme."
+          ],
+          "example": {
+            "title": "Beispiel: Ist 54 durch 3 teilbar?",
+            "steps": [
+              "Addiere die Ziffern: 5 + 4 = 9.",
+              "9 ist durch 3 teilbar.",
+              "Also ist auch 54 durch 3 teilbar."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viel ist 274 + 389?",
+              "options": [
+                {
+                  "text": "653",
+                  "correct": false,
+                  "feedback": "Die Summe ist 663: 274 + 300 = 574 und 574 + 89 = 663."
+                },
+                {
+                  "text": "663",
+                  "correct": true,
+                  "feedback": "Richtig: 274 + 389 = 663."
+                },
+                {
+                  "text": "673",
+                  "correct": false,
+                  "feedback": "Hier ist die Summe um 10 zu groß."
+                },
+                {
+                  "text": "693",
+                  "correct": false,
+                  "feedback": "Hier ist die Summe um 30 zu groß."
+                }
+              ]
+            },
+            {
+              "question": "Wie viel ist 936 : 9?",
+              "options": [
+                {
+                  "text": "94",
+                  "correct": false,
+                  "feedback": "9 · 94 = 846, daher fehlen noch 90."
+                },
+                {
+                  "text": "104",
+                  "correct": true,
+                  "feedback": "Richtig: 9 · 104 = 936."
+                },
+                {
+                  "text": "114",
+                  "correct": false,
+                  "feedback": "9 · 114 = 1 026 und ist zu groß."
+                },
+                {
+                  "text": "96",
+                  "correct": false,
+                  "feedback": "9 · 96 = 864, also nicht 936."
+                }
+              ]
+            },
+            {
+              "question": "Welche Zahl ist durch 3 teilbar?",
+              "options": [
+                {
+                  "text": "52",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 7 und nicht durch 3 teilbar."
+                },
+                {
+                  "text": "54",
+                  "correct": true,
+                  "feedback": "Richtig: Die Quersumme ist 5 + 4 = 9, und 9 ist durch 3 teilbar."
+                },
+                {
+                  "text": "55",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 10 und nicht durch 3 teilbar."
+                },
+                {
+                  "text": "58",
+                  "correct": false,
+                  "feedback": "Die Quersumme ist 13 und nicht durch 3 teilbar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ST-GS-3-4-MA-L3",
+          "title": "Geometrie-Werkstatt: Formen, Körper und Symmetrie",
+          "duration": 24,
+          "goals": [
+            "Du beschreibst Lagebeziehungen und geometrische Figuren.",
+            "Du erkennst Körper und einfache Netze.",
+            "Du findest rechte Winkel und Symmetrieachsen."
+          ],
+          "explanation": [
+            "Eine Strecke hat zwei Endpunkte. Geraden verlaufen unbegrenzt. Parallele Geraden treffen sich nicht; senkrechte Geraden bilden einen rechten Winkel von 90 Grad.",
+            "Ein Würfel besteht aus sechs quadratischen Flächen. Ein Kegel hat eine kreisförmige Grundfläche und eine Spitze. Ein Netz zeigt die aufgeklappten Flächen eines Körpers.",
+            "Bei einer achsensymmetrischen Figur kann eine Spiegelachse die Figur in zwei deckungsgleiche Hälften teilen."
+          ],
+          "example": {
+            "title": "Beispiel: Symmetrie prüfen",
+            "steps": [
+              "Zeichne eine gedachte Linie durch die Mitte der Figur.",
+              "Stelle dir vor, du klappst die Figur an dieser Linie zusammen.",
+              "Liegen die beiden Hälften genau aufeinander, ist die Linie eine Symmetrieachse."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie groß ist ein rechter Winkel?",
+              "options": [
+                {
+                  "text": "45°",
+                  "correct": false,
+                  "feedback": "45 Grad ist halb so groß wie ein rechter Winkel."
+                },
+                {
+                  "text": "90°",
+                  "correct": true,
+                  "feedback": "Richtig: Ein rechter Winkel hat 90 Grad."
+                },
+                {
+                  "text": "180°",
+                  "correct": false,
+                  "feedback": "180 Grad ist ein gestreckter Winkel."
+                },
+                {
+                  "text": "360°",
+                  "correct": false,
+                  "feedback": "360 Grad ist ein Vollwinkel."
+                }
+              ]
+            },
+            {
+              "question": "Welcher Körper hat eine kreisförmige Grundfläche und eine Spitze?",
+              "options": [
+                {
+                  "text": "Würfel",
+                  "correct": false,
+                  "feedback": "Ein Würfel hat sechs quadratische Flächen und keine Spitze."
+                },
+                {
+                  "text": "Quader",
+                  "correct": false,
+                  "feedback": "Ein Quader hat sechs rechteckige Flächen und keine Spitze."
+                },
+                {
+                  "text": "Kegel",
+                  "correct": true,
+                  "feedback": "Richtig: Ein Kegel besitzt eine kreisförmige Grundfläche und eine Spitze."
+                },
+                {
+                  "text": "Zylinder",
+                  "correct": false,
+                  "feedback": "Ein Zylinder hat zwei kreisförmige Grundflächen und keine Spitze."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Symmetrieachsen hat ein Quadrat?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat zusätzlich zu den beiden Mittellinien auch zwei Diagonalen als Symmetrieachsen."
+                },
+                {
+                  "text": "3",
+                  "correct": false,
+                  "feedback": "Es fehlt eine weitere Symmetrieachse."
+                },
+                {
+                  "text": "4",
+                  "correct": true,
+                  "feedback": "Richtig: Zwei Mittellinien und beide Diagonalen sind Symmetrieachsen."
+                },
+                {
+                  "text": "6",
+                  "correct": false,
+                  "feedback": "Ein Quadrat hat vier, nicht sechs Symmetrieachsen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ST-GS-3-4-MA-L4",
+          "title": "Größen-Check: Längen, Massen und Zeit",
+          "duration": 21,
+          "goals": [
+            "Du wählst passende Maßeinheiten.",
+            "Du wandelst häufige Einheiten um.",
+            "Du schätzt und prüfst Größen in Sachaufgaben."
+          ],
+          "explanation": [
+            "Größenangaben haben einen Zahlenwert und eine Einheit, zum Beispiel 2,4 Kilometer oder 350 Gramm.",
+            "Bei Längen gilt 1 km = 1 000 m und 1 m = 100 cm. Bei Massen gilt 1 kg = 1 000 g. Eine Stunde hat 60 Minuten. Achte beim Umrechnen darauf, ob du in eine kleinere oder größere Einheit wechselst.",
+            "Schätze vor dem Rechnen, welches Ergebnis ungefähr sinnvoll ist. Prüfe danach, ob Einheit und Größenordnung passen."
+          ],
+          "example": {
+            "title": "Beispiel: 2,4 Kilometer in Meter",
+            "steps": [
+              "1 Kilometer entspricht 1 000 Meter.",
+              "2,4 · 1 000 = 2 400.",
+              "Also sind 2,4 km = 2 400 m."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie viele Meter sind 2,4 km?",
+              "options": [
+                {
+                  "text": "240 m",
+                  "correct": false,
+                  "feedback": "Für Kilometer in Meter musst du mit 1 000 multiplizieren."
+                },
+                {
+                  "text": "2 040 m",
+                  "correct": false,
+                  "feedback": "2,4 · 1 000 ergibt 2 400, nicht 2 040."
+                },
+                {
+                  "text": "2 400 m",
+                  "correct": true,
+                  "feedback": "Richtig: 2,4 km = 2 400 m."
+                },
+                {
+                  "text": "24 000 m",
+                  "correct": false,
+                  "feedback": "Das wäre 24 km."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Gramm sind 3 kg 250 g?",
+              "options": [
+                {
+                  "text": "325 g",
+                  "correct": false,
+                  "feedback": "3 kg entsprechen 3 000 g; dazu kommen noch 250 g."
+                },
+                {
+                  "text": "3 025 g",
+                  "correct": false,
+                  "feedback": "Die 250 g werden zu 3 000 g addiert, nicht als 25 g."
+                },
+                {
+                  "text": "3 250 g",
+                  "correct": true,
+                  "feedback": "Richtig: 3 000 g + 250 g = 3 250 g."
+                },
+                {
+                  "text": "32 500 g",
+                  "correct": false,
+                  "feedback": "Das wäre 32 kg 500 g."
+                }
+              ]
+            },
+            {
+              "question": "Wie viele Minuten sind 1 Stunde und 35 Minuten?",
+              "options": [
+                {
+                  "text": "75 Minuten",
+                  "correct": false,
+                  "feedback": "1 Stunde sind 60 Minuten; 60 + 35 ergibt 95."
+                },
+                {
+                  "text": "85 Minuten",
+                  "correct": false,
+                  "feedback": "Hier fehlen 10 Minuten."
+                },
+                {
+                  "text": "95 Minuten",
+                  "correct": true,
+                  "feedback": "Richtig: 60 + 35 = 95 Minuten."
+                },
+                {
+                  "text": "135 Minuten",
+                  "correct": false,
+                  "feedback": "Die Stunde darf nicht als 100 Minuten behandelt werden."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ST-GS-3-4-MA-L5",
+          "title": "Muster-Forscher: Regeln und Zuordnungen",
+          "duration": 19,
+          "goals": [
+            "Du erkennst und beschreibst Zahl- und Formmuster.",
+            "Du stellst Zusammenhänge in Tabellen dar.",
+            "Du löst einfache proportionale Aufgaben."
+          ],
+          "explanation": [
+            "In einem Muster wiederholt sich eine Regel. Beschreibe sie in Worten und nutze sie, um den nächsten Schritt vorherzusagen.",
+            "Eine Zuordnung verbindet Werte aus zwei Größenbereichen. Eine Tabelle kann zeigen, wie sich beide Größen verändern. Bei einer einfachen proportionalen Zuordnung bedeutet doppelte Menge auch doppelten Preis, wenn der Einzelpreis gleich bleibt.",
+            "Ein Algorithmus ist eine genaue Schrittfolge, die zu einem Ergebnis führt."
+          ],
+          "example": {
+            "title": "Beispiel: Kosten für Hefte",
+            "steps": [
+              "Ein Heft kostet 2 €.",
+              "Für 2 Hefte zahlst du 4 €, für 3 Hefte 6 €.",
+              "Anzahl und Preis wachsen im gleichen Verhältnis."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Wie geht die Zahlenfolge 5, 10, 15, 20, … weiter?",
+              "options": [
+                {
+                  "text": "22",
+                  "correct": false,
+                  "feedback": "Die Folge wächst jeweils um 5."
+                },
+                {
+                  "text": "24",
+                  "correct": false,
+                  "feedback": "24 folgt nicht aus dem gleichbleibenden Schritt +5."
+                },
+                {
+                  "text": "25",
+                  "correct": true,
+                  "feedback": "Richtig: 20 + 5 = 25."
+                },
+                {
+                  "text": "30",
+                  "correct": false,
+                  "feedback": "30 wäre der nächste Schritt nach 25."
+                }
+              ]
+            },
+            {
+              "question": "Ein Heft kostet 2 €. Wie viel kosten 7 Hefte?",
+              "options": [
+                {
+                  "text": "9 €",
+                  "correct": false,
+                  "feedback": "Jedes Heft kostet 2 €, also rechnest du 7 · 2 €."
+                },
+                {
+                  "text": "12 €",
+                  "correct": false,
+                  "feedback": "12 € entsprechen 6 Heften zu je 2 €."
+                },
+                {
+                  "text": "14 €",
+                  "correct": true,
+                  "feedback": "Richtig: 7 · 2 € = 14 €."
+                },
+                {
+                  "text": "16 €",
+                  "correct": false,
+                  "feedback": "16 € entsprechen 8 Heften zu je 2 €."
+                }
+              ]
+            },
+            {
+              "question": "Welche Darstellung eignet sich besonders, um eine Zuordnung von Anzahl und Preis zu zeigen?",
+              "options": [
+                {
+                  "text": "Eine Tabelle mit Anzahl und Preis",
+                  "correct": true,
+                  "feedback": "Richtig: Die Wertepaare können übersichtlich in zwei Spalten eingetragen und verglichen werden."
+                },
+                {
+                  "text": "Ein Kreis ohne Beschriftung",
+                  "correct": false,
+                  "feedback": "Ein unbeschrifteter Kreis zeigt keine Wertepaare."
+                },
+                {
+                  "text": "Eine einzelne Zahl ohne Einheit",
+                  "correct": false,
+                  "feedback": "Eine einzelne Zahl zeigt nicht, wie zwei Größen zusammenhängen."
+                },
+                {
+                  "text": "Eine Zeichnung ohne Maßangaben",
+                  "correct": false,
+                  "feedback": "Eine Zeichnung ohne Zahlen zeigt die Zuordnung nicht genau."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ST-GS-3-4-MA-L6",
+          "title": "Daten-Labor: Diagramme, Häufigkeiten und Zufall",
+          "duration": 18,
+          "goals": [
+            "Du sammelst und ordnest Daten.",
+            "Du liest Häufigkeiten aus Tabellen und Diagrammen ab.",
+            "Du unterscheidest sichere, mögliche und unmögliche Ereignisse."
+          ],
+          "explanation": [
+            "Daten kannst du mit einer Strichliste sammeln und in einer Tabelle ordnen. Ein Säulen- oder Balkendiagramm macht Häufigkeiten sichtbar. Achte auf Titel, Beschriftungen und Skala.",
+            "Bei kombinatorischen Aufgaben suchst du systematisch alle Möglichkeiten, zum Beispiel mit einer Tabelle. So vergisst du keine Möglichkeit und zählst nichts doppelt.",
+            "Bei Zufallsexperimenten bedeutet sicher, dass ein Ereignis eintreten muss; unmöglich, dass es nicht eintreten kann; möglich, dass es eintreten kann, aber nicht garantiert ist."
+          ],
+          "example": {
+            "title": "Beispiel: Würfeln mit einem normalen Würfel",
+            "steps": [
+              "Eine Zahl von 1 bis 6 zu würfeln ist sicher.",
+              "Eine 6 zu würfeln ist möglich.",
+              "Eine 8 zu würfeln ist unmöglich."
+            ]
+          },
+          "exercises": [
+            {
+              "question": "Welche Angaben helfen dir, ein Säulendiagramm richtig zu lesen?",
+              "options": [
+                {
+                  "text": "Nur die Farben der Säulen",
+                  "correct": false,
+                  "feedback": "Farben sind nicht ausreichend, um die Werte zu bestimmen."
+                },
+                {
+                  "text": "Titel, Achsenbeschriftung und Skala",
+                  "correct": true,
+                  "feedback": "Richtig: Diese Angaben zeigen, welche Daten dargestellt werden und wie die Werte abzulesen sind."
+                },
+                {
+                  "text": "Die Größe des Papiers",
+                  "correct": false,
+                  "feedback": "Die Papiergröße sagt nichts über die dargestellten Werte aus."
+                },
+                {
+                  "text": "Nur die Anzahl der Säulen",
+                  "correct": false,
+                  "feedback": "Ohne Beschriftung und Skala weißt du nicht, was die Säulen bedeuten."
+                }
+              ]
+            },
+            {
+              "question": "In einer Schachtel liegen nur rote und blaue Karten. Welche Aussage über das Ziehen einer grünen Karte ist richtig?",
+              "options": [
+                {
+                  "text": "Es ist sicher.",
+                  "correct": false,
+                  "feedback": "Sicher wäre es nur, wenn jede Karte grün wäre."
+                },
+                {
+                  "text": "Es ist möglich.",
+                  "correct": false,
+                  "feedback": "Es liegen keine grünen Karten in der Schachtel; das Ereignis kann nicht eintreten."
+                },
+                {
+                  "text": "Es ist unmöglich.",
+                  "correct": true,
+                  "feedback": "Richtig: Ohne grüne Karte kann keine grüne Karte gezogen werden."
+                },
+                {
+                  "text": "Es ist wahrscheinlicher als Rot.",
+                  "correct": false,
+                  "feedback": "Eine grüne Karte ist gar nicht vorhanden und damit nicht wahrscheinlicher."
+                }
+              ]
+            },
+            {
+              "question": "Eine Münze hat eine Vorder- und eine Rückseite. Was gilt für das Ereignis „Die Münze zeigt eine ihrer beiden Seiten“?",
+              "options": [
+                {
+                  "text": "Es ist sicher.",
+                  "correct": true,
+                  "feedback": "Richtig: Eine Münze landet auf einer ihrer beiden Seiten."
+                },
+                {
+                  "text": "Es ist unmöglich.",
+                  "correct": false,
+                  "feedback": "Die Münze hat genau diese beiden Seiten."
+                },
+                {
+                  "text": "Es ist nur möglich, aber nicht sicher.",
+                  "correct": false,
+                  "feedback": "Bei einer normalen Münze ist eine der beiden Seiten immer oben."
+                },
+                {
+                  "text": "Es ist wahrscheinlicher als beide Seiten zusammen.",
+                  "correct": false,
+                  "feedback": "Die Aussage vergleicht keine zwei unterschiedlichen Ereignisse."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "completeness": {
-    "officialSchoolSpecificProfiles": 4,
-    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule",
+    "officialSchoolSpecificProfiles": 5,
+    "verifiedProfileCoverage": "Bayern · Englisch · Klasse 5 · Mittelschule Regelklasse, Realschule und Gymnasium; Bayern · Mathematik · Klasse 5 · Realschule; Sachsen-Anhalt · Grundschule · Schuljahrgänge 3–4 · Mathematik",
+    "profilesWithInteractiveLernWeltLessons": 2,
+    "totalInteractiveLessons": 13,
     "otherCountriesSubjectsAndGrades": "not yet individually imported and verified",
-    "profilesWithInteractiveLernWeltLessons": 1,
-    "totalInteractiveLessons": 7,
-    "rule": "Never reuse a different school's curriculum as a substitute."
+    "rule": "Never reuse a different school's curriculum as a substitute. Keep official double-grade bands intact."
   }
 }
