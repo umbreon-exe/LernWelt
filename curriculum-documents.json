@@ -27,7 +27,7 @@
     "statesCoveredCount": 16,
     "documentsWithTopicOutline": 17,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 8,
+    "profilesWithInteractiveLernWeltLessons": 9,
     "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 55
+    "totalInteractiveLessons": 61
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -119,34 +119,48 @@
         "3",
         "4"
       ],
-      "documentTitle": "Lehrplan Grundschule Mathematik – Überarbeitung 2026",
+      "documentTitle": "Lehrplan Grundschule Mathematik – aktualisierte Fassung 2025",
       "documentType": "Fachlehrplan",
-      "version": "2004 / Überarbeitung 2026",
+      "version": "Überarbeitete Fachplanfassung 2025",
       "effectiveFrom": "2025-08-01",
-      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+      "officialHtmlUrl": "https://www.schulportal.sachsen.de/lplandb/Mathematik",
       "officialPdfUrl": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR",
       "pageCount": 45,
       "sourceChecked": "2026-12-03",
-      "status": "document_reviewed_outline_extracted",
-      "organization": "Separate grade bands 1/2, 3 and 4; the official curriculum includes learning areas and competence targets.",
+      "status": "official_current_primary_plan_class3_reviewed_with_lernwelt_units",
+      "organization": "Der aktualisierte Fachlehrplan Mathematik berücksichtigt die Bildungsstandards vom 23.06.2022 und die KMK-Vereinbarung zur Grundschule vom 15.03.2024; Inkrafttreten zum 01.08.2025. Die Klassenstufen 1/2 sind zusammengefasst, die Klassenstufen 3 und 4 separat ausgewiesen. Pflichtinhalte sind verbindlich, die Reihenfolge innerhalb der Lernbereiche liegt in pädagogischer Verantwortung.",
       "learningAreas": [
         "Raum und Form",
         "Zahl und Operation",
         "Größen und Messen",
         "Daten und Zufall",
-        "Muster, Strukturen und funktionaler Zusammenhang"
+        "Muster, Strukturen und funktionaler Zusammenhang (integriert)"
       ],
       "extractedExamples": [
-        "Lagebeziehungen und ebene Figuren",
-        "Zahlverständnis, Zahlbeziehungen und Rechenoperationen",
-        "Messen und Größen im Alltag",
-        "Daten darstellen und Zufallsexperimente",
-        "Muster erkennen und fortsetzen"
+        "Klasse 3: Zahlenraum bis 1 000, Stellenwerte, Runden und Zahlendarstellungen",
+        "Klasse 3: Addition und Subtraktion bis 1 000, schriftliche Verfahren; Multiplikation, Division mit Rest, Teilbarkeit und Quersumme",
+        "Klasse 3: Bruchteile Hälfte, Viertel und Dreiviertel",
+        "Klasse 3: Dreiecke, Vierecke, Parallelogramm, Umfang und Flächenvergleich; Pyramide, Kegel, Zylinder; Würfel- und Quadernetze; Symmetrie",
+        "Klasse 3: Geld, Länge inklusive Kilometer, Zeit und Masse",
+        "Klasse 3: Säulen-/Balkendiagramme, Kombinatorik und Zufallsexperimente"
       ],
-      "sourceEvidence": "Official PDF table of contents and grade-band descriptions.",
+      "sourceEvidence": "Offizielle 45-seitige PDF-Fassung. Im Impressum ist der Fachlehrplan Mathematik nach den Bildungsstandards 2022 und der KMK-Vereinbarung von 2024 aktualisiert; Inkrafttreten 01.08.2025. Inhaltsverzeichnis weist separate Kapitel für Klassenstufe 3 (ab Druckseite 19) und Klassenstufe 4 (ab Seite 28) aus. Verbindlichkeit von Lernzielen und Lerninhalten ist im Grundlagenteil beschrieben.",
       "citations": [
         "turn398069view4",
         "turn811977view5"
+      ],
+      "sourceRefs": [
+        "turn628145view0",
+        "turn102129view0",
+        "turn102129view1",
+        "turn102129view2",
+        "turn102129view3",
+        "turn102129view4",
+        "turn102129view5",
+        "turn158667view0",
+        "turn158667view2",
+        "turn158667view3",
+        "turn158667view4"
       ]
     },
     {
