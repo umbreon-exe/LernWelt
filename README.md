@@ -149,3 +149,11 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - **Brandenburg, Klassenstufen 5–6:** gemeinsames Jahrgangsband auf Niveaustufe D.
 - Die Länder nutzen denselben Fachteil C, führen ihn aber zu unterschiedlichen Schuljahren ein: Brandenburg gilt ab 2024/25 für Jahrgänge 1–10, Berlin ab 2025/26. Die Stufenunterschiede bleiben in LernWelt getrennt.
 - Für diese drei Profile gibt es sechs Einheiten je Profil (Berlin Klasse 6 enthält zusätzlich eine Niveau-E-Vertiefung), jeweils mit Lernzielen, Erklärungen, Schrittbeispielen und direkt bewerteten Aufgaben.
+
+
+## Nordrhein-Westfalen – Realschule Mathematik (Stand 03.12.2026)
+
+- **Aktuelle Primärquelle:** Kernlehrplan Mathematik Realschule NRW, Heft 3302, 1. Auflage 2022. Er gilt aufsteigend ab Jahrgang 5 seit dem 01.08.2022. Der frühere 2004er Plan ist außer Kraft.
+- Der Lehrplan formuliert Kompetenzerwartungen ausdrücklich bis zum Ende der Doppeljahrgangsstufe **5/6** und unterscheidet vier Inhaltsfelder: Arithmetik/Algebra, Funktionen, Geometrie und Stochastik.
+- LernWelt hat dazu ein eigenes Profil für **Nordrhein-Westfalen · Realschule · Mathematik · Klassen 5–6** mit sieben interaktiven Modulen und jeweils drei Aufgaben angelegt.
+- Das Profil bleibt ein gemeinsames Jahrgangsband 5/6. Es behauptet nicht, dass alle Inhalte genau in Klasse 5 oder genau in Klasse 6 behandelt werden müssen.
