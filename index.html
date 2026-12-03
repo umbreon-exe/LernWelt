@@ -190,6 +190,44 @@ body.profile-unlocked .school-gate{display:none!important}
 @media(max-width:760px){.school-gate{margin:12px 0 20px;padding:20px 17px;border-radius:20px}.gate-fields{grid-template-columns:1fr}.gate-actions{align-items:flex-start;flex-direction:column}.dragon-scene{max-width:390px}}
 @media(prefers-reduced-motion:reduce){.lw-dragon-body,.lw-dragon-wings,.lw-dragon-backwing,.lw-dragon-tail,.lw-dragon-head,.lw-dragon-book{animation:none!important}}
 
+
+.lw-subheading{font-size:1.15rem;margin:20px 0 10px;color:#34546a}
+.lw-course-progress{padding:15px 17px;border:1px solid #dcebf0;border-radius:17px;background:linear-gradient(120deg,#f1fbff,#effaf2);margin:12px 0 18px}
+.lw-course-progress>div:first-child{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:9px}
+.lw-course-progress span{font-size:.82rem;color:#62788a}
+.lw-lesson-unit{background:#fffefa;border:1px solid #dce9ee;border-radius:18px;margin:10px 0;overflow:hidden;box-shadow:0 6px 20px #3757780b}
+.lw-lesson-unit>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;cursor:pointer;background:linear-gradient(110deg,#f5fbff,#f7fcf7)}
+.lw-lesson-unit>summary::-webkit-details-marker{display:none}
+.lw-lesson-summary{display:flex;align-items:center;gap:12px;min-width:0}
+.lw-lesson-number{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:13px;background:#dff3fb;color:#2d759b;font-weight:950}
+.lw-lesson-summary strong{display:block;color:#2e5068}
+.lw-lesson-summary small{display:block;color:#718396;font-size:.76rem;margin-top:2px}
+.lw-lesson-state{color:#4b8b73;font-size:.76rem;font-weight:850;white-space:nowrap}
+.lw-lesson-content{padding:5px 16px 18px}
+.lw-lesson-content h4{margin:14px 0 7px;color:#3b617a}
+.lw-goals{margin:5px 0;padding-left:22px;color:#536c80}
+.lw-goals li{margin:4px 0}
+.lw-explanation{background:#f1f8fb;border-radius:15px;padding:13px 15px;margin-top:12px}
+.lw-explanation p{margin:7px 0;color:#415d72}
+.lw-example{background:#fff5da;border-radius:15px;padding:13px 15px;margin-top:12px}
+.lw-steps{list-style:none;padding:0;margin:6px 0;display:grid;gap:7px}
+.lw-steps li{display:flex;align-items:flex-start;gap:9px}
+.lw-step-num{display:grid;place-items:center;width:22px;height:22px;flex:none;border-radius:50%;background:#ffe2a1;color:#76551f;font-size:.75rem;font-weight:900}
+.lw-practice{border:1px solid #e3edf1;border-radius:15px;padding:13px;margin:10px 0;background:#fff}
+.lw-practice h4{margin:0 0 5px}
+.lw-practice p{margin:6px 0 10px;color:#415d72;font-weight:700}
+.lw-answer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.lw-answer{border:1px solid #dfe9ef;background:#fafdfe;border-radius:11px;padding:10px;text-align:left;color:#405c70;font-size:.88rem}
+.lw-answer:hover:not(:disabled){background:#eff9fd;border-color:#96d6e8}
+.lw-answer:disabled{cursor:default;opacity:1}
+.lw-answer.correct{border-color:#71c79a;background:#eaf8ef;color:#266b48}
+.lw-answer.incorrect{border-color:#edaa9b;background:#fff0eb;color:#92513f}
+.lw-practice-feedback{display:none;margin-top:9px;padding:10px 12px;border-radius:11px;font-size:.84rem}
+.lw-practice-feedback.is-correct,.lw-practice-feedback.is-incorrect{display:block}
+.lw-practice-feedback.is-correct{background:#edf9f1;color:#2d714e}
+.lw-practice-feedback.is-incorrect{background:#fff4ef;color:#92533f}
+@media(max-width:600px){.lw-lesson-unit>summary{align-items:flex-start}.lw-lesson-state{font-size:.68rem}.lw-answer-list{grid-template-columns:1fr}.lw-course-progress>div:first-child{display:grid;gap:2px}}
+
 </style>
 </head>
 <body>
@@ -404,6 +442,7 @@ body.profile-unlocked .school-gate{display:none!important}
 </nav>
 <footer class="footer">LernWelt · Selbstständiges Lernen mit Freude · Lernmaterialien und Übungsaufgaben, keine offiziellen Prüfungsaufgaben.</footer>
 </div>
+<script src="school-curricula.js"></script>
 <script>
 'use strict';
 const STATE_DATA=[
@@ -1123,8 +1162,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
   };
   if($('compassState'))renderCompass();
 
-  const SCHOOL_CURRICULA=[{"id":"BY-GYM-5-ENG","state":"Bayern","schoolType":"Gymnasium","grade":5,"subject":"Englisch","title":"Bayern · Gymnasium · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 (1. Fremdsprache)","status":"official_page_reviewed_topic_outline","summary":"Der Gymnasiallehrplan führt unter anderem present simple und present progressive, ein breiteres Spektrum an Pronomen und Nebensätzen, Modalverben sowie eine vertiefte Arbeit mit Texten und Medien auf.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hör- und Hörsehverstehen: kurze, einfache Gespräche in britischer und amerikanischer Standardsprache","Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen","Deutlich erkennbare Gefühle und Einstellungen von Sprechenden erkennen","Leseverstehen: kurze Texte, Postkarten, Tier- und Zoogeschichten verstehen","Gezielt Informationen aus Texten entnehmen und einfache bekannte Texte laut lesen","Sprechen: über Person, Familie, Wohnen, Haustiere, Freunde, Schule und Freizeit sprechen","Einfache Gespräche führen: Vorstellen, Einkaufen, Tischgespräche und classroom talk","Alltagserlebnisse, Tagesablauf und Feste in mehreren zusammenhängenden Sätzen erzählen","Schreiben: kurze Texte zu vertrauten Themen, Dialoge, E-Mails und Urlaubspostkarten","Sprachmittlung: einfache Informationen mündlich und schriftlich sinngemäß übertragen"]},{"title":"2 · Wortschatz und sprachliche Mittel","topics":["Kardinal- und Ordinalzahlen sowie Uhrzeit","Orts-, Zeit- und Häufigkeitsangaben, Monate und Wochentage","Familie und Verwandtschaft, Mahlzeiten und Lebensmittel","Wohnräume und Möbel, Kleidung und Schulfächer","Freizeitaktivitäten, Haustiere, Ländernamen und Sehenswürdigkeiten","Einfache geografische Begriffe und erste unregelmäßige Verben","Idioms, collocations und erste phrasal verbs","Classroom phrases und Wortschatz zur Bildbeschreibung","Ausdrücke wie I want / I’d like (you) to und I like doing","me, too und not … either","False friends wie to become und to mean","Unzählbare Nomen wie information und homework"]},{"title":"3 · Grammatik","topics":["Nomen: Singular und regelmäßiger bzw. unregelmäßiger Plural","Bestimmte und unbestimmte Artikel","’s-Genitiv und of-genitive","Personalpronomen","Mengenangaben: much, many, a lot of und lots of","Demonstrativpronomen und Demonstrativbegleiter","Possessivbegleiter","Indefinite Pronomen und Begleiter: some, any, somebody, anybody, nobody, something und nothing","Wortstellung: subject–verb–object und place–time","Einfache temporale und kausale Nebensätze sowie that-Objektsätze","Verneinung und Imperativ","Fragewörter who, what, whose und Entscheidungsfragen","Kurzantworten","Hilfsverben be, have (got) und do","Modalverben can, must, needn’t und mustn’t","Present simple und present progressive unterscheiden","Simple past"]},{"title":"4 · Aussprache und Intonation","topics":["Verständliche Aussprache in britischer oder amerikanischer Variante","Intonation und Betonung auch in längeren bekannten Sätzen","Ausgewählte Symbole der internationalen Lautschrift zuordnen","Aussprache mit Hörbeispielen und minimal pairs überprüfen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Geografische Grundlagen und Sehenswürdigkeiten des Vereinigten Königreichs und der USA","Grundzüge von Großbritannien, den Britischen Inseln, Kanada, Alaska und Hawaii","London, Washington D.C. und New York: wichtige Sehenswürdigkeiten","Alltagsleben von Gleichaltrigen und Familien im Vereinigten Königreich","Kulturelle Gemeinsamkeiten und Unterschiede wahrnehmen","Höflich und sozial angemessen in einfachen Alltagssituationen kommunizieren","Englisch als Weltsprache und aktuelle kulturelle oder politische Anlässe"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Fahrpläne, Durchsagen, Karten, Plakate und persönliche Briefe verstehen","Foto-Stories, Videoclips, Dialoge, Erzählungen und Internetseiten auswerten","Inhalte zusammenfassen und einfache Handlungsabläufe nacherzählen","Texte zu Bildvorlagen, Sprachnachrichten, E-Mails und Postkarten verfassen","Kinderliteratur, nursery rhymes, Lieder und kurze poetische Texte kennenlernen","Wortfelder, Wortfamilien und chunks zum Lernen und Wiederholen nutzen","Unbekannte Wörter aus Kontext und Vorwissen erschließen","Wörterbuch, Vokabelanhang, Grammatikhilfen und digitale Werkzeuge verwenden"]},{"title":"7 · Themengebiete","topics":["Leben im sozialen Umfeld im Schwerpunkt Vereinigtes Königreich: Familie, Freunde, Freizeit und Schulalltag","Wohnen, Essgewohnheiten, Tages- und Jahresablauf, Feste und Bräuche","Einkaufen und einfache Alltagssituationen","Geografische und politische Gliederung der Britischen Inseln und Nordamerikas","Sehenswürdigkeiten und wichtige Orte in Großbritannien und den USA","Aktuelle Anlässe, Sportereignisse, kulturelle Veranstaltungen und Wahlen","Englisch als Weltsprache","Sprachreflexion: false friends, Wort-für-Wort-Übersetzung, Aussprache, short forms und erste Einblicke in aspect"]}]},{"id":"BY-MS-5-ENG","state":"Bayern","schoolType":"Mittelschule (Regelklasse)","grade":5,"subject":"Englisch","title":"Bayern · Mittelschule · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch/regelklasse","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Mittelschule Regelklasse","status":"official_page_reviewed_topic_outline","summary":"Der Mittelschul-Lehrplan setzt die Schwerpunkte stärker auf vertraute Alltagssituationen, elementare Sprachmittel und angeleitete, kurze mündliche und schriftliche Aufgaben. Die Themengebiete nennen konkrete Alltagssituationen.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hörverstehen: einfache Äußerungen zu vertrauten Themen wie Familie verstehen","Kurze, klar strukturierte Hörtexte und persönliche Nachrichten verstehen","Wesentliche Einzelheiten aus Hörtexten zum Schulalltag entnehmen","Leseverstehen: Arbeitsanweisungen, Fragen und kurze persönliche Mitteilungen lesen","Einfache bildgestützte Geschichten und Verkaufsanzeigen verstehen","Konkrete Einzelheiten in kurzen Alltagstexten, Schildern, Prospekten und Plakaten finden","Sprechen: kurze Aussagen und Fragen zu Schule, Hobbys und Einkaufen formulieren","Von Schulweg, Unterricht und Spielen mit einfachen Redemitteln erzählen","Kurze, listenartige Präsentation zu einem vertrauten Thema wie dem Tagesablauf halten","Schreiben: Steckbrief, Einkaufsliste, Einladung, Postkarte und einfacher Brief mit Vorlagen","Sprachmittlung: Preisangaben und konkrete Informationen beim Einkauf übertragen","Kurze einfache englische Texte, zum Beispiel Einladungen, sinngemäß auf Deutsch zusammenfassen"]},{"title":"2 · Wortschatz","topics":["Wortschatzumfang als Orientierung: etwa 550 Wörter und Wendungen","Unregelmäßige Plurale: men, women und children","Grundzahlen bis 100","Mengenangaben: much, many, a lot of und lots of","Indefinite Begleiter: some, any und no","Demonstrativpronomen: this und that","Fragewörter: who, what, where, when, how und why","Zeit-, Orts- und Häufigkeitsadverbien: today, yesterday, here, there und sometimes","Einfache phrasal verbs wie get up und come from","Grundlegende collocations wie do your homework und have lunch","Gerund-ing-Form nach bestimmten Ausdrücken wie I like/dislike","Präpositionen: in, on, under, at, into, over, with, next to und behind","Konjunktionen: and, but und because","Wendungen: I’d like (to) und want (to)"]},{"title":"3 · Grammatik","topics":["Regelmäßige und unregelmäßige Pluralbildung","Bestimmte und unbestimmte Artikel","Possessivbegleiter wie my und your","’s-Genitiv","Personalpronomen als Subjekt","Simple present für Routinen und wiederkehrende Handlungen","Simple past für Vergangenes","Ja-/Nein-Fragen und Fragen mit who, what, where, when, how und why","Verneinung","Befehlsform / Imperativ","Einfache Kurzantworten mit Yes und No","Hilfsverben be, do und have got","Grundwortstellung subject–verb–object"]},{"title":"4 · Aussprache und Intonation","topics":["Bekannten themenbezogenen Wortschatz klar und verständlich aussprechen","Grundlegende Intonation in Aussage-, Aufforderungs- und Fragesätzen","Ausgewählte Symbole der Lautschrift zur Unterscheidung von Lautung und Schreibung nutzen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Großbritannien: geografische und politische Gliederung, Lage, Länder und Hauptstadt","Erster Überblick über die weltweite Verbreitung des Englischen","Tagesablauf und Schultag von Gleichaltrigen in Großbritannien","Mahlzeiten und Alltagskultur mit der eigenen Lebenswelt vergleichen","Grußformeln und grundlegende höfliche Verhaltensmuster"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Kurze einfache Texte mithilfe von Überschriften, Bildern und Kontext verstehen","Einladungen und Briefe nach Aufbau und Textabsicht untersuchen","Sehr einfache Rätsel und Reime mit Sprachbausteinen verändern","Einfache Dialoge mit Körpersprache und Realien vortragen","Wortfelder und wordwebs für den Wortschatz anlegen","Bildkarten, Karteikarten und wiederholtes Lesen zum Lernen nutzen","Selektives Zuhören und suchendes Lesen anwenden","Zweisprachige Wörterlisten und Vokabelanhänge verwenden"]},{"title":"7 · Themengebiete","topics":["Großbritannien: Lage, Länder, Hauptstadt und grundlegende geografische Orientierung","Englisch als Weltsprache","Alltagsleben: Familie, Freunde, Nachbarn und Haustiere","Wohnen, Tagesablauf, Mahlzeiten, Essen und Trinken","Dienstleistungen: Geschäft, Markt, Supermarkt, Flohmarkt und Imbissstand","Schulleben: Schule, Schulweg, Stundenplan, Fächer, Unterricht und Schulkantine","Lehrkräfte und Mitschülerinnen bzw. Mitschüler","Freizeit: Hobbys, Sport, Spiele, Ausflüge und Unterhaltung","Feiertage, Feste, aktuelle Sport- und Kulturereignisse sowie eigene Interessen"]}]},{"id":"BY-RS-5-ENG","state":"Bayern","schoolType":"Realschule","grade":5,"subject":"Englisch","title":"Bayern · Realschule · Klasse 5 · Englisch","officialUrl":"https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch","sourceName":"LehrplanPLUS Bayern – Fachlehrplan Englisch 5 · Realschule","status":"official_page_reviewed_topic_outline","summary":"Der Realschul-Lehrplan enthält eigene Wortschatz- und Grammatikfestlegungen. Dazu gehören zum Beispiel could/couldn’t, should, present progressive und der Vergleich von simple present und present progressive.","domains":[{"title":"1 · Kommunikative Kompetenzen","topics":["Hörverstehen: kurze, deutlich gesprochene Alltagsgespräche und classroom phrases","Globale Informationen und leicht verständliche Details aus Hörtexten entnehmen","Leseverstehen: kurze erzählende und dialogische Texte, Foto-Stories, Lieder, Gedichte und Gebrauchstexte","Einfache Ganzschrift, zum Beispiel eine Detektiv- oder Abenteuergeschichte, in den wesentlichen Inhalten erfassen","Sprechen: Begrüßung, Verabschiedung, Bitte, Dank und einfache Unterrichtssituationen","Über Hobbys, vertraute Themen und vergangene Aktivitäten berichten","Schreiben: Mitteilungen, Notizen, Einladungen, Postkarten und kommentierte Bildergeschichten","Sprachmittlung: Informationen aus Speisekarten, Fahrplänen, Stundenplänen und Hinweisschildern sinngemäß auf Deutsch wiedergeben"]},{"title":"2 · Wortschatz und sprachliche Mittel","topics":["Wortschatzumfang als Orientierung: etwa 700 Wörter und Wendungen","Classroom phrases","Demonstrativpronomen und -begleiter: this, that, these und those","Kardinal- und Ordinalzahlen","How much / how many und häufige unzählbare Nomen","Could/couldn’t und should","Gerund als Subjekt, zum Beispiel swimming is fun","Präpositionen und Präpositionalgruppen wie in time","Verknüpfungswörter: and, but, because und or","Collocations und phrasal verbs","Verb + to-infinitive und Verb + -ing"]},{"title":"3 · Grammatik","topics":["Nomen: Singular und regelmäßige bzw. unregelmäßige Pluralformen","Bestimmte und unbestimmte Artikel","’s- und of-genitive","Personalpronomen in Subjekt- und Objektform","Possessive adjectives","Interrogative pronouns","Simple present für Zustände und Routinen","Present progressive für gerade ablaufende Handlungen","Unterschied zwischen simple present und present progressive","Simple past","Zukünftige Bedeutung mit Zeitangaben rezeptiv verstehen","Hilfsverben be und do sowie have got","Modalverben can/can’t, may und must","Wortstellung, Satzverknüpfungen und Adverbien der Zeit, des Ortes und der Häufigkeit","Ja-/Nein-Fragen und W-Fragen mit who, what, which, whose, where, why, when und how","Kurzantworten, Verneinung und Imperativ"]},{"title":"4 · Aussprache und Intonation","topics":["Aussprache in britischer oder amerikanischer Variante","Intonation bei Aussagen, Fragen und Aufforderungen","Lautschrift, stumme Laute sowie stimmhafte und stimmlose Laute","Unterschiede zwischen englischen Lauten und deutscher Aussprache erkennen"]},{"title":"5 · Interkulturelle Kompetenzen und Landeskunde","topics":["Englisch als Weltsprache","Geografische und politische Aspekte Großbritanniens","Alltagsleben in Großbritannien mit der eigenen Lebenswelt vergleichen","Höflich und angemessen in interkulturellen Kontaktsituationen reagieren"]},{"title":"6 · Text-, Medien- und Methodenkompetenz","topics":["Kurze Geschichten, Songs, Reime und Bildergeschichten verstehen","Schlüsselwörter und Informationen zu Personen, Handlung, Ort und Zeit finden","Minidialoge gestalten und vortragen","Kurze Postkarten und Einladungen mit sprachlichen Vorgaben verfassen","Lese-, Hör- und Hörsehverstehen mit Kontext und Bildmaterial unterstützen","Wortfelder bilden und Wortschatz regelmäßig in neuen Kontexten wiederholen"]},{"title":"7 · Themengebiete","topics":["Englisch als Weltsprache und Verbreitung auf den Britischen Inseln","Alltagsleben in Großbritannien: Familie, häusliches Umfeld, Tiere, Feiertage, Essen, Kleidung, Einkaufen und Gesundheit","Verbraucherrolle und Alltagssituationen","Schule in Großbritannien: Klasse, Schulart, Mitschüler, Stundenplan und Schulweg","Freizeitgestaltung: Hobbys, soziales Engagement, Sport, Spiele und Medien","Ausflüge, Sehenswürdigkeiten, Reiseziele und Ferien","Weitere Interessensgebiete und erste Ganzschrift"]}]}];
-  window.LW_SCHOOL_CURRICULA = SCHOOL_CURRICULA;
+  const SCHOOL_CURRICULA=Array.isArray(window.LW_SCHOOL_CURRICULA)?window.LW_SCHOOL_CURRICULA:[];
 
   function curriculumProfileFor(subject){
     const p=app.profile||{};
@@ -1295,10 +1333,27 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     if(!item)return;
     hideLearning();$('learningArea').classList.remove('hide');
     $('learningTitle').textContent='📘 '+item.subject;
-    $('learningSubtitle').textContent=item.title+' · '+item.domains.reduce((n,d)=>n+d.topics.length,0)+' Themenpunkte aus der geprüften Originalquelle';
+    const topicTotal=(item.domains||[]).reduce((n,d)=>n+(d.topics||[]).length,0);
+    const lessonTotal=(item.lessons||[]).length;
+    $('learningSubtitle').textContent=item.title+' · '+(lessonTotal?lessonTotal+' Lernmodule · ':'')+topicTotal+' geprüfte Lehrplanthemen';
     const completed=new Set(app.completedCurriculum||[]);
+    const lessonHtml=(item.lessons||[]).map((lesson,lessonIndex)=>{
+      const done=completed.has(lesson.id);
+      const goals=(lesson.goals||[]).map(goal=>'<li>'+safeText(goal)+'</li>').join('');
+      const explanation=(lesson.explanation||[]).map(p=>'<p>'+safeText(p)+'</p>').join('');
+      const steps=(lesson.example?.steps||[]).map((step,i)=>'<li><span class="lw-step-num">'+(i+1)+'</span><span>'+safeText(step)+'</span></li>').join('');
+      const questions=(lesson.exercises||[]).map((exercise,qIndex)=>{
+        const practiceId=lesson.id+'-Q'+qIndex;
+        const options=exercise.options.map((option,optIndex)=>'<button type="button" class="lw-answer" data-practice="'+safeText(practiceId)+'" data-option="'+optIndex+'">'+safeText(option.text)+'</button>').join('');
+        const encoded=encodeURIComponent(JSON.stringify(exercise.options.map(o=>({correct:o.correct,feedback:o.feedback}))));
+        return '<div class="lw-practice" data-practice-box="'+safeText(practiceId)+'"><h4>Aufgabe '+(qIndex+1)+'</h4><p>'+safeText(exercise.question)+'</p><div class="lw-answer-list" data-option-set="'+safeText(practiceId)+'">'+options+'</div><div class="lw-practice-feedback" aria-live="polite"></div><span class="lw-practice-data" hidden>'+encoded+'</span></div>';
+      }).join('');
+      return '<details class="lw-lesson-unit" '+(lessonIndex===0?'open':'')+'><summary><span class="lw-lesson-summary"><span class="lw-lesson-number">'+(lessonIndex+1)+'</span><span><strong>'+safeText(lesson.title)+'</strong><small>'+Number(lesson.duration||15)+' Min. · '+(lesson.exercises||[]).length+' Übungsaufgaben</small></span></span><span class="lw-lesson-state">'+(done?'✓ Erledigt':'Lernmodul öffnen')+'</span></summary><div class="lw-lesson-content"><section><h4>🎯 Das lernst du</h4><ul class="lw-goals">'+goals+'</ul></section><section class="lw-explanation"><h4>📖 Erklärung</h4>'+explanation+'</section><section class="lw-example"><h4>🧩 '+safeText(lesson.example?.title||'Schritt für Schritt')+'</h4><ol class="lw-steps">'+steps+'</ol></section><section><h4>✍️ Jetzt üben</h4>'+questions+'</section><button class="btn '+(done?'soft':'primary')+'" type="button" data-lesson-done="'+safeText(lesson.id)+'">'+(done?'✓ Als erledigt markiert':'Lernmodul abschließen')+'</button></div></details>';
+    }).join('');
+    const completedCount=(item.lessons||[]).filter(l=>completed.has(l.id)).length;
+    const progress=lessonTotal?Math.round(completedCount/lessonTotal*100):0;
     const query='<div class="toolbar" style="margin:12px 0"><input id="verifiedTopicSearch" class="searchbox" type="search" placeholder="Lehrplanthema suchen …" aria-label="Lehrplanthemen durchsuchen"></div>';
-    const domains=item.domains.map((domain,domainIndex)=>{
+    const domains=(item.domains||[]).map((domain,domainIndex)=>{
       const rows=domain.topics.map((topic,topicIndex)=>{
         const id=item.id+':'+domainIndex+':'+topicIndex;
         const done=completed.has(id);
@@ -1306,8 +1361,10 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
       }).join('');
       return '<section class="lw-domain"><h3>'+safeText(domain.title)+' <span class="chip">'+domain.topics.length+'</span></h3><div class="lw-domain-body">'+rows+'</div></section>';
     }).join('');
-    $('topicGrid').innerHTML=query+domains+'<p class="tiny muted">Die Themenbezeichnungen sind Zusammenfassungen der geprüften Original-Lehrplanseite. LernWelt zeigt hier keine Themen aus anderen Schulformen oder Klassen.</p><p class="tiny"><a href="'+item.officialUrl+'" target="_blank" rel="noopener">'+safeText(item.sourceName)+' – Original-Lehrplan öffnen ↗</a></p>';
-    $('topicCount')?.remove();$('topicControls')?.remove();
+    $('topicGrid').innerHTML=
+      (lessonTotal?'<section class="lw-course-progress"><div><strong>Dein Lernfortschritt</strong><span>'+completedCount+' von '+lessonTotal+' Modulen abgeschlossen</span></div><div class="progress"><span style="width:'+progress+'%"></span></div></section><h3 class="lw-subheading">Deine Lernmodule</h3>'+lessonHtml:'')+
+      '<h3 class="lw-subheading">Offizielle Lehrplanthemen</h3>'+query+domains+
+      '<p class="tiny muted">Die LernWelt-Erklärungen, Beispiele und Übungsfragen sind selbst verfasst. Die Themenübersicht fasst den oben verlinkten Original-Lehrplan zusammen und ersetzt ihn nicht.</p><p class="tiny"><a href="'+item.officialUrl+'" target="_blank" rel="noopener">'+safeText(item.sourceName)+' – Original-Lehrplan öffnen ↗</a></p>';
     $('verifiedTopicSearch').addEventListener('input',()=>{
       const q=$('verifiedTopicSearch').value.toLocaleLowerCase('de');
       document.querySelectorAll('.lw-scope-topic').forEach(row=>row.style.display=row.dataset.topicText.includes(q)?'':'none');
@@ -1319,6 +1376,33 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
       app.completedCurriculum=[...saved];save();
       const done=saved.has(id);button.textContent=done?'✓ Gelernt':'Als gelernt markieren';
       button.closest('.lw-scope-topic').classList.toggle('done',done);
+    }));
+    document.querySelectorAll('[data-practice]').forEach(button=>button.addEventListener('click',()=>{
+      const box=button.closest('.lw-practice');
+      if(box.dataset.answered==='true')return;
+      const practiceData=JSON.parse(decodeURIComponent(box.querySelector('.lw-practice-data').textContent));
+      const answer=practiceData[Number(button.dataset.option)];
+      const list=box.querySelector('.lw-answer-list');
+      list.querySelectorAll('button').forEach(b=>{b.disabled=true;});
+      button.classList.add(answer.correct?'correct':'incorrect');
+      if(!answer.correct){
+        const correctIndex=practiceData.findIndex(x=>x.correct);
+        if(correctIndex>=0)list.querySelectorAll('button')[correctIndex].classList.add('correct');
+      }
+      box.dataset.answered='true';
+      box.querySelector('.lw-practice-feedback').textContent=answer.feedback;
+      box.querySelector('.lw-practice-feedback').classList.add(answer.correct?'is-correct':'is-incorrect');
+    }));
+    document.querySelectorAll('[data-lesson-done]').forEach(button=>button.addEventListener('click',()=>{
+      const id=button.dataset.lessonDone;const saved=new Set(app.completedCurriculum||[]);saved.add(id);
+      app.completedCurriculum=[...saved];save();
+      button.textContent='✓ Als erledigt markiert';button.classList.remove('primary');button.classList.add('soft');
+      button.closest('.lw-lesson-unit').querySelector('.lw-lesson-state').textContent='✓ Erledigt';
+      const count=(item.lessons||[]).filter(l=>saved.has(l.id)).length;
+      const bar=$('topicGrid').querySelector('.lw-course-progress .progress span');
+      if(bar)bar.style.width=Math.round(count/item.lessons.length*100)+'%';
+      const label=$('topicGrid').querySelector('.lw-course-progress span');
+      if(label)label.textContent=count+' von '+item.lessons.length+' Modulen abgeschlossen';
     }));
     $('learningArea').scrollIntoView({behavior:'smooth',block:'start'});
   }
