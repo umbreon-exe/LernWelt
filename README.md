@@ -130,3 +130,6 @@ Die Datei `curriculum-documents.json` enthält den ersten fachlich geprüften Do
 - **Thüringen:** Eine offizielle Handreichung zum neuen Mathematik-Lehrplan für 5/6 (Stand 19.09.2025) ist aufgenommen. Sie ist ausdrücklich Begleitmaterial/Stoffverteilungsplan, kein Ersatz für den vollständigen Primär-Fachplan.
 - **Nordrhein-Westfalen:** Der ältere Realschul-Mathematiklink aus 2004 wurde entfernt. Der aktuelle Erlass Heft 3302 ist über BASS belegt und gilt seit 01.08.2022 beginnend mit Klasse 5; der direkte PDF-Link des vollständigen Mathematikplans bleibt noch offen. Deshalb wurden aus der alten Version keine Lernmodule übernommen.
 - Die 16 Länderportale sind vollständig als Recherche-Einstieg erfasst. Eine vollständige Zuordnung aller Schulformen, Jahrgänge und Fächer ist noch nicht abgeschlossen.
+
+
+- Insgesamt sind jetzt 13 interaktive Lernmodule mit 39 Aufgaben und unmittelbarem Feedback in zwei verifizierten Mathematik-Lehrplanprofilen enthalten (Bayern Realschule Klasse 5 sowie Sachsen-Anhalt Grundschule Schuljahrgänge 3/4).
