@@ -25,10 +25,10 @@
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 12,
+    "documentsWithTopicOutline": 13,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 1,
-    "note": "Die Quelleninventur umfasst 16 Länderportale. Dieses Dokumentenregister enthält Primär-Fachpläne und einzelne amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
+    "profilesWithInteractiveLernWeltLessons": 3,
+    "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
     "statesPendingIndividualDocumentResearch": [
@@ -56,7 +56,8 @@
       "Rheinland-Pfalz",
       "Sachsen-Anhalt",
       "Thüringen"
-    ]
+    ],
+    "totalInteractiveLessons": 24
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -691,23 +692,60 @@
       "gradeCoverage": [
         "5-6"
       ],
-      "documentTitle": "Lehrplan Mathematik – Gymnasium G9, Klassenstufen 5 und 6",
+      "documentTitle": "Lehrplan Mathematik – Neunjähriges Gymnasium Saarland – Klassenstufen 5 und 6",
       "documentType": "Fachlehrplan",
       "version": "Juli 2023",
       "officialPdfUrl": "https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Lehrplaene/Lehrplaene_Gymnasium_neunjaehriges_23/Mathe/LP_MA_gym9_5und6_2023.pdf?__blob=publicationFile&v=4",
       "officialHtmlUrl": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene",
       "sourceChecked": "2026-12-03",
-      "status": "official_document_link_and_grade_band_found_not_extracted",
-      "organization": "Originaldokument gilt gemeinsam für Klassenstufen 5 und 6; keine künstliche Aufteilung auf einzelne Klassen. PDF-Inhalte sind noch nicht extrahiert.",
+      "status": "official_primary_plan_reviewed_topics_extracted_with_lernwelt_units",
+      "organization": "Gemeinsamer Lehrplan für Klassenstufen 5 und 6 im G9. Die elf Themenfelder haben Zeitrichtwerte als Prozentangaben bezogen auf die gesamte Unterrichtszeit der beiden Jahre. Ab Klassenstufe 7 sind die Lehrpläne in der Regel als Einzeljahrgänge konzipiert.",
       "learningAreas": [
-        "Mathematik – Gymnasium G9, Klassenstufen 5/6"
+        "Natürliche Zahlen (8 %)",
+        "Rechnen mit natürlichen Zahlen (10 %)",
+        "Größen (7 %)",
+        "Figuren und Körper (10 %)",
+        "Flächen- und Rauminhalte (8 %)",
+        "Teilbarkeit (7 %)",
+        "Brüche (10 %)",
+        "Rechnen mit Brüchen (13 %)",
+        "Kreis, Winkel, Symmetrie (10 %)",
+        "Statistische Daten (7 %)",
+        "Ganze Zahlen (10 %)"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle Lehrplanübersicht listet das 63-seitige Dokument für G9 Klassenstufen 5 und 6.",
+      "extractedExamples": [
+        "Stellenwertsystem, römische Zahlendarstellung und Dualsystem bis 1024",
+        "Potenzen, Vorrangregeln und Rechengesetze",
+        "Längeneinheiten, Masse- und Zeiteinheiten umrechnen und Größen vergleichen",
+        "Figuren, Körper, Rechteck-/Quadrateigenschaften, Koordinatensystem und Netze",
+        "Flächen- und Rauminhalte, Einheitenbeziehungen",
+        "Teilbarkeitsregeln, Primzahlen, Primfaktorzerlegung, ggT und kgV",
+        "Brüche darstellen, erweitern, kürzen, vergleichen und mit Brüchen rechnen",
+        "Kreis, Winkelarten, Symmetrie, Verschiebung und Spiegelung",
+        "Daten erfassen, Diagramme kritisch prüfen, Median, Quartile und Boxplots",
+        "Ganze Zahlen und Zahlengerade mit alltagsbezogenen Vorzeichen"
+      ],
+      "sourceEvidence": "Offizielles PDF, 63 Seiten, Titel und Datum Juli 2023. Vorwort nennt gemeinsamen Lehrplan für 5/6; elf Themenfelder und Zeitrichtwerte stehen im Kapitel Themenfelder; jedes Themenfeld enthält inhaltsbezogene Kompetenzerwartungen.",
       "sourceRefs": [
-        "turn654178view0",
-        "turn509044view0"
-      ]
+        "turn131232view0",
+        "turn901499view0",
+        "turn901499view1",
+        "turn901499view2",
+        "turn901499view3",
+        "turn901499view5",
+        "turn901499view6",
+        "turn132952view0",
+        "turn132952view1",
+        "turn132952view2",
+        "turn132952view3",
+        "turn132952view4",
+        "turn132952view5",
+        "turn132952view6",
+        "turn132952view7",
+        "turn132952view8",
+        "turn132952view9"
+      ],
+      "pageCount": 63
     },
     {
       "id": "DE-SH-GS-MA-2024",
