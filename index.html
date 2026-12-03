@@ -174,6 +174,13 @@ body.profile-unlocked .school-gate{display:none!important}
 .lw-dragon-tail{transform-origin:170px 215px;animation:lw-tail 3.2s ease-in-out infinite}
 .lw-dragon-head{transform-origin:320px 125px;animation:lw-head 5s ease-in-out infinite}
 .lw-dragon-book{transform-origin:230px 270px;animation:lw-book 4.8s ease-in-out infinite}
+.lw-dragon-finishing{transform-origin:320px 140px;animation:lw-sparkle 5.5s ease-in-out infinite}
+.lw-dragon-head{filter:drop-shadow(0 4px 2px #1c668b22)}
+.lw-dragon-body{filter:drop-shadow(0 7px 3px #1c668b18)}
+.lw-dragon-wings,.lw-dragon-backwing{transform-box:fill-box}
+.lw-dragon-book{filter:drop-shadow(0 5px 3px #70451f2b)}
+@keyframes lw-sparkle{0%,100%{opacity:.76;transform:translateY(1px)}50%{opacity:1;transform:translateY(-3px)}}
+
 @keyframes lw-bob{0%,100%{transform:translateY(2px)}50%{transform:translateY(-7px)}}
 @keyframes lw-flap{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
 @keyframes lw-flap-back{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
@@ -195,14 +202,14 @@ body.profile-unlocked .school-gate{display:none!important}
   <div class="gate-head">
     <span class="eyebrow">🎒 DEIN PERSÖNLICHER SCHULBEREICH</span>
     <h1 id="gateTitle">Erst dein Lehrplan. Dann deine Lernwelt.</h1>
-    <p>Wähle Bundesland, Schulform und Klassenstufe. Danach zeigt LernWelt nur Themen, die zu genau dieser Kombination in den geprüften Lehrplandaten hinterlegt sind.</p>
+    <p>Wähle zuerst Bundesland, Schulform und Klasse. Danach erscheinen ausschließlich Fächer und Themen, für die LernWelt einen passenden Original-Lehrplan genau dieser Kombination geprüft hat. Nicht geprüfte Inhalte anderer Klassen oder Schulen werden ausgeblendet.</p>
   </div>
   <div class="gate-fields">
     <div class="field"><label for="gateState">1. Bundesland</label><select id="gateState"><option value="">Bundesland auswählen …</option></select></div>
     <div class="field"><label for="gateSchool">2. Schulform / Bildungsgang</label><select id="gateSchool" disabled><option value="">Erst Bundesland auswählen …</option></select></div>
     <div class="field"><label for="gateGrade">3. Klasse / Schuljahrgang</label><select id="gateGrade"><option value="">Klasse auswählen …</option></select></div>
   </div>
-  <div class="gate-status" id="gateStatus" aria-live="polite">Deine Auswahl bestimmt, welche Lehrplanthemen angezeigt werden.</div>
+  <div class="gate-status" id="gateStatus" aria-live="polite">Deine Auswahl gilt für das Schuljahr 2026/27. Nur exakt passende, geprüfte Lehrplanprofile werden freigeschaltet.</div>
   <div class="toolbar gate-actions"><button class="btn primary" id="gateContinue" type="button">Meine LernWelt öffnen →</button><span class="tiny muted">Die Auswahl wird auf diesem Gerät gespeichert und kann jederzeit geändert werden.</span></div>
 </section>
 <main class="app-shell">
@@ -290,7 +297,23 @@ body.profile-unlocked .school-gate{display:none!important}
           <path d="M14 25 L29 22 M14 33 L29 30 M44 24 L60 27 M44 33 L60 36" stroke="#c3a77d" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M33 59 L42 64 L51 59" fill="none" stroke="#9d5a31" stroke-width="3"/>
         </g>
-      </svg>
+              <g class="lw-dragon-finishing" pointer-events="none">
+          <path d="M183 177 Q133 127 73 91 M178 183 Q133 158 87 160 M287 169 Q339 125 397 105 M294 180 Q345 158 385 163" fill="none" stroke="#b77a38" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+          <path d="M191 185 Q165 155 139 133 M300 184 Q329 151 354 135" fill="none" stroke="#fff1b8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <path d="M282 76 Q290 69 298 76 M304 68 Q312 61 320 69 M327 72 Q335 66 342 74" fill="none" stroke="#d7fbf1" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+          <path d="M271 130 Q278 136 285 131 M276 141 Q283 147 290 142 M365 130 Q372 136 379 131" fill="none" stroke="#2784a6" stroke-width="2.5" stroke-linecap="round" opacity=".45"/>
+          <path d="M280 77 Q301 65 321 79 M340 82 Q355 73 369 86" fill="none" stroke="#246e98" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="318" cy="106" r="2.4" fill="#fff" opacity=".9"/><circle cx="365" cy="109" r="2" fill="#fff" opacity=".9"/>
+          <path d="M394 138 Q399 135 402 139 M378 138 Q383 135 386 139" fill="none" stroke="#195b82" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M207 184 Q238 195 274 184 M199 211 Q238 224 281 211 M205 239 Q239 249 270 238" fill="none" stroke="#d8ae79" stroke-width="2.5" opacity=".58"/>
+          <path d="M178 174 l7 -5 7 5 -7 5Z M287 174 l7 -5 7 5 -7 5Z M174 192 l6 -4 6 4 -6 4Z M293 194 l6 -4 6 4 -6 4Z" fill="#d9fbef" opacity=".55"/>
+          <g fill="#fff4c9" stroke="#e7bd69" stroke-width="1.5">
+            <path d="M432 58 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/>
+            <path d="M72 40 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3Z"/>
+            <circle cx="413" cy="220" r="4"/><circle cx="95" cy="202" r="3"/>
+          </g>
+        </g>
+</svg>
     </div>
   </div>
 </section>
@@ -781,7 +804,7 @@ const extraBySubject=[["Mathematik",[["Brüche addieren und subtrahieren","Arith
     const matches=profiles().filter(x=>x.state===state&&x.schoolType===canonicalSchool(school)&&x.grade===Number(grade));
     const subjects=[...new Set(matches.map(x=>x.subject))];
     if(matches.length){gateStatus.className='gate-status has-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind aktuell '+subjects.length+' Fach/Fächer mit geprüften Lehrplanthemen verfügbar: '+subjects.join(', ')+'.';}
-    else{gateStatus.className='gate-status no-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind noch keine passenden Original-Lehrplanprofile eingepflegt. LernWelt zeigt dann keine allgemeinen oder fremden Ersatzthemen an.';}
+    else{gateStatus.className='gate-status no-match';gateStatus.textContent='Für '+state+' · '+school+' · Klasse '+grade+' sind für das Schuljahr 2026/27 noch keine passenden Original-Lehrplanprofile eingepflegt. Allgemeine Lernmodule oder Themen anderer Klassen und Schulformen bleiben ausgeblendet.';}
   }
   for(const state of STATE_DATA)gateState.add(new Option(state.name,state.name));
   for(let grade=1;grade<=13;grade++)gateGrade.add(new Option(grade<=10?'Klasse '+grade:'Jahrgang '+grade,String(grade)));
