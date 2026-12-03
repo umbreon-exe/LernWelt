@@ -1765,27 +1765,27 @@
               ]
             },
             {
-              "question": "Eine Münze hat eine Vorder- und eine Rückseite. Was gilt für das Ereignis „Die Münze zeigt eine ihrer beiden Seiten“?",
+              "question": "Bei einem vereinfachten Münzwurfmodell sind nur Kopf oder Zahl möglich. Was gilt für das Ereignis „Die Münze zeigt Kopf oder Zahl“?",
               "options": [
                 {
                   "text": "Es ist sicher.",
                   "correct": true,
-                  "feedback": "Richtig: Eine Münze landet auf einer ihrer beiden Seiten."
+                  "feedback": "Richtig: Im vereinfachten Modell sind Kopf und Zahl die beiden möglichen Ergebnisse. Eines davon tritt immer ein."
                 },
                 {
                   "text": "Es ist unmöglich.",
                   "correct": false,
-                  "feedback": "Die Münze hat genau diese beiden Seiten."
+                  "feedback": "Unmöglich ist das Ereignis nicht: Kopf und Zahl sind die beiden möglichen Ergebnisse im vereinfachten Modell."
                 },
                 {
                   "text": "Es ist nur möglich, aber nicht sicher.",
                   "correct": false,
-                  "feedback": "Bei einer normalen Münze ist eine der beiden Seiten immer oben."
+                  "feedback": "Im vereinfachten Modell tritt immer Kopf oder Zahl ein; das Ereignis ist daher nicht nur möglich, sondern sicher."
                 },
                 {
                   "text": "Es ist wahrscheinlicher als beide Seiten zusammen.",
                   "correct": false,
-                  "feedback": "Die Aussage vergleicht keine zwei unterschiedlichen Ereignisse."
+                  "feedback": "Die Aussage betrifft beide möglichen Ergebnisse zusammen, nicht einen Vergleich ihrer Wahrscheinlichkeit."
                 }
               ]
             }
