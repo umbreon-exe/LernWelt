@@ -5,7 +5,7 @@
   "title": "Verifizierte amtliche Lehrplandokumente – Recherchebestand LernWelt",
   "purpose": "Dokumentenregister mit Originalquellen, Schulformen, Fächern, Jahrgangs-/Stufenbändern, Gültigkeit und extrahierten Inhaltsbereichen. Ein Eintrag bedeutet nicht automatisch, dass jeder Themenpunkt bereits in ein LernWelt-Lernmodul umgewandelt wurde.",
   "coverageSummary": {
-    "officialDocumentsFound": 27,
+    "officialDocumentsFound": 28,
     "statesCovered": [
       "Baden-Württemberg",
       "Bayern",
@@ -25,10 +25,10 @@
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 20,
+    "documentsWithTopicOutline": 22,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 20,
-    "note": "16 offizielle Landesportale sind registriert. Zusätzlich werden nur Fach- und Jahrgangsprofile als geprüft angezeigt, deren Originalstruktur und Gültigkeit nachvollzogen wurden. Die Gesamtzuordnung aller Schulformen, Fächer und Jahrgänge ist weiterhin nicht abgeschlossen.",
+    "profilesWithInteractiveLernWeltLessons": 30,
+    "note": "16 offizielle Landesportale sind registriert. Die Sammlung enthält nun zusätzliche, fachlich getrennte Realschulprofile für die höheren Jahrgänge in NRW und Bayern. Die Gesamtzuordnung aller Schulformen, Fächer und Jahrgänge ist weiterhin nicht abgeschlossen.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
     "statesPendingIndividualDocumentResearch": [
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 98
+    "totalInteractiveLessons": 124
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -671,7 +671,7 @@
       "effectiveFrom": "2022-08-01",
       "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_2022_primary_plan_reviewed_topics_extracted",
+      "status": "official_current_primary_plan_grade_bands_5_6_7_8_9_10_reviewed_with_lernwelt_units",
       "organization": "Kernlehrplan der Realschule NRW mit Kompetenzerwartungen bis zum Ende der Doppeljahrgangsstufen 5/6, 7/8 und 9/10. Die Fassung 2022 gilt aufsteigend beginnend mit Jahrgang 5 ab 01.08.2022; die 2004er Fassung trat zum 31.07.2022 außer Kraft.",
       "learningAreas": [
         "Arithmetik/Algebra",
@@ -680,16 +680,16 @@
         "Stochastik"
       ],
       "extractedExamples": [
-        "Grundrechenarten mit natürlichen Zahlen und endlichen Dezimalzahlen; Addition/Subtraktion einfacher Brüche; schriftliche Division",
-        "Rechengesetze, Variablen, Terme, Teilbarkeit durch 2, 3, 5 und 10, Primzahlen, Brüche kürzen/erweitern und Bruchteil/Anteil/Ganzes",
-        "Positive rationale Zahlen, Darstellung ganzer Zahlen, Bruch-, Dezimal- und Prozentdarstellung",
-        "Größen und Einheiten: Länge, Fläche, Volumen, Zeit, Geld und Masse",
-        "Zusammenhänge zwischen Größen in Worten, Tabellen und Diagrammen; Zahlenfolgen und Maßstab",
-        "Besondere Dreiecke und Vierecke, Körper, Winkel, Koordinatensystem, Symmetrie und Abbildungen",
-        "Umfang, Flächeninhalt von Rechtecken und rechtwinkligen Dreiecken; Oberfläche und Volumen von Quadern",
-        "Datenerhebung, Ur- und Strichlisten, Säulen- und Kreisdiagramme, absolute/relative Häufigkeit, Mittelwert, Median, Minimum, Maximum und Spannweite"
+        "Doppeljahrgang 5/6: natürliche Zahlen, Brüche, rationale Zahlen, Größen, Geometrie und Daten",
+        "Doppeljahrgang 7/8: Bruchmultiplikation und -division, rationale Zahlen, Variablen und Terme, Vorzeichenregeln, binomische Formeln und lineare Gleichungen",
+        "Doppeljahrgang 7/8: proportionale und antiproportionale Zuordnungen, lineare Funktionen, Prozent- und Zinsrechnung sowie Wachstumsfaktor",
+        "Doppeljahrgang 7/8: Dreiecke, Vierecke, Prismen, Kongruenzsätze, Satz des Thales und Konstruktionen",
+        "Doppeljahrgang 7/8: Laplace-Wahrscheinlichkeiten, empirisches Gesetz der großen Zahlen, Quartile und Boxplots",
+        "Doppeljahrgang 9/10: reelle und irrationale Zahlen, Potenzgesetze, Wurzeln, lineare Gleichungssysteme, quadratische Gleichungen und einfache Exponentialgleichungen",
+        "Doppeljahrgang 9/10: lineare, quadratische und exponentielle Funktionen sowie unterschiedliche Wachstumsformen",
+        "Doppeljahrgang 9/10: trigonometrische Beziehungen, Geometrie und weiterführende Wahrscheinlichkeitsrechnung"
       ],
-      "sourceEvidence": "Offizielle 45-seitige PDF-Fassung Heft 3302, 1. Auflage 2022. Kapitel 2.3 nennt die Doppeljahrgangsstufe 5/6 ausdrücklich; die Kompetenzerwartungen und inhaltlichen Schwerpunkte finden sich auf den gedruckten Seiten 26–31. Der BASS-Erlass vom 02.06.2022 setzt das Dokument ab 01.08.2022 aufsteigend ab Klasse 5 in Kraft und beendet die 2004er Fassung zum 31.07.2022.",
+      "sourceEvidence": "Offizielle 45-seitige PDF-Fassung Heft 3302, 1. Auflage 2022. Kapitel 2.4 und 2.5 weisen die Doppeljahrgangsstufen 7/8 und 9/10 ausdrücklich mit Kompetenzerwartungen und inhaltlichen Schwerpunkten aus. Inkrafttreten ab 01.08.2022 aufsteigend ab Klasse 5.",
       "sourceRefs": [
         "turn734644view1",
         "turn489974view1",
@@ -720,7 +720,7 @@
       "effectiveFrom": "2022-08-01",
       "officialPdfUrl": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_document_found_validity_reviewed",
+      "status": "official_current_primary_plan_grade_bands_5_6_7_8_9_10_reviewed_with_lernwelt_lessons",
       "organization": "Einführung ab Jahrgang 5 zum Schuljahr 2022/23 aufwachsend; Kompetenzbereiche und Stufenabfolge müssen aus dem Originaldokument übernommen werden.",
       "learningAreas": [
         "Sprechen und Zuhören",
@@ -728,8 +728,16 @@
         "Lesen – Umgang mit Texten und Medien",
         "Sprache"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielles Kernlehrplandokument und Einführungshinweis mit Inkrafttreten 01.08.2022.",
+      "extractedExamples": [
+        "Doppeljahrgang 5/6: Wortarten, Satzglieder, Wortbildung, Rechtschreibstrategien und grundlegende literarische und pragmatische Texte",
+        "Doppeljahrgang 7/8: komplexe Satzstrukturen, Aktiv/Passiv, Wortbildung, Sprachvarietäten, Kohäsion und Zeichensetzung",
+        "Doppeljahrgang 7/8: Ganzschriften, Prosa, Balladen, Dramenauszüge, Gedichte und kontinuierliche bzw. diskontinuierliche Sachtexte",
+        "Doppeljahrgang 7/8: Präsentationen, Argumentation, digitale Kommunikation, Recherche und Gestaltung von Medienprodukten",
+        "Doppeljahrgang 9/10: rhetorische Figuren, Sprachwandel, Sprachstile, Mehrsprachigkeit und sprachliche Diskriminierung",
+        "Doppeljahrgang 9/10: Roman, Erzählung, Drama, Gedichte, Sachtexte und textübergreifende Zusammenhänge",
+        "Doppeljahrgang 9/10: kohärentes Schreiben, adressaten- und situationsgerechte Argumentation, Zitieren und selbständige Textüberarbeitung"
+      ],
+      "sourceEvidence": "Offizieller Kernlehrplan Deutsch Realschule NRW, Heft 3315, 1. Auflage 2022. Die Abschnitte 2.3.1 und 2.3.2 nennen die Kompetenzbereiche und Erwartungshorizonte für Doppeljahrgang 7/8 und 9/10.",
       "sourceRefs": [
         "turn753904search38"
       ]
@@ -1120,6 +1128,41 @@
         "turn849056search2",
         "turn185296view4"
       ]
+    },
+    {
+      "id": "DE-BY-RS-10-JSP",
+      "state": "Bayern",
+      "schoolType": "Realschule",
+      "subject": "Mehrere Fächer",
+      "gradeCoverage": [
+        "10"
+      ],
+      "documentTitle": "Jahrgangsstufenprofil Realschule – grundlegende Kompetenzen zum Ende der Jahrgangsstufe 10",
+      "documentType": "Amtliches Jahrgangsstufenprofil",
+      "version": "LehrplanPLUS – Jahrgangsstufenprofil Klasse 10",
+      "sourceChecked": "2026-12-03",
+      "status": "official_year_profile_subjects_reviewed",
+      "officialHtmlUrl": "https://www.lehrplanplus.bayern.de/jahrgangsstufenprofil/realschule/10",
+      "learningAreas": [
+        "Deutsch",
+        "Englisch",
+        "Mathematik (Wpfg. I und II/III)",
+        "Biologie",
+        "Chemie (Wpfg. I und II/III)",
+        "Physik (Wpfg. I und II/III)",
+        "weitere Realschulfächer"
+      ],
+      "extractedExamples": [
+        "Deutsch: eigenständige Redebeiträge, differenzierte Textanalyse, sach- und adressatengerechtes Schreiben und Medienkompetenz",
+        "Englisch: anspruchsvollere Hör- und Lesetexte, Diskussionen, Präsentationen, formelle Schreiben, Sprachmittlung und Zielniveau B1+",
+        "Mathematik Wpfg. I: Trigonometrie, Skalarprodukt, Potenzfunktionen, Logarithmen, Exponentialfunktionen und mehrstufige Zufallsexperimente",
+        "Mathematik Wpfg. II/III: Trigonometrie, Körperberechnungen, Exponentialfunktionen, quadratische Funktionen und Gleichungen sowie Baumdiagramme",
+        "Biologie: selbständige Untersuchungen, Genetik, molekulare und zelluläre Grundlagen sowie ethische Bewertung",
+        "Chemie: Säure-Base-Konzepte, Kohlenstoffverbindungen, Biomoleküle, Kunststoffe und Silikone",
+        "Physik: Mechanik, Elektrizitätslehre, Energie, Messgenauigkeit und Atom-/Kernmodelle"
+      ],
+      "organization": "Das Jahrgangsstufenprofil weist grundlegende Kompetenzen am Ende der Klasse 10 aus. In Mathematik, Chemie und Physik sind Inhalte teilweise nach Wahlpflichtfächergruppe getrennt.",
+      "sourceEvidence": "Offizielle LehrplanPLUS-Seite zum Jahrgangsstufenprofil Realschule 10 mit getrennten Fachabschnitten und, je nach Fach, Wahlpflichtfächergruppen."
     }
   ],
   "pendingStateResearch": [
