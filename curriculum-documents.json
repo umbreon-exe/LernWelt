@@ -25,9 +25,9 @@
       "Thüringen"
     ],
     "statesCoveredCount": 16,
-    "documentsWithTopicOutline": 13,
+    "documentsWithTopicOutline": 15,
     "documentsWithFullLessonModuleMapping": 0,
-    "profilesWithInteractiveLernWeltLessons": 3,
+    "profilesWithInteractiveLernWeltLessons": 6,
     "note": "16 offizielle Landesportale sind recherchiert. Das Dokumentenregister enthält konkrete Fachpläne und amtliche Begleitmaterialien; ein Landeseintrag bedeutet keine vollständige Abdeckung aller Schulformen, Fächer, Jahrgänge oder Niveaus.",
     "statesWithPortalInInventory": 16,
     "statesWithoutIndividualDocumentEntry": 2,
@@ -57,7 +57,7 @@
       "Sachsen-Anhalt",
       "Thüringen"
     ],
-    "totalInteractiveLessons": 24
+    "totalInteractiveLessons": 43
   },
   "rules": [
     "Nur Originaldokumente offizieller Landesportale als curriculare Grundlage verwenden.",
@@ -810,28 +810,47 @@
       "gradeCoverage": [
         "1-10"
       ],
-      "documentTitle": "Fachteil C Mathematik – Rahmenlehrplan Berlin, amtliche Fassung 2023",
+      "documentTitle": "Fachteil C Mathematik – Gemeinsamer Rahmenlehrplan Jahrgangsstufen 1–10",
       "documentType": "Fachteil C / Rahmenlehrplan",
       "version": "Amtliche Fassung 2023",
       "effectiveFrom": "2024-08-01",
       "officialHtmlUrl": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/begriff/rlp",
       "officialPdfUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_subject_document_and_rollout_verified",
-      "organization": "Gemeinsamer Fachteil C für Jahrgangsstufen 1–10. In Berlin ab 01.08.2024 beginnend mit den Jahrgangsstufen 1–3 und 7/8; ab Schuljahr 2025/26 für Jahrgangsstufen 1–10 gültig. Oberstufe separat.",
+      "status": "official_shared_primary_plan_reviewed_grade_band_standards_extracted",
+      "organization": "Berlin: Grundschule Klasse 5 mit Niveaustufen C–D; Klasse 6 mit Niveau D und Teilen E. Geltend für Jahrgänge 1–10 seit Schuljahr 2025/26.",
       "learningAreas": [
-        "Zahl und Operation",
+        "Zahlen und Operationen",
         "Größen und Messen",
         "Raum und Form",
         "Gleichungen und Funktionen",
         "Daten und Zufall"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle Bildungsserver-Seite listet Mathematik (2023) für 1–10; amtliche PDF-Fassung nennt Berliner Geltung und aufwachsende Unterrichtswirksamkeit.",
+      "extractedExamples": [
+        "Berlin: Jahrgangsstufe 5 Niveaustufen C–D; Jahrgangsstufe 6 Niveaustufe D, in Teilen E",
+        "Brandenburg: Jahrgangsstufen 5–6 Niveaustufe D",
+        "Brüche als Anteile darstellen, Brüche kürzen/erweitern, Brüche und Dezimalzahlen vergleichen",
+        "Teilbarkeitsregeln, Primzahlen, Zahlbeziehungen und direkte Proportionalität",
+        "Größen und Einheiten, Flächeninhalt, Volumen, Winkelgrößen und Umfang",
+        "Gerade Körper, Dreiecke, Winkel, Symmetrien, Koordinaten und Netze",
+        "Terme, Platzhalter und einfache Gleichungen",
+        "Daten erfassen, darstellen, Minimum, Maximum und Spannweite bestimmen; Zufallsereignisse beschreiben"
+      ],
+      "sourceEvidence": "Gemeinsamer Fachteil C Mathematik (66 Seiten), amtliche Fassung 2023. Der Vorspann weist für Brandenburg die Gültigkeit ab Schuljahr 2024/25 für Jahrgänge 1–10 und für Berlin ab Schuljahr 2025/26 für Jahrgänge 1–10 aus. Die Standards für Berlin und Brandenburg differenzieren die Niveaustufen nach Jahrgangsband.",
       "sourceRefs": [
-        "turn851125search0",
-        "turn851125search2",
-        "turn851125search38"
+        "turn606957view2",
+        "turn924276view0",
+        "turn924276view1",
+        "turn924276view2",
+        "turn924276view3",
+        "turn924276view4",
+        "turn330108view0",
+        "turn330108view1",
+        "turn330108view2",
+        "turn330108view3",
+        "turn330108view4",
+        "turn411160search0",
+        "turn411160search1"
       ]
     },
     {
@@ -842,28 +861,47 @@
       "gradeCoverage": [
         "1-10"
       ],
-      "documentTitle": "Fachteil C Mathematik – Rahmenlehrplan Brandenburg, amtliche Fassung 2023",
+      "documentTitle": "Fachteil C Mathematik – Gemeinsamer Rahmenlehrplan Jahrgangsstufen 1–10",
       "documentType": "Fachteil C / Rahmenlehrplan",
       "version": "Amtliche Fassung 2023",
       "effectiveFrom": "2023-08-01",
       "officialHtmlUrl": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/begriff/rlp",
       "officialPdfUrl": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Mathematik_2015_10_13_Ma_14.08.2023_Berlin_23_11.pdf",
       "sourceChecked": "2026-12-03",
-      "status": "official_subject_document_and_rollout_verified",
-      "organization": "Gemeinsamer Fachteil C für Jahrgangsstufen 1–10. In Brandenburg ab 01.08.2023 beginnend mit den Jahrgangsstufen 1/2 und 7/8; ab Schuljahr 2024/25 für Jahrgangsstufen 1–10 gültig. Oberstufe separat.",
+      "status": "official_shared_primary_plan_reviewed_grade_band_standards_extracted",
+      "organization": "Brandenburg: Grundschule Jahrgangsstufen 5–6 mit Niveaustufe D; gültig für Jahrgänge 1–10 ab Schuljahr 2024/25.",
       "learningAreas": [
-        "Zahl und Operation",
+        "Zahlen und Operationen",
         "Größen und Messen",
         "Raum und Form",
         "Gleichungen und Funktionen",
         "Daten und Zufall"
       ],
-      "extractedExamples": [],
-      "sourceEvidence": "Offizielle Bildungsserver-Seite listet Mathematik (2023) für 1–10; amtliche PDF-Fassung nennt Brandenburger Geltung und aufwachsende Unterrichtswirksamkeit.",
+      "extractedExamples": [
+        "Berlin: Jahrgangsstufe 5 Niveaustufen C–D; Jahrgangsstufe 6 Niveaustufe D, in Teilen E",
+        "Brandenburg: Jahrgangsstufen 5–6 Niveaustufe D",
+        "Brüche als Anteile darstellen, Brüche kürzen/erweitern, Brüche und Dezimalzahlen vergleichen",
+        "Teilbarkeitsregeln, Primzahlen, Zahlbeziehungen und direkte Proportionalität",
+        "Größen und Einheiten, Flächeninhalt, Volumen, Winkelgrößen und Umfang",
+        "Gerade Körper, Dreiecke, Winkel, Symmetrien, Koordinaten und Netze",
+        "Terme, Platzhalter und einfache Gleichungen",
+        "Daten erfassen, darstellen, Minimum, Maximum und Spannweite bestimmen; Zufallsereignisse beschreiben"
+      ],
+      "sourceEvidence": "Gemeinsamer Fachteil C Mathematik (66 Seiten), amtliche Fassung 2023. Der Vorspann weist für Brandenburg die Gültigkeit ab Schuljahr 2024/25 für Jahrgänge 1–10 und für Berlin ab Schuljahr 2025/26 für Jahrgänge 1–10 aus. Die Standards für Berlin und Brandenburg differenzieren die Niveaustufen nach Jahrgangsband.",
       "sourceRefs": [
-        "turn851125search0",
-        "turn851125search2",
-        "turn851125search38"
+        "turn606957view2",
+        "turn924276view0",
+        "turn924276view1",
+        "turn924276view2",
+        "turn924276view3",
+        "turn924276view4",
+        "turn330108view0",
+        "turn330108view1",
+        "turn330108view2",
+        "turn330108view3",
+        "turn330108view4",
+        "turn411160search0",
+        "turn411160search1"
       ]
     },
     {
